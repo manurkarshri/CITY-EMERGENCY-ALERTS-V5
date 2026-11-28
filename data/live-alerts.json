@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:53:15.515Z",
+  "generatedAt": "2026-11-28T23:11:49.160Z",
   "status": "ok",
   "alerts": [
     {
@@ -87,28 +87,6 @@
       "correlation": [
         "Road delay or diversion possible."
       ]
-    },
-    {
-      "id": "regional daily weather report based on 0830 hours ist observations",
-      "title": "REGIONAL DAILY WEATHER REPORT (BASED ON 0830 HOURS IST OBSERVATIONS )",
-      "summary": "REGIONAL DAILY WEATHER REPORT (BASED ON 0830 HOURS IST OBSERVATIONS )",
-      "source": "IMD",
-      "sourceClass": "official",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15MWpGT3k5OVBvWnRDVVlFMDl2SUVSVHRxU2k4T0xyTUFxVy1oaDZrWnp1M3NsbFJETlJ4aENHcFNFRF93cVBlNzd5YlZXY0RvUVpXRlFyLWJINkxienc?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 19:01:56 GMT",
-      "lastUpdated": "Fri, 27 Nov 2026 19:01:56 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "IMD"
-      ],
-      "confidence": "High",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": true,
-      "action": "No immediate action required."
     }
   ],
   "news": [
@@ -145,14 +123,36 @@
       ]
     },
     {
+      "id": "गोवा जिंकण्यासाठी महाराष्ट्रातील 5 नेत्यांवर मोठी जबाबदारी विधानसभा निवडणुकीसाठी काँग्रेसच",
+      "title": "गोवा जिंकण्यासाठी महाराष्ट्रातील 5 नेत्यांवर मोठी जबाबदारी; विधानसभा निवडणुकीसाठी काँग्रेसचा मोठा निर्णय",
+      "summary": "गोवा जिंकण्यासाठी महाराष्ट्रातील 5 नेत्यांवर मोठी जबाबदारी; विधानसभा निवडणुकीसाठी काँग्रेसचा मोठा निर्णय",
+      "source": "Saam Tv",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQ3NrVExXdmZQaWQxMTJIYzR4dEdZbGpTZU96MW4yVlMwSl9GaDUtRVdRbF84b0ZTc1Blb1NDQ09JMnBOWUxyQzF5bUVYcmJ5dTJFSm9OeW5yV1EwR0RsNktEaUhUMlJLZVI4T1JvakFuN0IzWVk1WHZ4cmNsaEhSdTcwUjIxazA5U3lwdm8zdVRYYkprZGNSZklsRGdDNHR3QjViSkpNT0FxTGljcFdLVk9WdmFFNWVTQWk1MWh4c3hrSjV4bExQSFZTZll2V1lkcjNEYzE4UzQ1NlNyX1J1Z0tiSndST3RtSDR0QXI3ZVJKeTY3MFhQYjllSVItX0ZPcDA1bVdkY21QZXRxeVlkN3J5bmV1d1BqTFBiXzJkNENJVHpXX0kzTkExUm1zdy01TU9sUHhGM1FhWnBCczhKMW85Wm1mQdIBxgJBVV95cUxQQ3NrVExXdmZQaWQxMTJIYzR4dEdZbGpTZU96MW4yVlMwSl9GaDUtRVdRbF84b0ZTc1Blb1NDQ09JMnBOWUxyQzF5bUVYcmJ5dTJFSm9OeW5yV1EwR0RsNktEaUhUMlJLZVI4T1JvakFuN0IzWVk1WHZ4cmNsaEhSdTcwUjIxazA5U3lwdm8zdVRYYkprZGNSZklsRGdDNHR3QjViSkpNT0FxTGljcFdLVk9WdmFFNWVTQWk1MWh4c3hrSjV4bExQSFZTZll2V1lkcjNEYzE4UzQ1NlNyX1J1Z0tiSndST3RtSDR0QXI3ZVJKeTY3MFhQYjllSVItX0ZPcDA1bVdkY21QZXRxeVlkN3J5bmV1d1BqTFBiXzJkNENJVHpXX0kzTkExUm1zdy01TU9sUHhGM1FhWnBCczhKMW85Wm1mQQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 17:32:00 GMT",
+      "lastUpdated": "Sat, 28 Nov 2026 17:32:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Saam Tv"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "weather विजांच्या कडकडाटासह वादळी पावसाची शक्यता ६ राज्यांसाठी हवामान विभागाचा अलर्ट",
       "title": "Weather Update: विजांच्या कडकडाटासह वादळी पावसाची शक्यता; ६ राज्यांसाठी हवामान विभागाचा अलर्ट",
       "summary": "Weather Update: विजांच्या कडकडाटासह वादळी पावसाची शक्यता; ६ राज्यांसाठी हवामान विभागाचा अलर्ट",
       "source": "Saam Tv",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPX3pCb3U4QVNyUGpnZzFkQlpxS01VUklRVWZQcnFreXN5d044ZmRNNmp1VWFtX1d0VnpYRHhxWWZRaE5uRFVLYnlISEVIRkdxY21PNHFCU0V3THhRVkNENl8xLXdxd05sd0Rpb21JVXJMT3hHZmkybmRTVXJyUnhFNm8zNzkyb3BtRU52ZkhONWg2cFZ0Y2R6QmE4LTQ0dm9keW16MjEwcnhUN3JZY281YzJNUUlkdndzTEd1alNTZ21RMFlERVBSY2VTNTR2X21Dc2lHREVhQ2tpWmt3eWdDSzUwZDk2ZGlOOXoyTmw5NnR2REJFdGFxeVpNUGtGcllmU3lldlo4amJfNjVsWk9nMGFRd2VtcWRUN3pOdlJXUy1VQy1QcDJIcFdUUWZCM3Nfd0530gHAAkFVX3lxTE1zdWE2NTFuc25nTUV3aDcwRDNwVHZXQ1hiODhVRlFFWXdVM2JrY3RYbXk5ZjItMEFrdFNVUmxwSV80dlJuTXFVTTVUWHJScEJURDFyb1pUSk1hblNTU21HdE1aY09JdFVGS21VUFZiV2hlcHByZE9HcmxsamFhYk9PbFcxcVNXcXJsdHY0SE9QQkx4clFBMklQc2tjZFk1NzIwOVpHcUZ4ZnFxSWI5cl9pclNIZ0Z5Ym1Ob1BveVdUTmpTbTNjY0NtcXB0RmRvQWZ4WW5WT3ZBUFJJMGxNbUlSWTg2TTZDNXJ6VXVVZUZlSUY1YTR1VFkxOUN1eEZuMm1kUzYyZlpxOXRfRGRGTU1SVDRFMklHNklpTWRVUmQycE4xWDRMWDBVenFiOE1wVTBqa2VIMllWUllwNm5FUFQ1?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 17:11:57 GMT",
-      "lastUpdated": "Sat, 28 Nov 2026 17:11:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNc3VhNjUxbnNuZ01Fd2g3MEQzcFR2V0NYYjg4VUZRRVl3VTNia2N0WG15OWYyLTBBa3RTVVJscElfNHZSbk1xVU01VFhyUnBCVEQxcm9aVEpNYW5TU1NtR3RNWmNPSXRVRkttVVBWYldoZXBwcmRPR3JsbGphYWJPT2xXMXFTV3FybHR2NEhPUEJMeHJRQTJJUHNrY2RZNTcyMDlaR3FGeGZxcUliOXJfaXJTSGdGeWJtTm9Qb3lXVE5qU20zY2NDbXFwdEZkb0FmeFluVk92QVBSSTBsTW1JUlk4Nk02QzVyelV1VWVGZUlGNWE0dVRZMTlDdXhGbjJtZFM2MmZacTl0X0RkRk1NUlQ0RTJJRzZJaU1kVVJkMnBOMVg0TFgwVXpxYjhNcFUwamtlSDJZVlJZcDZuRVBUNdIBwAJBVV95cUxNc3VhNjUxbnNuZ01Fd2g3MEQzcFR2V0NYYjg4VUZRRVl3VTNia2N0WG15OWYyLTBBa3RTVVJscElfNHZSbk1xVU01VFhyUnBCVEQxcm9aVEpNYW5TU1NtR3RNWmNPSXRVRkttVVBWYldoZXBwcmRPR3JsbGphYWJPT2xXMXFTV3FybHR2NEhPUEJMeHJRQTJJUHNrY2RZNTcyMDlaR3FGeGZxcUliOXJfaXJTSGdGeWJtTm9Qb3lXVE5qU20zY2NDbXFwdEZkb0FmeFluVk92QVBSSTBsTW1JUlk4Nk02QzVyelV1VWVGZUlGNWE0dVRZMTlDdXhGbjJtZFM2MmZacTl0X0RkRk1NUlQ0RTJJRzZJaU1kVVJkMnBOMVg0TFgwVXpxYjhNcFUwamtlSDJZVlJZcDZuRVBUNQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 17:11:00 GMT",
+      "lastUpdated": "Sat, 28 Nov 2026 17:11:00 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
@@ -225,53 +225,6 @@
       "region": "alandi",
       "sources": [
         "Dainik Prabhat"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "rain दक्षिण मध्य महाराष्ट्र मराठवाड्यात ढगाळ वातावरणासह पावसाचा अंदाज agrowon राज्यात किमा",
-      "title": "Rain Update : दक्षिण मध्य महाराष्ट्र, मराठवाड्यात ढगाळ वातावरणासह पावसाचा अंदाज| Agrowon राज्यात किमान आणि कमाल तापमानात वाढ झाल्याने थंडी कमी झाली आहे. तर काही भागात अंशत: ढगाळ वाताव",
-      "summary": "Rain Update : दक्षिण मध्य महाराष्ट्र, मराठवाड्यात ढगाळ वातावरणासह पावसाचा अंदाज| Agrowon राज्यात किमान आणि कमाल तापमानात वाढ झाल्याने थंडी कमी झाली आहे. तर काही भागात अंशत: ढगाळ वाताव",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51MEtWSDZHNGRGa29VQXNxbWs2Xy01bDk5ZU1KN1ZyRkZaWmhvT0gxTXByUUVYeEdyWV9IRmV5dmsxX2ZMenBEUGI2cGxoTVhtcDlVaERB?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 10:33:34 GMT",
-      "lastUpdated": "Sat, 28 Nov 2026 10:33:34 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required.",
-      "correlation": [
-        "Rain / waterlogging may affect travel."
-      ]
-    },
-    {
-      "id": "हातात प्लेट तोंडात घास जेवण करतानाच तरुणाचा घेतला जीव चाकुने सपासप वार पुणे कोर्ट हल्ल्याच",
-      "title": "हातात प्लेट, तोंडात घास, जेवण करतानाच तरुणाचा घेतला जीव, चाकुने सपासप वार, पुणे कोर्ट हल्ल्याची पुनरावृत्ती",
-      "summary": "हातात प्लेट, तोंडात घास, जेवण करतानाच तरुणाचा घेतला जीव, चाकुने सपासप वार, पुणे कोर्ट हल्ल्याची पुनरावृत्ती",
-      "source": "News18 Marathi",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcldrQThmVVNiUnNHaThhY0p2ZnVqWmY4WVd2TzI3MTN2ejhnQW1hVXZtb2pOUFRNSjk2VzF0cEhLSllSSDBiZUJXdV9neF9rcmxIbjMzYXpUcmFDZlIteS1TaHBkdzZJM3dOT1RXVVpMdm9OUzBZUDcwZjBxckpkVFlUa09yOG1wc2x6T3k5QWlxSVVOX0djQkNfSlJJeG9ON3Q1OGlTaGw5dnRHTEZtcU14QXcyYzRrZ21UWmtMNVBVZEtLYVMxM1ZMZEpKSjg?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 07:49:00 GMT",
-      "lastUpdated": "Sat, 28 Nov 2026 07:49:00 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "News18 Marathi"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -775,14 +728,36 @@
       "action": "Check route before starting travel."
     },
     {
+      "id": "गोवा जिंकण्यासाठी महाराष्ट्रातील 5 नेत्यांवर मोठी जबाबदारी विधानसभा निवडणुकीसाठी काँग्रेसच",
+      "title": "गोवा जिंकण्यासाठी महाराष्ट्रातील 5 नेत्यांवर मोठी जबाबदारी; विधानसभा निवडणुकीसाठी काँग्रेसचा मोठा निर्णय",
+      "summary": "गोवा जिंकण्यासाठी महाराष्ट्रातील 5 नेत्यांवर मोठी जबाबदारी; विधानसभा निवडणुकीसाठी काँग्रेसचा मोठा निर्णय",
+      "source": "Saam Tv",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQ3NrVExXdmZQaWQxMTJIYzR4dEdZbGpTZU96MW4yVlMwSl9GaDUtRVdRbF84b0ZTc1Blb1NDQ09JMnBOWUxyQzF5bUVYcmJ5dTJFSm9OeW5yV1EwR0RsNktEaUhUMlJLZVI4T1JvakFuN0IzWVk1WHZ4cmNsaEhSdTcwUjIxazA5U3lwdm8zdVRYYkprZGNSZklsRGdDNHR3QjViSkpNT0FxTGljcFdLVk9WdmFFNWVTQWk1MWh4c3hrSjV4bExQSFZTZll2V1lkcjNEYzE4UzQ1NlNyX1J1Z0tiSndST3RtSDR0QXI3ZVJKeTY3MFhQYjllSVItX0ZPcDA1bVdkY21QZXRxeVlkN3J5bmV1d1BqTFBiXzJkNENJVHpXX0kzTkExUm1zdy01TU9sUHhGM1FhWnBCczhKMW85Wm1mQdIBxgJBVV95cUxQQ3NrVExXdmZQaWQxMTJIYzR4dEdZbGpTZU96MW4yVlMwSl9GaDUtRVdRbF84b0ZTc1Blb1NDQ09JMnBOWUxyQzF5bUVYcmJ5dTJFSm9OeW5yV1EwR0RsNktEaUhUMlJLZVI4T1JvakFuN0IzWVk1WHZ4cmNsaEhSdTcwUjIxazA5U3lwdm8zdVRYYkprZGNSZklsRGdDNHR3QjViSkpNT0FxTGljcFdLVk9WdmFFNWVTQWk1MWh4c3hrSjV4bExQSFZTZll2V1lkcjNEYzE4UzQ1NlNyX1J1Z0tiSndST3RtSDR0QXI3ZVJKeTY3MFhQYjllSVItX0ZPcDA1bVdkY21QZXRxeVlkN3J5bmV1d1BqTFBiXzJkNENJVHpXX0kzTkExUm1zdy01TU9sUHhGM1FhWnBCczhKMW85Wm1mQQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 17:32:00 GMT",
+      "lastUpdated": "Sat, 28 Nov 2026 17:32:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Saam Tv"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "weather विजांच्या कडकडाटासह वादळी पावसाची शक्यता ६ राज्यांसाठी हवामान विभागाचा अलर्ट",
       "title": "Weather Update: विजांच्या कडकडाटासह वादळी पावसाची शक्यता; ६ राज्यांसाठी हवामान विभागाचा अलर्ट",
       "summary": "Weather Update: विजांच्या कडकडाटासह वादळी पावसाची शक्यता; ६ राज्यांसाठी हवामान विभागाचा अलर्ट",
       "source": "Saam Tv",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPX3pCb3U4QVNyUGpnZzFkQlpxS01VUklRVWZQcnFreXN5d044ZmRNNmp1VWFtX1d0VnpYRHhxWWZRaE5uRFVLYnlISEVIRkdxY21PNHFCU0V3THhRVkNENl8xLXdxd05sd0Rpb21JVXJMT3hHZmkybmRTVXJyUnhFNm8zNzkyb3BtRU52ZkhONWg2cFZ0Y2R6QmE4LTQ0dm9keW16MjEwcnhUN3JZY281YzJNUUlkdndzTEd1alNTZ21RMFlERVBSY2VTNTR2X21Dc2lHREVhQ2tpWmt3eWdDSzUwZDk2ZGlOOXoyTmw5NnR2REJFdGFxeVpNUGtGcllmU3lldlo4amJfNjVsWk9nMGFRd2VtcWRUN3pOdlJXUy1VQy1QcDJIcFdUUWZCM3Nfd0530gHAAkFVX3lxTE1zdWE2NTFuc25nTUV3aDcwRDNwVHZXQ1hiODhVRlFFWXdVM2JrY3RYbXk5ZjItMEFrdFNVUmxwSV80dlJuTXFVTTVUWHJScEJURDFyb1pUSk1hblNTU21HdE1aY09JdFVGS21VUFZiV2hlcHByZE9HcmxsamFhYk9PbFcxcVNXcXJsdHY0SE9QQkx4clFBMklQc2tjZFk1NzIwOVpHcUZ4ZnFxSWI5cl9pclNIZ0Z5Ym1Ob1BveVdUTmpTbTNjY0NtcXB0RmRvQWZ4WW5WT3ZBUFJJMGxNbUlSWTg2TTZDNXJ6VXVVZUZlSUY1YTR1VFkxOUN1eEZuMm1kUzYyZlpxOXRfRGRGTU1SVDRFMklHNklpTWRVUmQycE4xWDRMWDBVenFiOE1wVTBqa2VIMllWUllwNm5FUFQ1?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 17:11:57 GMT",
-      "lastUpdated": "Sat, 28 Nov 2026 17:11:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNc3VhNjUxbnNuZ01Fd2g3MEQzcFR2V0NYYjg4VUZRRVl3VTNia2N0WG15OWYyLTBBa3RTVVJscElfNHZSbk1xVU01VFhyUnBCVEQxcm9aVEpNYW5TU1NtR3RNWmNPSXRVRkttVVBWYldoZXBwcmRPR3JsbGphYWJPT2xXMXFTV3FybHR2NEhPUEJMeHJRQTJJUHNrY2RZNTcyMDlaR3FGeGZxcUliOXJfaXJTSGdGeWJtTm9Qb3lXVE5qU20zY2NDbXFwdEZkb0FmeFluVk92QVBSSTBsTW1JUlk4Nk02QzVyelV1VWVGZUlGNWE0dVRZMTlDdXhGbjJtZFM2MmZacTl0X0RkRk1NUlQ0RTJJRzZJaU1kVVJkMnBOMVg0TFgwVXpxYjhNcFUwamtlSDJZVlJZcDZuRVBUNdIBwAJBVV95cUxNc3VhNjUxbnNuZ01Fd2g3MEQzcFR2V0NYYjg4VUZRRVl3VTNia2N0WG15OWYyLTBBa3RTVVJscElfNHZSbk1xVU01VFhyUnBCVEQxcm9aVEpNYW5TU1NtR3RNWmNPSXRVRkttVVBWYldoZXBwcmRPR3JsbGphYWJPT2xXMXFTV3FybHR2NEhPUEJMeHJRQTJJUHNrY2RZNTcyMDlaR3FGeGZxcUliOXJfaXJTSGdGeWJtTm9Qb3lXVE5qU20zY2NDbXFwdEZkb0FmeFluVk92QVBSSTBsTW1JUlk4Nk02QzVyelV1VWVGZUlGNWE0dVRZMTlDdXhGbjJtZFM2MmZacTl0X0RkRk1NUlQ0RTJJRzZJaU1kVVJkMnBOMVg0TFgwVXpxYjhNcFUwamtlSDJZVlJZcDZuRVBUNQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 17:11:00 GMT",
+      "lastUpdated": "Sat, 28 Nov 2026 17:11:00 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
@@ -855,50 +830,6 @@
       "region": "alandi",
       "sources": [
         "Dainik Prabhat"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "rain दक्षिण मध्य महाराष्ट्र मराठवाड्यात ढगाळ वातावरणासह पावसाचा अंदाज agrowon राज्यात किमा",
-      "title": "Rain Update : दक्षिण मध्य महाराष्ट्र, मराठवाड्यात ढगाळ वातावरणासह पावसाचा अंदाज| Agrowon राज्यात किमान आणि कमाल तापमानात वाढ झाल्याने थंडी कमी झाली आहे. तर काही भागात अंशत: ढगाळ वाताव",
-      "summary": "Rain Update : दक्षिण मध्य महाराष्ट्र, मराठवाड्यात ढगाळ वातावरणासह पावसाचा अंदाज| Agrowon राज्यात किमान आणि कमाल तापमानात वाढ झाल्याने थंडी कमी झाली आहे. तर काही भागात अंशत: ढगाळ वाताव",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51MEtWSDZHNGRGa29VQXNxbWs2Xy01bDk5ZU1KN1ZyRkZaWmhvT0gxTXByUUVYeEdyWV9IRmV5dmsxX2ZMenBEUGI2cGxoTVhtcDlVaERB?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 10:33:34 GMT",
-      "lastUpdated": "Sat, 28 Nov 2026 10:33:34 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "हातात प्लेट तोंडात घास जेवण करतानाच तरुणाचा घेतला जीव चाकुने सपासप वार पुणे कोर्ट हल्ल्याच",
-      "title": "हातात प्लेट, तोंडात घास, जेवण करतानाच तरुणाचा घेतला जीव, चाकुने सपासप वार, पुणे कोर्ट हल्ल्याची पुनरावृत्ती",
-      "summary": "हातात प्लेट, तोंडात घास, जेवण करतानाच तरुणाचा घेतला जीव, चाकुने सपासप वार, पुणे कोर्ट हल्ल्याची पुनरावृत्ती",
-      "source": "News18 Marathi",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcldrQThmVVNiUnNHaThhY0p2ZnVqWmY4WVd2TzI3MTN2ejhnQW1hVXZtb2pOUFRNSjk2VzF0cEhLSllSSDBiZUJXdV9neF9rcmxIbjMzYXpUcmFDZlIteS1TaHBkdzZJM3dOT1RXVVpMdm9OUzBZUDcwZjBxckpkVFlUa09yOG1wc2x6T3k5QWlxSVVOX0djQkNfSlJJeG9ON3Q1OGlTaGw5dnRHTEZtcU14QXcyYzRrZ21UWmtMNVBVZEtLYVMxM1ZMZEpKSjg?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 07:49:00 GMT",
-      "lastUpdated": "Sat, 28 Nov 2026 07:49:00 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "News18 Marathi"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -1283,34 +1214,12 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "regional daily weather report based on 0830 hours ist observations",
-      "title": "REGIONAL DAILY WEATHER REPORT (BASED ON 0830 HOURS IST OBSERVATIONS )",
-      "summary": "REGIONAL DAILY WEATHER REPORT (BASED ON 0830 HOURS IST OBSERVATIONS )",
-      "source": "IMD",
-      "sourceClass": "official",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15MWpGT3k5OVBvWnRDVVlFMDl2SUVSVHRxU2k4T0xyTUFxVy1oaDZrWnp1M3NsbFJETlJ4aENHcFNFRF93cVBlNzd5YlZXY0RvUVpXRlFyLWJINkxienc?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 19:01:56 GMT",
-      "lastUpdated": "Fri, 27 Nov 2026 19:01:56 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "IMD"
-      ],
-      "confidence": "High",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": true,
-      "action": "No immediate action required."
     }
   ],
   "summary": {
     "total": 30,
-    "alerts": 6,
-    "news": 24
+    "alerts": 7,
+    "news": 23
   },
-  "cleanedAt": "2026-11-28T17:53:15.528Z"
+  "cleanedAt": "2026-11-28T23:11:49.171Z"
 }
