@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-06T08:26:08.899Z",
+  "generatedAt": "2026-12-06T17:20:43.414Z",
   "status": "ok",
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "nagpur traffic diversion हिवाळी अधिवेशनामुळे नागपुरातील वाहतुकीत मोठे बदल या मार्गांवर प्र",
+      "title": "Nagpur Traffic Diversion: हिवाळी अधिवेशनामुळे नागपुरातील वाहतुकीत मोठे बदल; 'या' मार्गांवर प्रवेशबंदी, जाणून घ्या पर्यायी मार्ग Nagpur Traffic Diversion Changes to traffic routes in Nagpur for the Winter Session",
+      "summary": "Nagpur Traffic Diversion: हिवाळी अधिवेशनामुळे नागपुरातील वाहतुकीत मोठे बदल; 'या' मार्गांवर प्रवेशबंदी, जाणून घ्या पर्यायी मार्ग Nagpur Traffic Diversion Changes to traffic routes in Nagpur for the Winter Session",
+      "source": "Marathi Jagran",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObk92WHBNUXV6THNFN1BHT0w5QTFfbmt0MlZsZVBXWjFqMTlfOVRjVlJyeGxCNjUtdjgwVm1ldG5jckNYdGdCbHE0aUVUM3pDamFfY3RLak5DbnZJdkZzeEk0NlJXbjdIZWJIRjd0T29WZE9TTzZnYUZmeTM0ZGFybjcyUXZJMkF3QlcxNzFBVllQcDF5Nm5aX2QtQnJWVlA4WG54dVpDV0hkemk3OC1jV19uWTB4MUlrR3NXUVZRS2J5U3dVc2pZc1pnakUyZGNLX2FQblF3?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Marathi Jagran"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "road closure",
+        "route closure",
+        "blocked",
+        "diversion"
+      ],
+      "severity": "warning",
+      "category": "traffic",
+      "type": "Route Closure",
+      "icon": "🚧",
+      "critical": true,
+      "action": "Use alternate route and follow police diversion.",
+      "correlation": [
+        "Road delay or diversion possible."
+      ]
+    }
+  ],
   "news": [
     {
       "id": "crime तुझ्या घरात आत्मा सांगत भीती दाखवली दोन चिमुकल्यांसमोरच 28 वर्षीय विवाहितेने संपवलं ",
@@ -32,14 +64,170 @@
       "action": "Stay alert and follow police advisories."
     },
     {
-      "id": "रस्ता ओलांडताना हात समोर पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
-      "title": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
-      "summary": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "id": "maharashtra weather महाराष्ट्रात थंडीचा जोर होणार कमी दिवसा उन्हाचे चटके रात्री गारवा कायम",
+      "title": "Maharashtra Weather News: महाराष्ट्रात थंडीचा जोर होणार कमी; दिवसा उन्हाचे चटके, रात्री गारवा कायम, जाणून घ्या हवामानाचा अंदाज",
+      "summary": "Maharashtra Weather News: महाराष्ट्रात थंडीचा जोर होणार कमी; दिवसा उन्हाचे चटके, रात्री गारवा कायम, जाणून घ्या हवामानाचा अंदाज",
+      "source": "Prahaar.in",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcnVpekVqRWNfMGY3UUVpV3ZTalF3N0c2d01OSVZyOTFDOG9XNDJUblAwMmFHOWt0SWh0UzhsWlVvQWJVMnhTbUIyc3dtQ1BBUDc1UEd3MVdIc0pkaGgxM2hjeFpXRXlwcE43SW5hRkl4Y3JnbEgzWGU5TnJaa2gwV2xPT3hZMnRMUTJQV2tFZzFtVDY2ZGd2c3lhMnZyRGRxeHI4bXdRQmFTLXhxMDNrbGpKTzUwTHI5QTFyN0l6aFE3YWJlSmctYU5JRDBXUHNmbHJhUWxYUUJ2MUI2X1FJN0dQRUdTQ041Tnc?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:10:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 16:10:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Prahaar.in"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "किरकोळ कारणावरून वाद मित्रानेच मित्राचा केला खून ६ तासांत गुन्ह्याचा छडा तिघांना बेड्या",
+      "title": "Pune: किरकोळ कारणावरून वाद, मित्रानेच मित्राचा केला खून, ६ तासांत गुन्ह्याचा छडा, तिघांना बेड्या",
+      "summary": "Pune: किरकोळ कारणावरून वाद, मित्रानेच मित्राचा केला खून, ६ तासांत गुन्ह्याचा छडा, तिघांना बेड्या",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYy1IU2k1ajdYcndrUkc4YmlLQm00T1VfRWR3RU9ESFZXV0RBNGE5ZTB1ZTZLQmNERFVsaUx1c29RdGYtaldiWF9FbmdoYngyZS01NDFHUXI3VVZuZWo4b3N4eEc4bU9weFNNZFRmeUFfTTRpdi1tWi02S2pVcDJCQi0xOVJlSVE2dGdBd0Rqd3ZsSl92TWo4N3VOdms1djJBTTJ5Q0pEY0t1dE91SHc2a1RLTjBlSDdwejJPWXp6dm9LUnhRbG9pd0prbV9rSEFaRndTTmhkR29JLWNRcWVJdV8zTQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 15:50:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 15:50:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "weather alert महाराष्ट्रात हे पहिल्यांदाच घडतंय डिसेंबरमध्ये पुन्हा वारं फिरलं हवामान विभा",
+      "title": "Weather Alert: महाराष्ट्रात हे पहिल्यांदाच घडतंय, डिसेंबरमध्ये पुन्हा वारं फिरलं, हवामान विभागाचा नवा अलर्ट",
+      "summary": "Weather Alert: महाराष्ट्रात हे पहिल्यांदाच घडतंय, डिसेंबरमध्ये पुन्हा वारं फिरलं, हवामान विभागाचा नवा अलर्ट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOEh3cmtUUVlVeVB5U19QN21jOGVLay1YQlJ3Zmg4ekN2Rm9mVGIwZEZGSEdEU2xPelhHSjRCMzNBRGQ4d2FuMXVxQ0FOam1RaVZ5ZFV5Unhjb25HZGtYZGZKM3puZ3lpUW1leldPZTQ1WWpYTU9ycTJ2aHgyNmJ3ZWtJaUdiTUVXUHRJWFM0b2tvcXB3cFl4emRaVGpKQ0tzSUQ2YmZjTGthQkhKaENZQ1BvUWhra3RRbF9MVTBsN2sxemtjUlU4WjZ4NEJId3RUSFZybkdDV3pHQzZHYU9rUWd5WUlqR2JOUHg3dHUzd2ZqeXJVWGtnU1E4QW9YUQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 15:11:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 15:11:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "mulshi dam मुळशी धरणातील पाण्याने पुणे हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "title": "Mulshi Dam : मुळशी धरणातील पाण्याने पुणे, हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "summary": "Mulshi Dam : मुळशी धरणातील पाण्याने पुणे, हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "source": "Esakal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdU1lcnBqbEtleHJhODM2bi0tbUtpeG5ncjNldzktTjdjeF9qc3hIM3V0M3FKelBwVzZhWFF4WnlPOEstZ3BJOFl5b2s2T1oxS1RselZ6UGZhcnJaTk9xMUx1S21UOUJrTXdwZ1ZLVTBkM3hDOVFMeVk3eVBUU1RyNFZXOXdrc0lOa1RxNDhRUDd4aEJ2bzB3a0Nyc24wUTg?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 14:06:17 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 14:06:17 GMT",
+      "areas": [
+        "Mulshi"
+      ],
+      "region": "pune",
+      "sources": [
+        "Esakal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "weather forecast tomorrow december 7 2026 dense fog alert in delhi punjab haryana and seve",
+      "title": "Weather forecast tomorrow (December 7, 2026): Dense fog alert in Delhi, Punjab, Haryana and several states",
+      "summary": "Weather forecast tomorrow (December 7, 2026): Dense fog alert in Delhi, Punjab, Haryana and several states",
+      "source": "The Economic Times",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQeFVyRDBsVFRiVURsd1NIRnB3SHItY2JqcUdvTXRJTVFOVXZuWHZWOHh0SWZNc1N4M1Jla0VfWnhsQzNkbVFmX0N4Uml2ZF9LZ1dTLXJ1THBUOWpwSXNIWGd1SGl5THNIWVNtRXZaUTljd1hKelBubTQ4MHVDSGZpRlZjVElFN0cwRXgwZUVHa01DT2NfYlVvVW1INHdNRnBGRkJWMDE5M1ZGYXNGcVc4aWROZzZ3QVRBTXdyUG81RWZVSkRjcHBFb0pQWkZ1NGFFQ293eFBqZVlzb0EzUklvSmpUSW9EYnZoWFNFb2ktMTdqc2pRRUVXc0w5Z2hJZ3A0VEpBanBMU0JJeExLYUlQc19uVnNTYjDSAZcCQVVfeXFMUHhVckQwbFRUYlVEbHdTSEZwd0hyLWNianFHb010SU1RTlV2blh2Vjh4dElmTXNTeDNSZWtFX1p4bEMzZG1RZl9DeFJpdmRfS2dXUy1ydUxwVDlqcElzSFhndUhpeUxzSFlTbUV2WlE5Y3dYSnpQbm00ODB1Q0hmaUZWY1RJRTdHMEV4MGVFR2tNQ09jX2JVb1VtSDR3TUZwRkZCVjAxOTNWRmFzRnFXOGlkTmc2d0FUQU13clBvNUVmVUpEY3BwRW9KUFpGdTRhRUNvd3hQamVZc29BM1JJb0pqVElvRGJ2aFhTRW9pLTE3anNqUUVFV3NMOWdoSWdwNFRKQWpwTFNCSXhMS2FJUHNfblZzU2Iw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 11:57:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 11:57:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "The Economic Times"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे बालेवाडीमध्ये डंपर अंगावरून गेल्याचे एकाचा मृत्यू ही घटना रविवारी दुपारी दोन वाजण्याच",
+      "title": "पुणे : बालेवाडीमध्ये डंपर अंगावरून गेल्याचे एकाचा मृत्यू ही घटना रविवारी दुपारी दोन वाजण्याच्या सुमारास घडली असून डंपर अंगावरून गेल्याचे एकाचा मृत्यू झाल्याची माहिती प्रत्यक्षदर्शी",
+      "summary": "पुणे : बालेवाडीमध्ये डंपर अंगावरून गेल्याचे एकाचा मृत्यू ही घटना रविवारी दुपारी दोन वाजण्याच्या सुमारास घडली असून डंपर अंगावरून गेल्याचे एकाचा मृत्यू झाल्याची माहिती प्रत्यक्षदर्शी",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XRWhTQ01iYVdiTmlFU2xKMzFWeW5zVmJ3VlA2Umo4RDdZRWhaMlJHTzBzOWJUTFp4MHpEcjhTd1VSd1EwdWllbjNCbWFVN1k1LVQyWjl3?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 10:32:56 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 10:32:56 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "रस्ता ओलांडताना हात समोर छोट्याशा कृतीने वाचेल प्राण",
+      "title": "रस्ता ओलांडताना 'हात समोर', छोट्याशा कृतीने वाचेल प्राण...!",
+      "summary": "रस्ता ओलांडताना 'हात समोर', छोट्याशा कृतीने वाचेल प्राण...!",
       "source": "Lokmat.com",
       "sourceClass": "news",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUJnaXY0SXZEVTN3VzRFSWdiaklGcDFaOURGSzU4NEx5TG9idXlTTkUzRUIwU1FqV2h5TVNXemJ5N1J5NGZta1dGQ3RQZFMwSzBLcVJRV2FpdDRGTlJVS21ob1dhcm4yUm5BVGdIZjRKWElLQUJ3a3d4cVBxMlFKTjNodVdOeU5QeXJkLXZ3Z2FnNWlfR284WWFEQzdmYnlQS1k0WURzRFlZb3VPR194UnRSNm96bXE5MnpqWXFCZEvSAcYBQVVfeXFMUDFKdTc3RDhXVmIyb2pLcWpoS0dYaWdSb2NYdExwS3FvbUp0aGxtQWtpUWxXV0ZKTlh6M0MxWWZFMXdDdnk0Tk5YZDQyLU5iZGhUWkY4aEgwNGgtZ0VNcHNBcmkzRGc2ODY2S3l2SFRnNTdYMDdyeXMyeVotdUJyN2k5dndEYXljZnZwRjNtWmNKcHhUT29VQ0FWRmU1NVlmNElMY3dkY2dqWGdHdXhIR1J5YVJaQ05POHRjNTROd0FkejdFcHNB?oc=5",
       "pubDate": "Sun, 06 Dec 2026 06:41:00 GMT",
       "lastUpdated": "Sun, 06 Dec 2026 06:41:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Lokmat.com"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "रस्ता ओलांडताना हात समोर पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "title": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "summary": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "source": "Lokmat.com",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUp1NzdEOFdWYjJvaktxamhLR1hpZ1JvY1h0THBLcW9tSnRobG1Ba2lRbFdXRkpOWHozQzFZZkUxd0N2eTROTlhkNDItTmJkaFRaRjhoSDA0aC1nRU1wc0FyaTNEZzY4NjZLeXZIVGc1N1gwN3J5czJ5Wi11QnI3aTl2d0RheWNmdnBGM21aY0pweFRPb1VDQVZGZTU1WWY0SUxjd2RjZ2pYZ0d1eEhHUnlhUlpDTk84dGM1NE53QWR6N0Vwc0HSAcYBQVVfeXFMUDFKdTc3RDhXVmIyb2pLcWpoS0dYaWdSb2NYdExwS3FvbUp0aGxtQWtpUWxXV0ZKTlh6M0MxWWZFMXdDdnk0Tk5YZDQyLU5iZGhUWkY4aEgwNGgtZ0VNcHNBcmkzRGc2ODY2S3l2SFRnNTdYMDdyeXMyeVotdUJyN2k5dndEYXljZnZwRjNtWmNKcHhUT29VQ0FWRmU1NVlmNElMY3dkY2dqWGdHdXhIR1J5YVJaQ05POHRjNTROd0FkejdFcHNB?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 06:40:17 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 06:40:17 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
@@ -66,6 +254,50 @@
       "region": "pune",
       "sources": [
         "Navarashtra"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "punavale पुनावळेकरांचा श्वासात सिमेंट धूळ जांबे गावाच् या हद्दीत अनेक हाॅटमिक्सिंग प् लांट",
+      "title": "Punavale: पुनावळेकरांचा श्वासात सिमेंट, धूळ; जांबे गावाच्‍या हद्दीत अनेक हाॅटमिक्सिंग प्‍लांट",
+      "summary": "Punavale: पुनावळेकरांचा श्वासात सिमेंट, धूळ; जांबे गावाच्‍या हद्दीत अनेक हाॅटमिक्सिंग प्‍लांट",
+      "source": "Dainik Prabhat",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVFRVDREWDd6ZWY2dkVhcFFwUk9TUnl4ZW40aUhqWGg2NWVVLVdMODhncHN3NDIwbkhsVzJSSkFzbEVMeVh2LUl0eGtQckVHWW1BdUNlZWNfWU9fVUtzOTg4aVZRNWNkWmlLMExwR1dzOHhUcHFCQXg0SDBESW1ZeTNGQzhMeXZkWlZ5azZyMWpqYlRwcGgxVjB4U0tlSF8tYlN5Vk52ZVBRWTllbXNvTW8tVWFEYVpRLW1aaHZ5ajlKZ0NWWDVlc0FBR0VoVG5JUXllQzhMSQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 02:39:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 02:39:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Dainik Prabhat"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "sangli ९ लाखांवर वाहनांचा ६८ कोटी दंड थकीत",
+      "title": "Sangli News : ९ लाखांवर वाहनांचा ६८ कोटी दंड थकीत",
+      "summary": "Sangli News : ९ लाखांवर वाहनांचा ६८ कोटी दंड थकीत",
+      "source": "Pudhari News",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2djZGl2WGl4TUhzc3pNNmsyZEZxenJ1YVloU3ZWYmFhUk82NjVCci1SVWJYVEZ3NEIzV3BDWmt4ZDJiQlNQSWFJM0lvMkZEb1hUQ3dGcHk4VWJTN2tXMHczVGV1Xzl2Q1B5bVY1UHRKZk5BN1pnUG53TWhGaXJlMXgtVkdOT21JdWlyd3JQZnB1OXdTSVBDVTRXZ0N6WFQ1YlhNajNYcUN5SDZtVE5pdjJZSEdyUk9QSzZHXzRXSGl3Vm5Wb2NKMFVKams?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 00:36:44 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 00:36:44 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Pudhari News"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -143,119 +375,37 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "भरधाव ट्रकला आग २६ जणांचा होरपळून मृत्यू",
-      "title": "भरधाव ट्रकला आग; २६ जणांचा होरपळून मृत्यू",
-      "summary": "भरधाव ट्रकला आग; २६ जणांचा होरपळून मृत्यू",
-      "source": "पुरोगामी विचाराचे एकमत",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUg2Y3lBVFE0WWkzR1MwNWZvZE9rWmlaVi04dkhoRE12Vk5lOW5VZDVuRUQ5QS1sTTFiU3hvWmt3NXJxM01HeU9sRGlKTmt1M3FmTFlDcG84YUtLeUJBVVRzcHRaTFl3bFFyQzF1WjF3V2pYZkRJNnF1SzVfUkMxMjV4cFUyTmFPN2c?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 13:15:51 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 13:15:51 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "पुरोगामी विचाराचे एकमत"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "weather alert महाराष्ट्रात अचानक बदलली हवा रविवारी उत्तरेतून येतंय संकट हवामान विभागाचा अल",
-      "title": "Weather Alert : महाराष्ट्रात अचानक बदलली हवा, रविवारी उत्तरेतून येतंय संकट, हवामान विभागाचा अलर्ट",
-      "summary": "Weather Alert : महाराष्ट्रात अचानक बदलली हवा, रविवारी उत्तरेतून येतंय संकट, हवामान विभागाचा अलर्ट",
-      "source": "News18 Marathi",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV2dlZVplODJGZTlxM0Njc1Fyb3dPdkRVZVNDdVhMNDludVNSMjRxblF3bnV0WXc3X1B0am9hQzZ1OHRYUmlfOEFhdlNucGlDaGZHTUNRUmRTc2I1UDZ6NGRVLWpIaHQ0Ymx0SEdIV2psYk5OU3dNbXFka21kRl9wX0pBN0pVWEdmV0hRNjdublpsb2RzdF81enhlRVRrNDBnc3RfSG5MU0VzUlI5VnZsNDZfQU1JYkxuN2UwdnpVWXdmWkRMcXlHSGd6b0NxWkdtcHN6dmtUa0tlOFc2cmZPRVg5b0V5MWdVRWhrM3lhWk1HTEY5Tnc?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:52:00 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 12:52:00 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "News18 Marathi"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे सोलापूर महामार्गावर वाहतूक कोंडीचा विळखा हडपसर लोणी काळभोर उरुळी कांचनमध्ये वाहतूक नि",
-      "title": "पुणे-सोलापूर महामार्गावर वाहतूक कोंडीचा विळखा! हडपसर, लोणी काळभोर, उरुळी कांचनमध्ये वाहतूक नियमनाचा बोजवारा; पोलीस नेमके करतात काय?",
-      "summary": "पुणे-सोलापूर महामार्गावर वाहतूक कोंडीचा विळखा! हडपसर, लोणी काळभोर, उरुळी कांचनमध्ये वाहतूक नियमनाचा बोजवारा; पोलीस नेमके करतात काय?",
-      "source": "Pune Prime News",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUVFBRDdOWFdId01YcTdiUFlOcU5LV1lSYW9jLTZUaGw5eW1WSWFqRkN5NWUzaEtjcW16Q0ZzeS14MzI2Rkd1Q01XZGU3b3FOUkoyWllDRHhCTzlIdzA2bjRRZ2hONTA5MXJ2U1l4dWVzY25hcjdMeng3OWFjSjZ3VFg4d0t6bFliaC04MjdpYmNjczVDSXR3T2FsRUctOWFUODVub1BtUHNQa3JqWDFrVVduWG1fZ1NXMF9CUEt3WldIQWtvNlQ3dEVOLWdweTJXSEIzUkp5cGFDR0xQbDlhckI5aHl2a2F2bUNYN3hPbldYQ0RYQTNXcThBYldkZW9MQ0NhMzBUaTg3VXVMRVF6OHU0UUVyeHFab0g0ZXZ4WjdDU01YaWR1V3ZqVGJiSklJbXV1bS1GSUU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:51:34 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 12:51:34 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Pune Prime News"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "चीनमध्ये भीषण अपघात सुरंगमध्ये ट्रकने घेतला पेट आगीच्या धुरामुळे 26 जणांचा मृत्यू",
-      "title": "चीनमध्ये भीषण अपघात! सुरंगमध्ये ट्रकने घेतला पेट; आगीच्या धुरामुळे 26 जणांचा मृत्यू",
-      "summary": "चीनमध्ये भीषण अपघात! सुरंगमध्ये ट्रकने घेतला पेट; आगीच्या धुरामुळे 26 जणांचा मृत्यू",
-      "source": "Deshonnati",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcFNNdG43MmJvSEJRX1UyMm11NHkzOWxZRFBnZWF0bnM0cEt1RkhfV3JRUmdkM01uX0xEUGxlMHpXdTV5V2Z0a05ROHZ1alRhNmVTMGpYQUFLMDlMdDByU0RiOVdlZDlETFdaWF9xNkJXdjgwaHc?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:46:51 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 08:46:51 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Deshonnati"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे काळेवाडी फाट्यावर महिलेचा हायव्होल्टेज ड्रामा वाहतूक ठप्प व्हिडिओ व्हायरल पिंपरी चिंच",
-      "title": "पुणे : काळेवाडी फाट्यावर महिलेचा हायव्होल्टेज ड्रामा; वाहतूक ठप्प, व्हिडिओ व्हायरल! पिंपरी-चिंचवडमधील काळेवाडी फाटा येथे गुरुवारी रात्री एका महिलेनेभररस्त्यात गोंधळ घालत शिवीगाळ के",
-      "summary": "पुणे : काळेवाडी फाट्यावर महिलेचा हायव्होल्टेज ड्रामा; वाहतूक ठप्प, व्हिडिओ व्हायरल! पिंपरी-चिंचवडमधील काळेवाडी फाटा येथे गुरुवारी रात्री एका महिलेनेभररस्त्यात गोंधळ घालत शिवीगाळ के",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByT2hveTBaQklfNTctOTM2NUR2SUI3YjcwR01XQlZKUm1qa09UZTFYM1pONFNfdG8xX000WXlUU1NSUlliZTJaSVk1OHBaZ0J4NWZGdzJ3?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:41:30 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 08:41:30 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
     }
   ],
   "incidents": [
+    {
+      "id": "nagpur traffic diversion हिवाळी अधिवेशनामुळे नागपुरातील वाहतुकीत मोठे बदल या मार्गांवर प्र",
+      "title": "Nagpur Traffic Diversion: हिवाळी अधिवेशनामुळे नागपुरातील वाहतुकीत मोठे बदल; 'या' मार्गांवर प्रवेशबंदी, जाणून घ्या पर्यायी मार्ग Nagpur Traffic Diversion Changes to traffic routes in Nagpur for the Winter Session",
+      "summary": "Nagpur Traffic Diversion: हिवाळी अधिवेशनामुळे नागपुरातील वाहतुकीत मोठे बदल; 'या' मार्गांवर प्रवेशबंदी, जाणून घ्या पर्यायी मार्ग Nagpur Traffic Diversion Changes to traffic routes in Nagpur for the Winter Session",
+      "source": "Marathi Jagran",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObk92WHBNUXV6THNFN1BHT0w5QTFfbmt0MlZsZVBXWjFqMTlfOVRjVlJyeGxCNjUtdjgwVm1ldG5jckNYdGdCbHE0aUVUM3pDamFfY3RLak5DbnZJdkZzeEk0NlJXbjdIZWJIRjd0T29WZE9TTzZnYUZmeTM0ZGFybjcyUXZJMkF3QlcxNzFBVllQcDF5Nm5aX2QtQnJWVlA4WG54dVpDV0hkemk3OC1jV19uWTB4MUlrR3NXUVZRS2J5U3dVc2pZc1pnakUyZGNLX2FQblF3?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Marathi Jagran"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "road closure",
+        "route closure",
+        "blocked",
+        "diversion"
+      ],
+      "severity": "warning",
+      "category": "traffic",
+      "type": "Route Closure",
+      "icon": "🚧",
+      "critical": true,
+      "action": "Use alternate route and follow police diversion."
+    },
     {
       "id": "crime तुझ्या घरात आत्मा सांगत भीती दाखवली दोन चिमुकल्यांसमोरच 28 वर्षीय विवाहितेने संपवलं ",
       "title": "Pune Crime : 'तुझ्या घरात आत्मा' सांगत भीती दाखवली; दोन चिमुकल्यांसमोरच 28 वर्षीय विवाहितेने संपवलं जीवन, पुण्यात एकच खळबळ!",
@@ -285,14 +435,170 @@
       "action": "Stay alert and follow police advisories."
     },
     {
-      "id": "रस्ता ओलांडताना हात समोर पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
-      "title": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
-      "summary": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "id": "maharashtra weather महाराष्ट्रात थंडीचा जोर होणार कमी दिवसा उन्हाचे चटके रात्री गारवा कायम",
+      "title": "Maharashtra Weather News: महाराष्ट्रात थंडीचा जोर होणार कमी; दिवसा उन्हाचे चटके, रात्री गारवा कायम, जाणून घ्या हवामानाचा अंदाज",
+      "summary": "Maharashtra Weather News: महाराष्ट्रात थंडीचा जोर होणार कमी; दिवसा उन्हाचे चटके, रात्री गारवा कायम, जाणून घ्या हवामानाचा अंदाज",
+      "source": "Prahaar.in",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcnVpekVqRWNfMGY3UUVpV3ZTalF3N0c2d01OSVZyOTFDOG9XNDJUblAwMmFHOWt0SWh0UzhsWlVvQWJVMnhTbUIyc3dtQ1BBUDc1UEd3MVdIc0pkaGgxM2hjeFpXRXlwcE43SW5hRkl4Y3JnbEgzWGU5TnJaa2gwV2xPT3hZMnRMUTJQV2tFZzFtVDY2ZGd2c3lhMnZyRGRxeHI4bXdRQmFTLXhxMDNrbGpKTzUwTHI5QTFyN0l6aFE3YWJlSmctYU5JRDBXUHNmbHJhUWxYUUJ2MUI2X1FJN0dQRUdTQ041Tnc?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:10:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 16:10:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Prahaar.in"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "किरकोळ कारणावरून वाद मित्रानेच मित्राचा केला खून ६ तासांत गुन्ह्याचा छडा तिघांना बेड्या",
+      "title": "Pune: किरकोळ कारणावरून वाद, मित्रानेच मित्राचा केला खून, ६ तासांत गुन्ह्याचा छडा, तिघांना बेड्या",
+      "summary": "Pune: किरकोळ कारणावरून वाद, मित्रानेच मित्राचा केला खून, ६ तासांत गुन्ह्याचा छडा, तिघांना बेड्या",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYy1IU2k1ajdYcndrUkc4YmlLQm00T1VfRWR3RU9ESFZXV0RBNGE5ZTB1ZTZLQmNERFVsaUx1c29RdGYtaldiWF9FbmdoYngyZS01NDFHUXI3VVZuZWo4b3N4eEc4bU9weFNNZFRmeUFfTTRpdi1tWi02S2pVcDJCQi0xOVJlSVE2dGdBd0Rqd3ZsSl92TWo4N3VOdms1djJBTTJ5Q0pEY0t1dE91SHc2a1RLTjBlSDdwejJPWXp6dm9LUnhRbG9pd0prbV9rSEFaRndTTmhkR29JLWNRcWVJdV8zTQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 15:50:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 15:50:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "weather alert महाराष्ट्रात हे पहिल्यांदाच घडतंय डिसेंबरमध्ये पुन्हा वारं फिरलं हवामान विभा",
+      "title": "Weather Alert: महाराष्ट्रात हे पहिल्यांदाच घडतंय, डिसेंबरमध्ये पुन्हा वारं फिरलं, हवामान विभागाचा नवा अलर्ट",
+      "summary": "Weather Alert: महाराष्ट्रात हे पहिल्यांदाच घडतंय, डिसेंबरमध्ये पुन्हा वारं फिरलं, हवामान विभागाचा नवा अलर्ट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOEh3cmtUUVlVeVB5U19QN21jOGVLay1YQlJ3Zmg4ekN2Rm9mVGIwZEZGSEdEU2xPelhHSjRCMzNBRGQ4d2FuMXVxQ0FOam1RaVZ5ZFV5Unhjb25HZGtYZGZKM3puZ3lpUW1leldPZTQ1WWpYTU9ycTJ2aHgyNmJ3ZWtJaUdiTUVXUHRJWFM0b2tvcXB3cFl4emRaVGpKQ0tzSUQ2YmZjTGthQkhKaENZQ1BvUWhra3RRbF9MVTBsN2sxemtjUlU4WjZ4NEJId3RUSFZybkdDV3pHQzZHYU9rUWd5WUlqR2JOUHg3dHUzd2ZqeXJVWGtnU1E4QW9YUQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 15:11:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 15:11:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "mulshi dam मुळशी धरणातील पाण्याने पुणे हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "title": "Mulshi Dam : मुळशी धरणातील पाण्याने पुणे, हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "summary": "Mulshi Dam : मुळशी धरणातील पाण्याने पुणे, हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "source": "Esakal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdU1lcnBqbEtleHJhODM2bi0tbUtpeG5ncjNldzktTjdjeF9qc3hIM3V0M3FKelBwVzZhWFF4WnlPOEstZ3BJOFl5b2s2T1oxS1RselZ6UGZhcnJaTk9xMUx1S21UOUJrTXdwZ1ZLVTBkM3hDOVFMeVk3eVBUU1RyNFZXOXdrc0lOa1RxNDhRUDd4aEJ2bzB3a0Nyc24wUTg?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 14:06:17 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 14:06:17 GMT",
+      "areas": [
+        "Mulshi"
+      ],
+      "region": "pune",
+      "sources": [
+        "Esakal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "weather forecast tomorrow december 7 2026 dense fog alert in delhi punjab haryana and seve",
+      "title": "Weather forecast tomorrow (December 7, 2026): Dense fog alert in Delhi, Punjab, Haryana and several states",
+      "summary": "Weather forecast tomorrow (December 7, 2026): Dense fog alert in Delhi, Punjab, Haryana and several states",
+      "source": "The Economic Times",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQeFVyRDBsVFRiVURsd1NIRnB3SHItY2JqcUdvTXRJTVFOVXZuWHZWOHh0SWZNc1N4M1Jla0VfWnhsQzNkbVFmX0N4Uml2ZF9LZ1dTLXJ1THBUOWpwSXNIWGd1SGl5THNIWVNtRXZaUTljd1hKelBubTQ4MHVDSGZpRlZjVElFN0cwRXgwZUVHa01DT2NfYlVvVW1INHdNRnBGRkJWMDE5M1ZGYXNGcVc4aWROZzZ3QVRBTXdyUG81RWZVSkRjcHBFb0pQWkZ1NGFFQ293eFBqZVlzb0EzUklvSmpUSW9EYnZoWFNFb2ktMTdqc2pRRUVXc0w5Z2hJZ3A0VEpBanBMU0JJeExLYUlQc19uVnNTYjDSAZcCQVVfeXFMUHhVckQwbFRUYlVEbHdTSEZwd0hyLWNianFHb010SU1RTlV2blh2Vjh4dElmTXNTeDNSZWtFX1p4bEMzZG1RZl9DeFJpdmRfS2dXUy1ydUxwVDlqcElzSFhndUhpeUxzSFlTbUV2WlE5Y3dYSnpQbm00ODB1Q0hmaUZWY1RJRTdHMEV4MGVFR2tNQ09jX2JVb1VtSDR3TUZwRkZCVjAxOTNWRmFzRnFXOGlkTmc2d0FUQU13clBvNUVmVUpEY3BwRW9KUFpGdTRhRUNvd3hQamVZc29BM1JJb0pqVElvRGJ2aFhTRW9pLTE3anNqUUVFV3NMOWdoSWdwNFRKQWpwTFNCSXhMS2FJUHNfblZzU2Iw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 11:57:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 11:57:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "The Economic Times"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे बालेवाडीमध्ये डंपर अंगावरून गेल्याचे एकाचा मृत्यू ही घटना रविवारी दुपारी दोन वाजण्याच",
+      "title": "पुणे : बालेवाडीमध्ये डंपर अंगावरून गेल्याचे एकाचा मृत्यू ही घटना रविवारी दुपारी दोन वाजण्याच्या सुमारास घडली असून डंपर अंगावरून गेल्याचे एकाचा मृत्यू झाल्याची माहिती प्रत्यक्षदर्शी",
+      "summary": "पुणे : बालेवाडीमध्ये डंपर अंगावरून गेल्याचे एकाचा मृत्यू ही घटना रविवारी दुपारी दोन वाजण्याच्या सुमारास घडली असून डंपर अंगावरून गेल्याचे एकाचा मृत्यू झाल्याची माहिती प्रत्यक्षदर्शी",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XRWhTQ01iYVdiTmlFU2xKMzFWeW5zVmJ3VlA2Umo4RDdZRWhaMlJHTzBzOWJUTFp4MHpEcjhTd1VSd1EwdWllbjNCbWFVN1k1LVQyWjl3?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 10:32:56 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 10:32:56 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "रस्ता ओलांडताना हात समोर छोट्याशा कृतीने वाचेल प्राण",
+      "title": "रस्ता ओलांडताना 'हात समोर', छोट्याशा कृतीने वाचेल प्राण...!",
+      "summary": "रस्ता ओलांडताना 'हात समोर', छोट्याशा कृतीने वाचेल प्राण...!",
       "source": "Lokmat.com",
       "sourceClass": "news",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUJnaXY0SXZEVTN3VzRFSWdiaklGcDFaOURGSzU4NEx5TG9idXlTTkUzRUIwU1FqV2h5TVNXemJ5N1J5NGZta1dGQ3RQZFMwSzBLcVJRV2FpdDRGTlJVS21ob1dhcm4yUm5BVGdIZjRKWElLQUJ3a3d4cVBxMlFKTjNodVdOeU5QeXJkLXZ3Z2FnNWlfR284WWFEQzdmYnlQS1k0WURzRFlZb3VPR194UnRSNm96bXE5MnpqWXFCZEvSAcYBQVVfeXFMUDFKdTc3RDhXVmIyb2pLcWpoS0dYaWdSb2NYdExwS3FvbUp0aGxtQWtpUWxXV0ZKTlh6M0MxWWZFMXdDdnk0Tk5YZDQyLU5iZGhUWkY4aEgwNGgtZ0VNcHNBcmkzRGc2ODY2S3l2SFRnNTdYMDdyeXMyeVotdUJyN2k5dndEYXljZnZwRjNtWmNKcHhUT29VQ0FWRmU1NVlmNElMY3dkY2dqWGdHdXhIR1J5YVJaQ05POHRjNTROd0FkejdFcHNB?oc=5",
       "pubDate": "Sun, 06 Dec 2026 06:41:00 GMT",
       "lastUpdated": "Sun, 06 Dec 2026 06:41:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Lokmat.com"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "रस्ता ओलांडताना हात समोर पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "title": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "summary": "रस्ता ओलांडताना 'हात समोर', पुणेकरांचा प्रवास होणार अधिक सुरक्षित",
+      "source": "Lokmat.com",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUp1NzdEOFdWYjJvaktxamhLR1hpZ1JvY1h0THBLcW9tSnRobG1Ba2lRbFdXRkpOWHozQzFZZkUxd0N2eTROTlhkNDItTmJkaFRaRjhoSDA0aC1nRU1wc0FyaTNEZzY4NjZLeXZIVGc1N1gwN3J5czJ5Wi11QnI3aTl2d0RheWNmdnBGM21aY0pweFRPb1VDQVZGZTU1WWY0SUxjd2RjZ2pYZ0d1eEhHUnlhUlpDTk84dGM1NE53QWR6N0Vwc0HSAcYBQVVfeXFMUDFKdTc3RDhXVmIyb2pLcWpoS0dYaWdSb2NYdExwS3FvbUp0aGxtQWtpUWxXV0ZKTlh6M0MxWWZFMXdDdnk0Tk5YZDQyLU5iZGhUWkY4aEgwNGgtZ0VNcHNBcmkzRGc2ODY2S3l2SFRnNTdYMDdyeXMyeVotdUJyN2k5dndEYXljZnZwRjNtWmNKcHhUT29VQ0FWRmU1NVlmNElMY3dkY2dqWGdHdXhIR1J5YVJaQ05POHRjNTROd0FkejdFcHNB?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 06:40:17 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 06:40:17 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
@@ -319,6 +625,50 @@
       "region": "pune",
       "sources": [
         "Navarashtra"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "punavale पुनावळेकरांचा श्वासात सिमेंट धूळ जांबे गावाच् या हद्दीत अनेक हाॅटमिक्सिंग प् लांट",
+      "title": "Punavale: पुनावळेकरांचा श्वासात सिमेंट, धूळ; जांबे गावाच्‍या हद्दीत अनेक हाॅटमिक्सिंग प्‍लांट",
+      "summary": "Punavale: पुनावळेकरांचा श्वासात सिमेंट, धूळ; जांबे गावाच्‍या हद्दीत अनेक हाॅटमिक्सिंग प्‍लांट",
+      "source": "Dainik Prabhat",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVFRVDREWDd6ZWY2dkVhcFFwUk9TUnl4ZW40aUhqWGg2NWVVLVdMODhncHN3NDIwbkhsVzJSSkFzbEVMeVh2LUl0eGtQckVHWW1BdUNlZWNfWU9fVUtzOTg4aVZRNWNkWmlLMExwR1dzOHhUcHFCQXg0SDBESW1ZeTNGQzhMeXZkWlZ5azZyMWpqYlRwcGgxVjB4U0tlSF8tYlN5Vk52ZVBRWTllbXNvTW8tVWFEYVpRLW1aaHZ5ajlKZ0NWWDVlc0FBR0VoVG5JUXllQzhMSQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 02:39:00 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 02:39:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Dainik Prabhat"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "sangli ९ लाखांवर वाहनांचा ६८ कोटी दंड थकीत",
+      "title": "Sangli News : ९ लाखांवर वाहनांचा ६८ कोटी दंड थकीत",
+      "summary": "Sangli News : ९ लाखांवर वाहनांचा ६८ कोटी दंड थकीत",
+      "source": "Pudhari News",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2djZGl2WGl4TUhzc3pNNmsyZEZxenJ1YVloU3ZWYmFhUk82NjVCci1SVWJYVEZ3NEIzV3BDWmt4ZDJiQlNQSWFJM0lvMkZEb1hUQ3dGcHk4VWJTN2tXMHczVGV1Xzl2Q1B5bVY1UHRKZk5BN1pnUG53TWhGaXJlMXgtVkdOT21JdWlyd3JQZnB1OXdTSVBDVTRXZ0N6WFQ1YlhNajNYcUN5SDZtVE5pdjJZSEdyUk9QSzZHXzRXSGl3Vm5Wb2NKMFVKams?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 00:36:44 GMT",
+      "lastUpdated": "Sun, 06 Dec 2026 00:36:44 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Pudhari News"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -396,122 +746,12 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "भरधाव ट्रकला आग २६ जणांचा होरपळून मृत्यू",
-      "title": "भरधाव ट्रकला आग; २६ जणांचा होरपळून मृत्यू",
-      "summary": "भरधाव ट्रकला आग; २६ जणांचा होरपळून मृत्यू",
-      "source": "पुरोगामी विचाराचे एकमत",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUg2Y3lBVFE0WWkzR1MwNWZvZE9rWmlaVi04dkhoRE12Vk5lOW5VZDVuRUQ5QS1sTTFiU3hvWmt3NXJxM01HeU9sRGlKTmt1M3FmTFlDcG84YUtLeUJBVVRzcHRaTFl3bFFyQzF1WjF3V2pYZkRJNnF1SzVfUkMxMjV4cFUyTmFPN2c?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 13:15:51 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 13:15:51 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "पुरोगामी विचाराचे एकमत"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "weather alert महाराष्ट्रात अचानक बदलली हवा रविवारी उत्तरेतून येतंय संकट हवामान विभागाचा अल",
-      "title": "Weather Alert : महाराष्ट्रात अचानक बदलली हवा, रविवारी उत्तरेतून येतंय संकट, हवामान विभागाचा अलर्ट",
-      "summary": "Weather Alert : महाराष्ट्रात अचानक बदलली हवा, रविवारी उत्तरेतून येतंय संकट, हवामान विभागाचा अलर्ट",
-      "source": "News18 Marathi",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV2dlZVplODJGZTlxM0Njc1Fyb3dPdkRVZVNDdVhMNDludVNSMjRxblF3bnV0WXc3X1B0am9hQzZ1OHRYUmlfOEFhdlNucGlDaGZHTUNRUmRTc2I1UDZ6NGRVLWpIaHQ0Ymx0SEdIV2psYk5OU3dNbXFka21kRl9wX0pBN0pVWEdmV0hRNjdublpsb2RzdF81enhlRVRrNDBnc3RfSG5MU0VzUlI5VnZsNDZfQU1JYkxuN2UwdnpVWXdmWkRMcXlHSGd6b0NxWkdtcHN6dmtUa0tlOFc2cmZPRVg5b0V5MWdVRWhrM3lhWk1HTEY5Tnc?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:52:00 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 12:52:00 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "News18 Marathi"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे सोलापूर महामार्गावर वाहतूक कोंडीचा विळखा हडपसर लोणी काळभोर उरुळी कांचनमध्ये वाहतूक नि",
-      "title": "पुणे-सोलापूर महामार्गावर वाहतूक कोंडीचा विळखा! हडपसर, लोणी काळभोर, उरुळी कांचनमध्ये वाहतूक नियमनाचा बोजवारा; पोलीस नेमके करतात काय?",
-      "summary": "पुणे-सोलापूर महामार्गावर वाहतूक कोंडीचा विळखा! हडपसर, लोणी काळभोर, उरुळी कांचनमध्ये वाहतूक नियमनाचा बोजवारा; पोलीस नेमके करतात काय?",
-      "source": "Pune Prime News",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUVFBRDdOWFdId01YcTdiUFlOcU5LV1lSYW9jLTZUaGw5eW1WSWFqRkN5NWUzaEtjcW16Q0ZzeS14MzI2Rkd1Q01XZGU3b3FOUkoyWllDRHhCTzlIdzA2bjRRZ2hONTA5MXJ2U1l4dWVzY25hcjdMeng3OWFjSjZ3VFg4d0t6bFliaC04MjdpYmNjczVDSXR3T2FsRUctOWFUODVub1BtUHNQa3JqWDFrVVduWG1fZ1NXMF9CUEt3WldIQWtvNlQ3dEVOLWdweTJXSEIzUkp5cGFDR0xQbDlhckI5aHl2a2F2bUNYN3hPbldYQ0RYQTNXcThBYldkZW9MQ0NhMzBUaTg3VXVMRVF6OHU0UUVyeHFab0g0ZXZ4WjdDU01YaWR1V3ZqVGJiSklJbXV1bS1GSUU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:51:34 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 12:51:34 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Pune Prime News"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "चीनमध्ये भीषण अपघात सुरंगमध्ये ट्रकने घेतला पेट आगीच्या धुरामुळे 26 जणांचा मृत्यू",
-      "title": "चीनमध्ये भीषण अपघात! सुरंगमध्ये ट्रकने घेतला पेट; आगीच्या धुरामुळे 26 जणांचा मृत्यू",
-      "summary": "चीनमध्ये भीषण अपघात! सुरंगमध्ये ट्रकने घेतला पेट; आगीच्या धुरामुळे 26 जणांचा मृत्यू",
-      "source": "Deshonnati",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcFNNdG43MmJvSEJRX1UyMm11NHkzOWxZRFBnZWF0bnM0cEt1RkhfV3JRUmdkM01uX0xEUGxlMHpXdTV5V2Z0a05ROHZ1alRhNmVTMGpYQUFLMDlMdDByU0RiOVdlZDlETFdaWF9xNkJXdjgwaHc?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:46:51 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 08:46:51 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Deshonnati"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे काळेवाडी फाट्यावर महिलेचा हायव्होल्टेज ड्रामा वाहतूक ठप्प व्हिडिओ व्हायरल पिंपरी चिंच",
-      "title": "पुणे : काळेवाडी फाट्यावर महिलेचा हायव्होल्टेज ड्रामा; वाहतूक ठप्प, व्हिडिओ व्हायरल! पिंपरी-चिंचवडमधील काळेवाडी फाटा येथे गुरुवारी रात्री एका महिलेनेभररस्त्यात गोंधळ घालत शिवीगाळ के",
-      "summary": "पुणे : काळेवाडी फाट्यावर महिलेचा हायव्होल्टेज ड्रामा; वाहतूक ठप्प, व्हिडिओ व्हायरल! पिंपरी-चिंचवडमधील काळेवाडी फाटा येथे गुरुवारी रात्री एका महिलेनेभररस्त्यात गोंधळ घालत शिवीगाळ के",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByT2hveTBaQklfNTctOTM2NUR2SUI3YjcwR01XQlZKUm1qa09UZTFYM1pONFNfdG8xX000WXlUU1NSUlliZTJaSVk1OHBaZ0J4NWZGdzJ3?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:41:30 GMT",
-      "lastUpdated": "Sat, 05 Dec 2026 08:41:30 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
     }
   ],
   "summary": {
-    "total": 15,
-    "alerts": 4,
-    "news": 11
+    "total": 20,
+    "alerts": 5,
+    "news": 15
   },
-  "cleanedAt": "2026-12-06T08:26:08.902Z"
+  "cleanedAt": "2026-12-06T17:20:43.417Z"
 }
