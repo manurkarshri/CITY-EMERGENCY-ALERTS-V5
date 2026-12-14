@@ -1,43 +1,16 @@
 {
-  "generatedAt": "2026-12-13T23:57:42.420Z",
+  "generatedAt": "2026-12-14T12:44:01.306Z",
   "status": "ok",
   "alerts": [
     {
-      "id": "chemical container fire पुणे सोलापूर महामार्गावर केमिकल कंटेनरला भीषण आग चालक गंभीर ९ तास ",
-      "title": "Chemical Container Fire : पुणे-सोलापूर महामार्गावर केमिकल कंटेनरला भीषण आग ; चालक गंभीर, ९ तास वाहतूक कोंडी",
-      "summary": "Chemical Container Fire : पुणे-सोलापूर महामार्गावर केमिकल कंटेनरला भीषण आग ; चालक गंभीर, ९ तास वाहतूक कोंडी",
-      "source": "Esakal",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHg0SVRuOEdwUzZMWXlXa3poRW1VcEZxUUQ3R2ZNYzFYbDRHYkNkT2kyNTgxejhkYnB2MkY3dXA0MW94VDBRTmFsSzVEWlJ4VEhtVlk0bEV2QjUzZjVvd2p4eU84Q1FKcE9jUUJyMDhqSkZhb3psUS1RUUJLWk9HeEdyTXVCRjU3YTdWMGJvck5xcU1USEZmMDhqNzU?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 08:48:50 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 08:48:50 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Esakal"
-      ],
-      "confidence": "Single source",
-      "w": [
-        "fire",
-        "blaze",
-        "smoke"
-      ],
-      "severity": "emergency",
-      "category": "fire",
-      "type": "Fire",
-      "icon": "🔥",
-      "critical": true,
-      "action": "Avoid the area. Call 101 or 112 if nearby."
-    },
-    {
-      "id": "mula dam water level अवघा ५९ टक् के पाणीसाठा गतवर्षाच्या तुलनेत २० टीएमसी पाणी कमी",
-      "title": "Mula dam water level: अवघा ५९ टक्‍के पाणीसाठा; गतवर्षाच्या तुलनेत २० टीएमसी पाणी कमी",
-      "summary": "Mula dam water level: अवघा ५९ टक्‍के पाणीसाठा; गतवर्षाच्या तुलनेत २० टीएमसी पाणी कमी",
+      "id": "wardha accident death वेगवेगळ्या अपघातात तीन जणांचा मृत्यू १२ जण जखमी",
+      "title": "Wardha Accident death| वेगवेगळ्या अपघातात तीन जणांचा मृत्यू, १२ जण जखमी",
+      "summary": "Wardha Accident death| वेगवेगळ्या अपघातात तीन जणांचा मृत्यू, १२ जण जखमी",
       "source": "Pudhari",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSFRiRk9xbzdTLTRNdXRvY2xoaDdFSHR2bDg3ZUNBTjF2WFBYZlZkYUlwVmZxUEpmanBtc29jMzhUaXp6Rk9sM1IxdkVkTnBtQVJNY0hRNHg1VTNpc0FPdVBXWkhOdUhxWFJUeUt4M3p0Tkw0c0ZoYm1icFBpUW1Fam1FcDFlTVZVWXFYQkJEU3R1Z20zUEF2bktKWXdYVlFnQUhoZG5RenlNMFVSODQ0M25tYVAxOE55ODFnTnlhYUdYU3JUQzdqSlNYVTFuc0tWcS1Pa3U4Yy1sM2ZoNklTRzNfYndVZ2VhcXFB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 03:00:23 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 03:00:23 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXk4TXJVaUlselQ4RjN4MHpBUEJWN0UwWG95NnNKTFo0cUltTF92Si1zR2x4Z0wyY0pQN3l5MXZFdlZzcFBSNXpyTlBXdmNoNDJ5ZGxTOFp5M1dzNzNZZVdIWE5GVnRYUXhhWWpfSW95c1ZaR3lITHhsdEYwakZURFBCVmtON1FzSk8ybC1aNGliOTB1TFYzbU9IRUNwNGdTQUlOam8yX2hfRS1XZmdPMWxFYw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:56:27 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:56:27 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
@@ -45,18 +18,17 @@
       ],
       "confidence": "Single source",
       "w": [
-        "dam release",
-        "river overflow",
-        "flood warning",
-        "flood",
-        "water level"
+        "accident",
+        "crash",
+        "collision",
+        "pile-up"
       ],
-      "severity": "emergency",
-      "category": "flood",
-      "type": "Flood Alert",
-      "icon": "🌊",
-      "critical": true,
-      "action": "Avoid low-lying areas, river banks and flooded roads."
+      "severity": "warning",
+      "category": "traffic",
+      "type": "Accident",
+      "icon": "🚑",
+      "critical": false,
+      "action": "Expect delays. Avoid the affected road if possible."
     },
     {
       "id": "maharashtra road accidents महाराष्ट्रातील रस्त्यांवर दर तासाला दोन अपघाती बळी",
@@ -88,22 +60,50 @@
       "correlation": [
         "Road delay or diversion possible."
       ]
+    },
+    {
+      "id": "indigo cancels 270 flights microsoft azure outage and refund guide",
+      "title": "IndiGo Cancels 270+ Flights: Microsoft Azure Outage and Refund Guide",
+      "summary": "IndiGo Cancels 270+ Flights: Microsoft Azure Outage and Refund Guide",
+      "source": "Travel Tourister",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVXhIR242c2xuY2RrYXc3TTh4Yzh2OERITlNyUEMzeEtiWVZnSlBVcERSTWh3V19sX2NlSDE0VGY2QTBWLTBtTEZ0dWVhQUxwRTVyLUVVQnRJa2JMSlFXdWNKU1VWcjZPSHZzTW9qYVFzcmhJV2NRcnI3dTZJMXdPeG16c1VwY1RUNWcxMlJTdTQzTXpPclljUjR3dGJWdVZSTTNnbFpVZ1ZpVmhDQkpCSVFkZDdPRzA0VWI1WlRvbUpma0ZWVkJBYTFGS3U0ZFA0RUZtRUNteEdyYy1J?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:26:39 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 08:26:39 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Travel Tourister"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "power",
+        "electricity",
+        "outage",
+        "msedcl"
+      ],
+      "severity": "watch",
+      "category": "power",
+      "type": "Power Update",
+      "icon": "⚡",
+      "critical": true,
+      "action": "Avoid fallen wires and contact MSEDCL for hazards."
     }
   ],
   "news": [
     {
-      "id": "mumbai goa highway महामार्गावर आपत् कालीन स् थिती उद् भवल्यास उपाय काय",
-      "title": "Mumbai Goa Highway : महामार्गावर आपत्‍कालीन स्‍थिती उद्‍भवल्यास उपाय काय?",
-      "summary": "Mumbai Goa Highway : महामार्गावर आपत्‍कालीन स्‍थिती उद्‍भवल्यास उपाय काय?",
-      "source": "Pudhari",
+      "id": "traffic पुणेकरांच्या नशिबी रोजच कोंडीचा वनवास",
+      "title": "Pune traffic : पुणेकरांच्या नशिबी रोजच कोंडीचा ‘वनवास’",
+      "summary": "Pune traffic : पुणेकरांच्या नशिबी रोजच कोंडीचा ‘वनवास’",
+      "source": "Civic Mirror",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak42Vmo0bHRSSzJLZzZzYmt0cUdJMnZoYV9tYXpaM3F3MzhacV9hNXhrZllpdHY1OUsta2wxeDg4a2RqSkdQUWdFaTB0dTc1QkUxckFOd0poZFIzRGRjOXd5a0F4WHV0emk5ZzBIanprdWQ2SmJxTlJKMm1kaTljbnV6THZVOGhlVUpfbHh3UnF3U2tpVUFyTnBJNTFqaUM2bzVqMGZiNjY5dTR5a25qR2ZyNEE?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 09:47:27 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 09:47:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUnR3Y1Q5THFRNFZjeU5MZzlvbDRfa2xueGVHTjdjOUc4aG1hR2tTRUVKak5memtCeDZuaDc2SThTcVo3RWpIZWF2Qk03ZWpSeEdqenFnLXdScmtrVlZTVGlIVW9pRzFLTzBkOEI5cEhLSFYyZVNQSl9CMVlCd3dYZFpxekwyT0ZldDRYRkNNTk5lYVNZTXROQzBjYjhqbVEtdEVoSnVYXzlNMGlrWmZ4bU9lelBtM0ZfZC1ORHE2dkJZc2dKRy1ZWHpPYnkyOGNQYTRmSVBaX04zQktneXhaaGNQOU1nLUx4R1hLSnR4SU9HWTdFZEJtTjBWVEp2SGdadWZQbHdLel9XYlE2bWFtRGsxeWh3QjNTU01veFB4aE5wLW9oZ0NsTXRLeS1VOGtYREcwLS0wOG9idw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 12:11:45 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 12:11:45 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
-        "Pudhari"
+        "Civic Mirror"
       ],
       "confidence": "Single source",
       "w": [
@@ -118,35 +118,421 @@
       "type": "Traffic Update",
       "icon": "🚦",
       "critical": false,
-      "action": "Check route before starting travel."
+      "action": "Check route before starting travel.",
+      "correlation": [
+        "Road delay or diversion possible."
+      ]
     },
     {
-      "id": "crime पुणे मंदार किवळे हल्ला प्रकरणातील 16 व्या आरोपीला अटक हल्लेखोरांना कोयते पुरवणारा तो",
-      "title": "Pune Crime : पुणे मंदार किवळे हल्ला प्रकरणातील 16 व्या आरोपीला अटक, हल्लेखोरांना कोयते पुरवणारा 'तो' कोण? पोलिसांनी मुसक्या आवळल्या!",
-      "summary": "Pune Crime : पुणे मंदार किवळे हल्ला प्रकरणातील 16 व्या आरोपीला अटक, हल्लेखोरांना कोयते पुरवणारा 'तो' कोण? पोलिसांनी मुसक्या आवळल्या!",
+      "id": "4 indigo flights cancelled in bhopal indore delhi mumbai flights cancelled several flights",
+      "title": "4 IndiGo flights cancelled in Bhopal-Indore: Delhi-Pune, Mumbai flights cancelled; several flights delayed,...",
+      "summary": "4 IndiGo flights cancelled in Bhopal-Indore: Delhi-Pune, Mumbai flights cancelled; several flights delayed,...",
+      "source": "Bhaskar English",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakY2dWxfeWFwRGRoRUl4YUNhdnp3TzVIdHBsWGxCdTR6V1QwRGhxclRQX2s5d2ZxRnY2dWF0VnBfLS0yUXVaWUhQTkdaVk9xVTNFVURRSHZXYzczenlZZnpWUDdpUTFLT29ha1d6bERoT3k5VzBEMmNoNXZ1RllwTWs5SkRjTnoyakk2RmdNM1BFS3pSaWM4NUpPazU3dC1mU1pUOHVfRlFkcjF1X3VXS3pWamp5eVduVmY5NTVybDQ5cDFLN09sWEFyc9IB0AFBVV95cUxOM00tMEdWaDBTLVFXMmtmQXFvRl9yQm1iMHpiMVpXQ3NzazNZb1FtR3Bic0hCN3ZzRzk3d3FUTnhGczRpd0ltVzZiOFRySndCdUo5VWhXNC02Xy0xUjlmNXFtQ0ZLeUVVRmtFLUpXZ21FZHZpeFkxLUF5T1lwSlZjOE95R2lJMmlFbURGQ1NjVTlFUVhBV3NQRlo3dE1hbklNWE8xMXRoVWdId2s5V0NMemZBbWFFenN2dE5XTGVSRmVvcGI5WUwtN1lWNjlpR3M5?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 06:17:25 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 06:17:25 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Bhaskar English"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "tree fall",
+        "trees fall",
+        "wall collapse",
+        "waterlogging",
+        "disruption",
+        "delayed",
+        "cancelled",
+        "parking shed"
+      ],
+      "severity": "watch",
+      "category": "impact",
+      "type": "Local Impact",
+      "icon": "⚠️",
+      "critical": false,
+      "action": "Be cautious in the affected area."
+    },
+    {
+      "id": "महिला कॅबिनेट मंत्र्याच्या कारचा खतरनाक अपघात सुस्साट हायवेवरच",
+      "title": "महिला कॅबिनेट मंत्र्याच्या कारचा खतरनाक अपघात, सुस्साट हायवेवरच…",
+      "summary": "महिला कॅबिनेट मंत्र्याच्या कारचा खतरनाक अपघात, सुस्साट हायवेवरच…",
+      "source": "TV9 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQndxcDZoTGJBU056ZjVNUjQ1cVFWcFdNbjluZXZmOGk4NjRjM1RSNWR1ZEpRRmUzUHdTQzA4Z1BrZEJJdXZtODkzTzBPaGN1a05EdGJUcjAweE9MbDZVT2RyREJtb3JjUVVKMXI4V2owMU56cHRRUFNyVDhNSHhuNEZjeUVFOUJrYk1WbDNLOXdyeTZkdWR2bkF4SERraFBMRWkyVjdOVXY1YlllNlpsdGxuc0dnWk9MUXBv0gHAAUFVX3lxTE9QSmprdElEODdJTVpmZEk4R08yWkdaVk1QTG9YbXMyTk1EUlNBWDBsUkJzQkJKVE03OFloVzR1VEwyNWVZbFdvQ19FY08ySlpfc2ZZbkx3NWFzUWZza0c1aXZXZHVUQXdOQVFpZEtEVm5ZemtpalF0VExiRzEyWWtuTG5FbFJDeXd0XzZQX0I3ZWdJaF9fVlcyR2VUOUUyMkpuUVFrbWZaVkdJbnhvZGw4N194ZERJZlQ1TDNsa21HOA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:29:15 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:29:15 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "TV9 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "audi मर्सिडीजसह 1000 कार पुणेकर माणसाच्या घरात कलेक्शन पाहून व्हाल अवाक्",
+      "title": "Audi, मर्सिडीजसह 1000 कार पुणेकर माणसाच्या घरात, कलेक्शन पाहून व्हाल अवाक् Video",
+      "summary": "Audi, मर्सिडीजसह 1000 कार पुणेकर माणसाच्या घरात, कलेक्शन पाहून व्हाल अवाक् Video",
       "source": "News18 Marathi",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZzBoTGZOVkx6ekRGX2Z3ZmRzOHBkREs2bXp1T1ZmWlBaRWNkNktTbWxmZ2dfQXoyNzhSVHBUT1YtWkZoMGI3VGpyckV3NUxtNnp6cUNWNFpCaWFJVkRsM245dDY1NFJIcm5tdTdLSlZ5Ql9tLXI1eTZ2V2VPQzVpOEkzRVJLbjlMMGFqRnpjYldfSFlsYktrX1djeFRNbHExUFU4X3h0aTRjMExhUEZCcE1JRlo4ZGtqeTZ3U0l6aWk1Ym9CN0x3cjRCcWo1c3lXbWZkWGtKZzQ?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 04:03:00 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 04:03:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzU1N19NdDN2eWpOVnVvbHB2UlYzOWtZaWVxbTJ2VXc0TjhpVXVKNGh0SVZYZUZHdWpENVpGMExzd3NzS1ZaVE1UUXc2Wm1jdWVSenUzOFByUXpfQWp5MEVRMGJnSE1ET2NSX2UyaWVWbDZLYTc3TG9mSG1paW8yOW9zTWhkOG5rODhoQ1lnYWlCMHRUQUdBRVgwZXpCZkJQa3VvOHFYSHJubTZybmsyanA3X3NpSTBpb3ZBMGtpZ1Y5MEdqdTRIQndtYXV6UWM?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:28:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:28:00 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
         "News18 Marathi"
       ],
       "confidence": "Single source",
-      "w": [
-        "theft",
-        "crime",
-        "robbery",
-        "arrest"
-      ],
-      "severity": "watch",
-      "category": "safety",
-      "type": "Safety News",
-      "icon": "🚓",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
       "critical": false,
-      "action": "Stay alert and follow police advisories."
+      "action": "No immediate action required."
+    },
+    {
+      "id": "loni kalbhor हडपसर उरुळी उन्नत मार्ग स्थानिकांच्या विकासाला खीळ घालणार वाहतूक कोंडी सुटण्य",
+      "title": "Loni Kalbhor News : हडपसर–उरुळी उन्नत मार्ग स्थानिकांच्या विकासाला खीळ घालणार? वाहतूक कोंडी सुटण्याची अपेक्षा; मात्र गावांच्या बाजारपेठा, शेतकरी आणि भूमिपुत्रांच्या भवितव्याचा प्रश्",
+      "summary": "Loni Kalbhor News : हडपसर–उरुळी उन्नत मार्ग स्थानिकांच्या विकासाला खीळ घालणार? वाहतूक कोंडी सुटण्याची अपेक्षा; मात्र गावांच्या बाजारपेठा, शेतकरी आणि भूमिपुत्रांच्या भवितव्याचा प्रश्",
+      "source": "Esakal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ1owR3l6S3MtUGVhQXBWX0s0bVpLQVY4OFlzN09mMjJ3V0tHc1c4eVlIaDJCRDZLc2E3Q1g3aE1MdmdlLXQ5TllSamJSaUprdkxPTGtRaGQ0aWdiMVlGNWF0V1o3ZUsxMHdnVGtreGZZclVqLXp1V2dmM3lrWm45MDJ0SGZXUHFId0RrbGJvMkdYVC1yYmV0MUxCc2otMlNxbnk5S2lySExkZmZSSDQxTHdJR3FXYjJmbi1uTXQySzNwNzJBcmZHYVdqdUhEQjVORE1YSS1yOU5BQTJfb256MFdySkZhSENQWkhGWDhueTU0ci1aT3JTZ0swcTlHZjg1YkxZYWc3WFZKWVJUZWp3Z2t5MjVKQQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:20:27 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:20:27 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Esakal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "भाच्यानेच मावशीचा गळा दाबला धक्कादायक कारण समोर दौंडची हादरवणारी घटना",
+      "title": "भाच्यानेच मावशीचा गळा दाबला, धक्कादायक कारण समोर, दौंडची हादरवणारी घटना",
+      "summary": "भाच्यानेच मावशीचा गळा दाबला, धक्कादायक कारण समोर, दौंडची हादरवणारी घटना",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbTlXREtLOVJQMDFUQUEzNHZxNnQ1QzZxNF9sdV9ra3h3Z3RaX2dLbUtDdDZKU1RERWE5VXZYenkwMDFCcjMwNWU2dnRhX0RZMWplRDlLV0lOMl9BcGhWbUI3TUZBWnVubUQ3RVNrbk9sWnd6UTNBVzRMUUhhZk5MY1JDQm1lOXE3Zmc1UWl3cHFsYm1JcXYxRTlxSkZGOUxyRkI4MWFfTjZfUQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:14:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:14:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे गॅस सिलिंडर वाहतूक करणारा टेम्पो पलटी coep चौकात अपघात पुण्यातील छत्रपती शिवाजी महारा",
+      "title": "पुणे : गॅस सिलिंडर वाहतूक करणारा टेम्पो पलटी; COEP चौकात अपघात पुण्यातील छत्रपती शिवाजी महाराज नगर येथील COEP चौकात नाबार्ड बँकेसमोर गॅस सिलिंडरची वाहतूक करणारा टेम्पो पलटी झाला आह",
+      "summary": "पुणे : गॅस सिलिंडर वाहतूक करणारा टेम्पो पलटी; COEP चौकात अपघात पुण्यातील छत्रपती शिवाजी महाराज नगर येथील COEP चौकात नाबार्ड बँकेसमोर गॅस सिलिंडरची वाहतूक करणारा टेम्पो पलटी झाला आह",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUXg3RFVYbnJKVlZkeWtFYW5RWkFsS0lFeU5mOVptSmN6eFhhSjYtcGZVMWxQZXlzUGVOTUNhMUFvTmFZYTM2cTVrTVJPbVJBVU5Sak5B?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:35:43 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 10:35:43 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे नाना पेठेत वीज ट्रान्सफॉर्मरला भीषण आग बघ्यांची गर्दी पुण्यातील नाना पेठ परिसरात महाव",
+      "title": "पुणे : नाना पेठेत वीज ट्रान्सफॉर्मरला भीषण आग; बघ्यांची गर्दी पुण्यातील नाना पेठ परिसरात महावितरणच्या वीज ट्रान्सफॉर्मरला भीषण आग लागल्याने परिसरात भीतीचे वातावरण निर्माण झाले हो",
+      "summary": "पुणे : नाना पेठेत वीज ट्रान्सफॉर्मरला भीषण आग; बघ्यांची गर्दी पुण्यातील नाना पेठ परिसरात महावितरणच्या वीज ट्रान्सफॉर्मरला भीषण आग लागल्याने परिसरात भीतीचे वातावरण निर्माण झाले हो",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vMTlBT1d6T0dDY0JYRWZfYTROTWxUR29ESXp6R090UkJkVGRKZnU3WmQ3RUxUSVNiTTIzTnV3bkxDdmJSWmxMeEFDY2Y4OGp6d2N4NHl3?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:23:58 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 10:23:58 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुण्यात भरधाव कारचा धुमाकूळ कॅम्प परिसरात 10 ते 15 वाहनांना धडक थरारक व्हिडिओ व्हायरल पुण्",
+      "title": "पुण्यात भरधाव कारचा धुमाकूळ! कॅम्प परिसरात 10 ते 15 वाहनांना धडक; थरारक व्हिडिओ व्हायरल पुण्यातील कॅम्प परिसरात काल रात्री एका भरधाव कारने अक्षरशः धुमाकूळ घातला. अनियंत्रित कारने तब्बल",
+      "summary": "पुण्यात भरधाव कारचा धुमाकूळ! कॅम्प परिसरात 10 ते 15 वाहनांना धडक; थरारक व्हिडिओ व्हायरल पुण्यातील कॅम्प परिसरात काल रात्री एका भरधाव कारने अक्षरशः धुमाकूळ घातला. अनियंत्रित कारने तब्बल",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vTWk0RVF6Yjg4RkNzUklYZ0Y2Y3NRbG9UUWE5ak5yQlNTbEJ6SllOY2pTQU83bEZSTTJjUHFYaUkwdTcwWXJrUjJ1cllOUHBldTlsakNn?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:06:34 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 10:06:34 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे माजी सरन्यायाधीश गवई यांच्या पायलट वाहनाचा येरवड्यात भीषण अपघात दोन पोलिसांसह चौघे जख",
+      "title": "पुणे : माजी सरन्यायाधीश गवई यांच्या पायलट वाहनाचा येरवड्यात भीषण अपघात; दोन पोलिसांसह चौघे जखमी! पुण्यातील येरवडा येथील एअरपोर्ट रोडवर १३ डिसेंबर रोजी दुपारी दीडच्या सुमारास माजी सरन्",
+      "summary": "पुणे : माजी सरन्यायाधीश गवई यांच्या पायलट वाहनाचा येरवड्यात भीषण अपघात; दोन पोलिसांसह चौघे जखमी! पुण्यातील येरवडा येथील एअरपोर्ट रोडवर १३ डिसेंबर रोजी दुपारी दीडच्या सुमारास माजी सरन्",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ySnlyU0Y0dlZRY0Vjc2UyWWt4dUFMbVd1em1BNC1TOXRoQzA1bTYzZnIyWThTOVpEQlFJanYwMDFmOXpVdWlvSG5HMFM5cUQ5QWk2S2pB?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 09:18:22 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 09:18:22 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "aali 200 वर्षांचा वारसा हार्डवेअर साहित्यासाठी प्रसिद्ध पुण्यातील आळी जपली पिढ्यानपिढ्या अ",
+      "title": "Pune Aali : 200 वर्षांचा वारसा, हार्डवेअर साहित्यासाठी प्रसिद्ध पुण्यातील आळी, जपली पिढ्यानपिढ्या अनोखी परंपरा, Video",
+      "summary": "Pune Aali : 200 वर्षांचा वारसा, हार्डवेअर साहित्यासाठी प्रसिद्ध पुण्यातील आळी, जपली पिढ्यानपिढ्या अनोखी परंपरा, Video",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1huOV9oN0M0bnFkVDBKOGFZbENpR3IxdjBIUnVRbDNiUTdtY19xblo2MjR3cjFnT0d1UERubDRQZjgzekhBY1FPN3FOc3k5UHM1ZVp4S3JTcE04ck9WV3dqejgzTUZQeXVyc0p1cGt2aEVtTjd3Q1VGc3JJNjV5T1hOVDc0ZDdFQS1iRktxalg4V0pHOWo1Y2hZNGdvLW1YX001UWpxNA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 07:35:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 07:35:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "nashik नाशिककरांसाठी गुड न्यूज डोंगरबाबा मंदिर अंडरपास वाहतुकीसाठी होणार खुला नवीन तारीख आ",
+      "title": "Nashik : नाशिककरांसाठी गुड न्यूज, डोंगरबाबा मंदिर अंडरपास वाहतुकीसाठी होणार खुला, नवीन तारीख आली समोर",
+      "summary": "Nashik : नाशिककरांसाठी गुड न्यूज, डोंगरबाबा मंदिर अंडरपास वाहतुकीसाठी होणार खुला, नवीन तारीख आली समोर",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcVd3TFZmNllIeXBRdmg1MUNoUklZRXkxT3RZNFFjTFZRbGRqR21PTnN5N0VkN2NfR0ZOUkxuMWp0Tm1HSkJSQ0JNZURFV3ZoRHR2WjFzSy02UlhWUlduSkZHMkZWSDdQUEZlSUNBcDVId2VnQmxBY1FlMXJrYU5NUDgwZktRNUZDX3J3elNFY3ZOT1BlSHVZYUhMblRheEVDLXFxa1RQcVhjamhIUjBnYktEUTk1Tl9y?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 05:09:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 05:09:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "जागेच टेन्शन नाही भाडे भरायची गरज संपणार ई वाहनावर मिळणार फिरतं दुकान कसा कराल अर्ज",
+      "title": "Pune : जागेच टेन्शन नाही, भाडे भरायची गरज संपणार, ई-वाहनावर मिळणार फिरतं दुकान, कसा कराल अर्ज?",
+      "summary": "Pune : जागेच टेन्शन नाही, भाडे भरायची गरज संपणार, ई-वाहनावर मिळणार फिरतं दुकान, कसा कराल अर्ज?",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQzNEaEtpNDEwT1k0RV8yaThKbjlxeXdPaW1kbEtlS2ZleUQ0c095YmFNUkRiZS0zNnpaeWNPTDBqLUZRWjYtd21tNGtINGM3bmhfNkVZc0VNaGRISGV1U0NSMExXWGtSWDJxTy1RSDQ5bXlTcEVTNzhTR3BZanlJWGtjM2xUemZ5ZXROZl83WEJPWkVMS3BoWS1IbGU0SG5NMTY5b0FjaldZeVNXSjhpaUZjWnRfMzJFc0I2aHpkc2xZQQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:22:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 03:22:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "२६ ११ च्या जखमेवर मीठ चोळत पुण्यातील महिलेची ७५ लाखांची लूट मग स्वतःच पाठवले पोलीस तो भामट",
+      "title": "२६/११ च्या जखमेवर मीठ चोळत पुण्यातील महिलेची ७५ लाखांची लूट; मग स्वतःच पाठवले पोलीस, तो भामटा निघाला दहावी पास, गोव्यात बसून कसा केला गेम?",
+      "summary": "२६/११ च्या जखमेवर मीठ चोळत पुण्यातील महिलेची ७५ लाखांची लूट; मग स्वतःच पाठवले पोलीस, तो भामटा निघाला दहावी पास, गोव्यात बसून कसा केला गेम?",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWm1EcS1uSmpEN09feUFDY1pManVoM3F0UGRCZ1I1NTNCTGkwNjNNTEFRVmZXT0RBS3BUX0l1X0VoajczQkNwMzVSa291bE91ZVpLaG13dmNidGdRRlhMQU9SZ1dEb3lRbFRVS2diXzRJSnd3QjFHcjh0OW4yLUZkdDZhQ3hjbHhpRDE5R04zX0JPaVZyUGFicVhGMnExc3M4V0dITWdzUVI5MGRKdzhaUUlRM2t6MWpiRm9vR29TTjRaSGdGd0RNMzgzX2M2cXVhZGd6QlEzcl82SGNUem11ZVFDTzFaTzRxeWNTTjUzazVQbWhpN0E?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:57:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:57:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "ujani dam water release शेतकऱ्यांसाठी खुशखबर उजनीतून शेतीसाठी एक महिना पाणी १ जानेवारीला उ",
+      "title": "Ujani Dam Water Release: शेतकऱ्यांसाठी खुशखबर! उजनीतून शेतीसाठी एक महिना पाणी; १ जानेवारीला उघडणार दरवाजे; मराठवाड्यासाठी पाणी सोडले",
+      "summary": "Ujani Dam Water Release: शेतकऱ्यांसाठी खुशखबर! उजनीतून शेतीसाठी एक महिना पाणी; १ जानेवारीला उघडणार दरवाजे; मराठवाड्यासाठी पाणी सोडले",
+      "source": "Esakal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWXFHVUNjNkFqS0Y3ckRobjZzSkJubk4wUGtCMGpmTkhUYnJDd3V4VzAtOXJfMUl2ZnFxWHRsbUlnS2pXM1QxcUNnakFET2NWS3AxZHFHOXdsY0xKRlRGVG9PX2g0MVYya3NpRDkwQ05KTnFiLVg3N0dMeHEyWm80TzBQV0d3UlhyMkdRX3ZTUDRGSXJKdEU1dHhhR1hYTTFfejh6QnMtVXhDNVl6VHp5OVREdUJjcXJCbUtCb0JfaElrOUVna2FVZjN2T0ZpVE8xb2NvN1FYNkM1MUpvcWFWcWVxa25GN0RYWHhVMDhqSllIVGFlbV9ueXZzU3ByLS1pc05iR0t1S3d4MGNVTXc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:50:05 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:50:05 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Esakal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "maharashtra weather आजचे हवामान 14 डिसेंबर राज्यात थंडीचे जोरदार पुनरागमन हवामानात मोठे उल",
+      "title": "Maharashtra Weather Today (आजचे हवामान, 14 डिसेंबर): राज्यात थंडीचे जोरदार पुनरागमन; हवामानात मोठे उलटफेर, IMD कडून सतर्कतेचा अलर्ट जारी",
+      "summary": "Maharashtra Weather Today (आजचे हवामान, 14 डिसेंबर): राज्यात थंडीचे जोरदार पुनरागमन; हवामानात मोठे उलटफेर, IMD कडून सतर्कतेचा अलर्ट जारी",
+      "source": "Times Now Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQekFabWFibVNoWTlKWDVEdFpiR3VzUUFKdnFqM1E5dXQ2MjliN3BSYVpNM3RYUzlibklhUDFJMFFaX3k5U0ZDM3pnTVdyOTI0bjM5eHY1LXNDSVNNUGlqOUVkV3BPYUNzcnNkUU13bnJWTF9ReFNvcFFELWFPdllDQzFiWnhQMFMwOVZFWWM3dmREdkE2VHlYUEROZldWc2NnTVhSUXRlSVA5QUl2Y0kyM0ZUWW1PUkQ5MDlwREVDSWk3VEdZUDJvdUpnZGN4RWd3NEZ0YU51RWloX1VTc21abS1qNnN2RXRnYUtF?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:39:01 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:39:01 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Times Now Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "chakan midc road चाकणमधील वाहतूककोंडी कायमची फुटणार 100 कोटीचा मास्टरप्लॅन या 7 रस्त्यांचा",
+      "title": "Chakan MIDC Road: चाकणमधील वाहतूककोंडी कायमची फुटणार? 100 कोटीचा मास्टरप्लॅन, या 7 रस्त्यांचा होणार कायापालट",
+      "summary": "Chakan MIDC Road: चाकणमधील वाहतूककोंडी कायमची फुटणार? 100 कोटीचा मास्टरप्लॅन, या 7 रस्त्यांचा होणार कायापालट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXgtZm9ScHAyenVkaF9ITWxRMmNkMmdFQmhpOGxoc3I3RWVNTWxqLXRLYkhNUkNjTlE4WkNWVFBPOWs3QUNwZVZWbFNXVkNpV1E3WUw4SUxNQ0xoQ3YtemlWdkFJeVVKRlp2UFlBcjhUZDZkMllaUGpJYk84bXEzUkl0RFdwWmFwQjlRT0NmekR5SWxlUUNpMUNVaDZfNHFEbkRLVE5Fd0VrYlNNSEprcmdoWTktaFk2anlVTEEzWXowXzRsRzV3MUh3WG9HWFpaanJHSmZB?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:25:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:25:00 GMT",
+      "areas": [
+        "Chakan"
+      ],
+      "region": "chakan",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required.",
+      "correlation": [
+        "Road delay or diversion possible."
+      ]
+    },
+    {
+      "id": "17 डिसेंबरला उत्तरेत मोठी हालचाल गारठा आणखी वाढणार राज्यातल्या या जिल्ह्यांमध्ये अलर्ट",
+      "title": "17 डिसेंबरला उत्तरेत मोठी हालचाल, गारठा आणखी वाढणार, राज्यातल्या या जिल्ह्यांमध्ये अलर्ट",
+      "summary": "17 डिसेंबरला उत्तरेत मोठी हालचाल, गारठा आणखी वाढणार, राज्यातल्या या जिल्ह्यांमध्ये अलर्ट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnZsV2JZV283V1RXT0lLeFBQT3Q1dlEzcXQ4bmxjQzNQZk5DYTNnSmJnTW1KRml2b1Bwc2tQZXJOUWM0UE4weUZiUnBKN3BkTGtQelZqMndsSkhCQ1VFRlhEWmJJQmpUOGEydmthRVhrdWppTUZld3NqbnBKZ0k1SUdZV08xS0R0STFsLW96Qk94SDdnOHc5TjVCSjMtMHRfVFRaR09yWGFKeUFiTnI5ek1WY0RMYWwtSTdpRnhKZ0gwVHVYaGZZ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:15:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 01:15:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "weather alart महाराष्ट्राच्या वातावरणात मोठे उलटफेर थंडीचा पारा पुन्हा घसरणार हवामान खात्य",
+      "title": "Weather Alart : महाराष्ट्राच्या वातावरणात मोठे उलटफेर, थंडीचा पारा पुन्हा घसरणार, हवामान खात्याचा अलर्ट",
+      "summary": "Weather Alart : महाराष्ट्राच्या वातावरणात मोठे उलटफेर, थंडीचा पारा पुन्हा घसरणार, हवामान खात्याचा अलर्ट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaldKQmNpLXp6NGxDN3RZOHVwb1RJT2pfZm9rOFBQYkVRN0l2Q2pkQXpMdWZ0TGpZbGF2YzFmUThsNEZlTy1ZQllSczdIY3BEWGd4dkY0d3pya2hWMUVlOE15dmVvYTB1YmxfNWZOekJocVFkSmM4dElpSDFSQVpBN3F3YkQxeWFmWmVTanFqdVRNZUY4am8xZXdlbWVjTHZVMDNVQmRuYWNxREpTYTFnR21CdllkSnd4Uko5empIaVJPQWJVTDNPb2VNb0c0MzJ1Ty04dU9Ib21YR1RaeW9JX3ZjYUtaT1VmNXBxT25Zc0ZKdw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:08:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 01:08:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
     },
     {
       "id": "इंदापूर 54 फाटा ते निमसाखर रस्त्यावरील झाडांना मोठी आग अधिकाऱ्यांचं दुर्लक्ष",
@@ -213,177 +599,18 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग पुणे कात्रजमधील अंजनीनगर येथे पत्र",
-      "title": "पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग; अग्निशमन दल घटनास्थळी! पुण्यातील कात्रज परिसरातील अंजनीनगर येथे प",
-      "summary": "पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग; अग्निशमन दल घटनास्थळी! पुण्यातील कात्रज परिसरातील अंजनीनगर येथे प",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwNll3OXFCVGxpMU0yTkZIYlZ5SUhtYmhKWDVwNER6MEtOdHFzQzRZcE1tRFFBWHB0RUxzcDlIRVkteUdyRnJqQ3VsUWhWaHdXNGwwbjlB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 08:49:42 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 08:49:42 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुण्यात तरुणीचा रस्त्यावर हायव्होल्टेज ड्रामा सिंहगड कॉलेज रोडवर काही तास वाहतूक ठप्प पोलि",
-      "title": "पुण्यात तरुणीचा रस्त्यावर हायव्होल्टेज ड्रामा..! सिंहगड कॉलेज रोडवर काही तास वाहतूक ठप्प; पोलिसांवर गंभीर आरोप",
-      "summary": "पुण्यात तरुणीचा रस्त्यावर हायव्होल्टेज ड्रामा..! सिंहगड कॉलेज रोडवर काही तास वाहतूक ठप्प; पोलिसांवर गंभीर आरोप",
-      "source": "Lokmat.com",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNcDBZSlBMZmNQZjRFbUx1d3NFTGljN3cwc2VTMEl5cUlJcjFJQzlLQ3N6azlvYkx2bmVydVR0WHVrV3Y0MlRPNDQ2Z1ZJMGU4eXJHNHd6Q2xFaV9HRWhPcGlnay0tcEp3Tjl4YXFBY3A0SDd6RTY4ODZrTVF4Ym1EYzZOX05Qc19POHBfV2YxYjdCVlFyQUs0NFdzaUtYc0tBLTZUVUJOT0FFc1pta200MVMxT0tMdHN2anp5NTdNMERKR0dvQ3UwdXhBb1A2ZjU3WGRKbkF4OFJwVVBfMFpCVmFzQ2hpYlI5OUk1cndIZXQxbFVybzNfcnVwYzhOYWlqemQ2YmJqaUttVXl2UGFxZnktcFo5UnlNazZISmYwQkQtOG1rR3JwakZlckMzSnVa0gG2AkFVX3lxTE5jQkpvUVR4ZkJnOHBrMjlRLXF5NHpTTmVCUjJpSUdaM2F3ekVUY19TM2VRY01PY1dxZ1Fhbm9nRFBUMHp1aWdQcnFZRTZfZ2FZYjNfclNUanFoLXRFaG1ueC1PLWRWRnNMS0tBb2lhM1h2YUlCcWdINWlCclhYREMwejFOcE10SlpKM0RkdDhqbVdTb0UxcG5GQ2VrLUFEcFF3cXBMejlZQXhXZmNWbHpTRk94WVY1dnVYSVItc2pUajEyTEJUOWt3Ym1UWGd1eml4RGJZUmViTXE5eW52a3cxY2duQVVFWTBIbVAxYnJFdE1fQW1ka1VaWldPSlZ4emRIUVdvNEh5aTcxbm1FT0QtYUVUMlVGaDkzZzhGeWZJVTR0bjR6SlVKN1JyRGxGdEhCRlJ5Y1E?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 07:55:00 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 07:55:00 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Lokmat.com"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "अजिंठा घाटात अपघात सत्र सुरूच ट्रकखाली चिरडून 50 मेंढ्यांचा मृत्यू घाटात काही काळ वाहतूक क",
-      "title": "अजिंठा घाटात अपघात सत्र सुरूच: ट्रकखाली चिरडून 50 मेंढ्यांचा मृत्यू, घाटात काही काळ वाहतूक कोंडी",
-      "summary": "अजिंठा घाटात अपघात सत्र सुरूच: ट्रकखाली चिरडून 50 मेंढ्यांचा मृत्यू, घाटात काही काळ वाहतूक कोंडी",
-      "source": "Divya Marathi",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXVKVjFzVU1zaTRubW10X2JMODRub3NqNG40YmxSaFRGdTFUTUY3T040SEVnTE1SSFJuNUhsY2EwTlk3eV9OZDJEUFdaMHNkZHNlVTJEUUZhTXloQWUzcVRlWGJVNzV2cXBOVzZXa0pOa2lGajI2Z2JfdEtZWmFJaGZvTks0YThiYlFXMEZ2aFFmamZTeG5WT0lzWU8zQXJ5WklXeHEwNlhXXzdvQlhVeTB4LXBGYXlvUWpDZl84emZnLVhpUUEzaWVKRVdod9IB0wFBVV95cUxPZ2ROa3M3NFNObUJqQ1dtVnFKNHZOTGdpdng5Si1CRmdxVTBhQnFLakhicG5VQ196VTZkRDJQdWZYcE9Sc09aaFJjeU83b2ptSnJZcmFUODlxdHcyLTVzclJfNEVhdUVrUVRIUnhoLTJOeTNTeDloRWRWNnFENU9LVEJ6aU1jejkteVlNalhoQ093WDM3NkdGSGZ0SW5DN1IxaDhFVDljc0o4eWl3SWljSGpGai1hbU9wSlY1OENtVVJOUS1hSFhmbWtmTW54N2cyTXVN?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 07:40:22 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 07:40:22 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Divya Marathi"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "समृद्धी महामार्गावर भीषण अपघात कारला आग लागून दोघांचा होरपळून मृत्यू",
-      "title": "समृद्धी महामार्गावर भीषण अपघात कारला आग लागून दोघांचा होरपळून मृत्यू",
-      "summary": "समृद्धी महामार्गावर भीषण अपघात कारला आग लागून दोघांचा होरपळून मृत्यू",
-      "source": "tarunbharat.net",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV0ZHVV9PWEIwMUVzT1A3LWU0RTNkamI0amo2SG9HcF9MLWVLWi1YdmNzN1p4OEpoTjk2dXl3THpnRzM4czMyeENReHlVbEwteV8zMHFQNmFubFJiVllDOEpFUUc5V05NRXMzYzhYd21MOXh5SW9lUVd3czRRVEY2Q0lHVjhYQnJRUVd6YWI4bUlHME5YUnBINXZDRDRjVU9SVG1QeXRnank4UXZac01nX2RJMG9tYW9TZXA2SEtTNEdQY3E2dHdCeFk2ckY5VS1wV25wUjgyU0dHZHhlaHMxV1BxVmxtUUk4V0hz?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 07:06:41 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 07:06:41 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "tarunbharat.net"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे सोलापूर महामार्गावर सहजपूर येथे अपघातानंतर कंटेनरला आग विरुद्ध दिशेने वाहने घुसल्याने",
-      "title": "पुणे-सोलापूर महामार्गावर सहजपूर येथे अपघातानंतर कंटेनरला आग! विरुद्ध दिशेने वाहने घुसल्याने बोरीभडक ते उरुळी कांचनपर्यंत वाहनांच्या 8 ते 9 तास लांब रांगा",
-      "summary": "पुणे-सोलापूर महामार्गावर सहजपूर येथे अपघातानंतर कंटेनरला आग! विरुद्ध दिशेने वाहने घुसल्याने बोरीभडक ते उरुळी कांचनपर्यंत वाहनांच्या 8 ते 9 तास लांब रांगा",
-      "source": "Pune Prime News",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNVG1Db29WcF9TWTZVcHJkSWJxdWR5N0tnNV9EV1c0dDRTQmlSR19mb1dmcDctRXEwazRFbEp2ellZYlNzSkVIeUMxYVBhTHFyQUlBeWRTVFYyN0VFTkUyUjNQczF6YUpEWjE3cnFGOTZaZ0VKZFNWbUc4Q25xZnFxbkxOcFpxVU5fT0lwdnBXQVJRbUd3bmFiMk9UU3lQY0JRdWUyS2YyX200TW9OOEFCV080UUV2ZThFcWl4WV9QZnB1dVQ0OTN3MER6eE1fd2FHd1FjTlpyRlBoR2FtenV5SjI0LU9zT3RkVXBKazdxVVBrQmRCQ2JrOENsSlhYQ1cwdlVNTm1pTmZyR0NSYjF5dlJVTFlXLVJnVG9GMEh5NGlkWXowMW9mcmtBVEVIbFhjclV2bkxEc3piak1qd05KNmpudHZaX093TExpd2xSbUx4b204c1VkUDIwSVhrYU1MS0E?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 04:43:45 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 04:43:45 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Pune Prime News"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "airport cbrn drill tests emergency readiness",
-      "title": "Pune Airport CBRN Drill Tests Emergency Readiness",
-      "summary": "Pune Airport CBRN Drill Tests Emergency Readiness",
-      "source": "Urban Acres",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zQThWT0N1dDV3XzRubGxvdHN5YWhYTkxSNGc3c2xnX1lURDRCVHBxTllnc0prVV9GejZ3X2tnRll3aThlOExKMzZnaU82V3dnUDJWX1o2MFZzVXQzUGFIU2kwd3ZWeGpmTVNQUGZoWXk4akxGZkxMTllB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 03:52:18 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 03:52:18 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Urban Acres"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
     }
   ],
   "incidents": [
     {
-      "id": "chemical container fire पुणे सोलापूर महामार्गावर केमिकल कंटेनरला भीषण आग चालक गंभीर ९ तास ",
-      "title": "Chemical Container Fire : पुणे-सोलापूर महामार्गावर केमिकल कंटेनरला भीषण आग ; चालक गंभीर, ९ तास वाहतूक कोंडी",
-      "summary": "Chemical Container Fire : पुणे-सोलापूर महामार्गावर केमिकल कंटेनरला भीषण आग ; चालक गंभीर, ९ तास वाहतूक कोंडी",
-      "source": "Esakal",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHg0SVRuOEdwUzZMWXlXa3poRW1VcEZxUUQ3R2ZNYzFYbDRHYkNkT2kyNTgxejhkYnB2MkY3dXA0MW94VDBRTmFsSzVEWlJ4VEhtVlk0bEV2QjUzZjVvd2p4eU84Q1FKcE9jUUJyMDhqSkZhb3psUS1RUUJLWk9HeEdyTXVCRjU3YTdWMGJvck5xcU1USEZmMDhqNzU?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 08:48:50 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 08:48:50 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Esakal"
-      ],
-      "confidence": "Single source",
-      "w": [
-        "fire",
-        "blaze",
-        "smoke"
-      ],
-      "severity": "emergency",
-      "category": "fire",
-      "type": "Fire",
-      "icon": "🔥",
-      "critical": true,
-      "action": "Avoid the area. Call 101 or 112 if nearby."
-    },
-    {
-      "id": "mula dam water level अवघा ५९ टक् के पाणीसाठा गतवर्षाच्या तुलनेत २० टीएमसी पाणी कमी",
-      "title": "Mula dam water level: अवघा ५९ टक्‍के पाणीसाठा; गतवर्षाच्या तुलनेत २० टीएमसी पाणी कमी",
-      "summary": "Mula dam water level: अवघा ५९ टक्‍के पाणीसाठा; गतवर्षाच्या तुलनेत २० टीएमसी पाणी कमी",
+      "id": "wardha accident death वेगवेगळ्या अपघातात तीन जणांचा मृत्यू १२ जण जखमी",
+      "title": "Wardha Accident death| वेगवेगळ्या अपघातात तीन जणांचा मृत्यू, १२ जण जखमी",
+      "summary": "Wardha Accident death| वेगवेगळ्या अपघातात तीन जणांचा मृत्यू, १२ जण जखमी",
       "source": "Pudhari",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSFRiRk9xbzdTLTRNdXRvY2xoaDdFSHR2bDg3ZUNBTjF2WFBYZlZkYUlwVmZxUEpmanBtc29jMzhUaXp6Rk9sM1IxdkVkTnBtQVJNY0hRNHg1VTNpc0FPdVBXWkhOdUhxWFJUeUt4M3p0Tkw0c0ZoYm1icFBpUW1Fam1FcDFlTVZVWXFYQkJEU3R1Z20zUEF2bktKWXdYVlFnQUhoZG5RenlNMFVSODQ0M25tYVAxOE55ODFnTnlhYUdYU3JUQzdqSlNYVTFuc0tWcS1Pa3U4Yy1sM2ZoNklTRzNfYndVZ2VhcXFB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 03:00:23 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 03:00:23 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXk4TXJVaUlselQ4RjN4MHpBUEJWN0UwWG95NnNKTFo0cUltTF92Si1zR2x4Z0wyY0pQN3l5MXZFdlZzcFBSNXpyTlBXdmNoNDJ5ZGxTOFp5M1dzNzNZZVdIWE5GVnRYUXhhWWpfSW95c1ZaR3lITHhsdEYwakZURFBCVmtON1FzSk8ybC1aNGliOTB1TFYzbU9IRUNwNGdTQUlOam8yX2hfRS1XZmdPMWxFYw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:56:27 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:56:27 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
@@ -391,18 +618,17 @@
       ],
       "confidence": "Single source",
       "w": [
-        "dam release",
-        "river overflow",
-        "flood warning",
-        "flood",
-        "water level"
+        "accident",
+        "crash",
+        "collision",
+        "pile-up"
       ],
-      "severity": "emergency",
-      "category": "flood",
-      "type": "Flood Alert",
-      "icon": "🌊",
-      "critical": true,
-      "action": "Avoid low-lying areas, river banks and flooded roads."
+      "severity": "warning",
+      "category": "traffic",
+      "type": "Accident",
+      "icon": "🚑",
+      "critical": false,
+      "action": "Expect delays. Avoid the affected road if possible."
     },
     {
       "id": "maharashtra road accidents महाराष्ट्रातील रस्त्यांवर दर तासाला दोन अपघाती बळी",
@@ -433,18 +659,18 @@
       "action": "Expect delays. Avoid the affected road if possible."
     },
     {
-      "id": "mumbai goa highway महामार्गावर आपत् कालीन स् थिती उद् भवल्यास उपाय काय",
-      "title": "Mumbai Goa Highway : महामार्गावर आपत्‍कालीन स्‍थिती उद्‍भवल्यास उपाय काय?",
-      "summary": "Mumbai Goa Highway : महामार्गावर आपत्‍कालीन स्‍थिती उद्‍भवल्यास उपाय काय?",
-      "source": "Pudhari",
+      "id": "traffic पुणेकरांच्या नशिबी रोजच कोंडीचा वनवास",
+      "title": "Pune traffic : पुणेकरांच्या नशिबी रोजच कोंडीचा ‘वनवास’",
+      "summary": "Pune traffic : पुणेकरांच्या नशिबी रोजच कोंडीचा ‘वनवास’",
+      "source": "Civic Mirror",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak42Vmo0bHRSSzJLZzZzYmt0cUdJMnZoYV9tYXpaM3F3MzhacV9hNXhrZllpdHY1OUsta2wxeDg4a2RqSkdQUWdFaTB0dTc1QkUxckFOd0poZFIzRGRjOXd5a0F4WHV0emk5ZzBIanprdWQ2SmJxTlJKMm1kaTljbnV6THZVOGhlVUpfbHh3UnF3U2tpVUFyTnBJNTFqaUM2bzVqMGZiNjY5dTR5a25qR2ZyNEE?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 09:47:27 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 09:47:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUnR3Y1Q5THFRNFZjeU5MZzlvbDRfa2xueGVHTjdjOUc4aG1hR2tTRUVKak5memtCeDZuaDc2SThTcVo3RWpIZWF2Qk03ZWpSeEdqenFnLXdScmtrVlZTVGlIVW9pRzFLTzBkOEI5cEhLSFYyZVNQSl9CMVlCd3dYZFpxekwyT0ZldDRYRkNNTk5lYVNZTXROQzBjYjhqbVEtdEVoSnVYXzlNMGlrWmZ4bU9lelBtM0ZfZC1ORHE2dkJZc2dKRy1ZWHpPYnkyOGNQYTRmSVBaX04zQktneXhaaGNQOU1nLUx4R1hLSnR4SU9HWTdFZEJtTjBWVEp2SGdadWZQbHdLel9XYlE2bWFtRGsxeWh3QjNTU01veFB4aE5wLW9oZ0NsTXRLeS1VOGtYREcwLS0wOG9idw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 12:11:45 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 12:11:45 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
-        "Pudhari"
+        "Civic Mirror"
       ],
       "confidence": "Single source",
       "w": [
@@ -462,32 +688,440 @@
       "action": "Check route before starting travel."
     },
     {
-      "id": "crime पुणे मंदार किवळे हल्ला प्रकरणातील 16 व्या आरोपीला अटक हल्लेखोरांना कोयते पुरवणारा तो",
-      "title": "Pune Crime : पुणे मंदार किवळे हल्ला प्रकरणातील 16 व्या आरोपीला अटक, हल्लेखोरांना कोयते पुरवणारा 'तो' कोण? पोलिसांनी मुसक्या आवळल्या!",
-      "summary": "Pune Crime : पुणे मंदार किवळे हल्ला प्रकरणातील 16 व्या आरोपीला अटक, हल्लेखोरांना कोयते पुरवणारा 'तो' कोण? पोलिसांनी मुसक्या आवळल्या!",
+      "id": "indigo cancels 270 flights microsoft azure outage and refund guide",
+      "title": "IndiGo Cancels 270+ Flights: Microsoft Azure Outage and Refund Guide",
+      "summary": "IndiGo Cancels 270+ Flights: Microsoft Azure Outage and Refund Guide",
+      "source": "Travel Tourister",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVXhIR242c2xuY2RrYXc3TTh4Yzh2OERITlNyUEMzeEtiWVZnSlBVcERSTWh3V19sX2NlSDE0VGY2QTBWLTBtTEZ0dWVhQUxwRTVyLUVVQnRJa2JMSlFXdWNKU1VWcjZPSHZzTW9qYVFzcmhJV2NRcnI3dTZJMXdPeG16c1VwY1RUNWcxMlJTdTQzTXpPclljUjR3dGJWdVZSTTNnbFpVZ1ZpVmhDQkpCSVFkZDdPRzA0VWI1WlRvbUpma0ZWVkJBYTFGS3U0ZFA0RUZtRUNteEdyYy1J?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:26:39 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 08:26:39 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Travel Tourister"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "power",
+        "electricity",
+        "outage",
+        "msedcl"
+      ],
+      "severity": "watch",
+      "category": "power",
+      "type": "Power Update",
+      "icon": "⚡",
+      "critical": true,
+      "action": "Avoid fallen wires and contact MSEDCL for hazards."
+    },
+    {
+      "id": "4 indigo flights cancelled in bhopal indore delhi mumbai flights cancelled several flights",
+      "title": "4 IndiGo flights cancelled in Bhopal-Indore: Delhi-Pune, Mumbai flights cancelled; several flights delayed,...",
+      "summary": "4 IndiGo flights cancelled in Bhopal-Indore: Delhi-Pune, Mumbai flights cancelled; several flights delayed,...",
+      "source": "Bhaskar English",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakY2dWxfeWFwRGRoRUl4YUNhdnp3TzVIdHBsWGxCdTR6V1QwRGhxclRQX2s5d2ZxRnY2dWF0VnBfLS0yUXVaWUhQTkdaVk9xVTNFVURRSHZXYzczenlZZnpWUDdpUTFLT29ha1d6bERoT3k5VzBEMmNoNXZ1RllwTWs5SkRjTnoyakk2RmdNM1BFS3pSaWM4NUpPazU3dC1mU1pUOHVfRlFkcjF1X3VXS3pWamp5eVduVmY5NTVybDQ5cDFLN09sWEFyc9IB0AFBVV95cUxOM00tMEdWaDBTLVFXMmtmQXFvRl9yQm1iMHpiMVpXQ3NzazNZb1FtR3Bic0hCN3ZzRzk3d3FUTnhGczRpd0ltVzZiOFRySndCdUo5VWhXNC02Xy0xUjlmNXFtQ0ZLeUVVRmtFLUpXZ21FZHZpeFkxLUF5T1lwSlZjOE95R2lJMmlFbURGQ1NjVTlFUVhBV3NQRlo3dE1hbklNWE8xMXRoVWdId2s5V0NMemZBbWFFenN2dE5XTGVSRmVvcGI5WUwtN1lWNjlpR3M5?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 06:17:25 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 06:17:25 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Bhaskar English"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "tree fall",
+        "trees fall",
+        "wall collapse",
+        "waterlogging",
+        "disruption",
+        "delayed",
+        "cancelled",
+        "parking shed"
+      ],
+      "severity": "watch",
+      "category": "impact",
+      "type": "Local Impact",
+      "icon": "⚠️",
+      "critical": false,
+      "action": "Be cautious in the affected area."
+    },
+    {
+      "id": "महिला कॅबिनेट मंत्र्याच्या कारचा खतरनाक अपघात सुस्साट हायवेवरच",
+      "title": "महिला कॅबिनेट मंत्र्याच्या कारचा खतरनाक अपघात, सुस्साट हायवेवरच…",
+      "summary": "महिला कॅबिनेट मंत्र्याच्या कारचा खतरनाक अपघात, सुस्साट हायवेवरच…",
+      "source": "TV9 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQndxcDZoTGJBU056ZjVNUjQ1cVFWcFdNbjluZXZmOGk4NjRjM1RSNWR1ZEpRRmUzUHdTQzA4Z1BrZEJJdXZtODkzTzBPaGN1a05EdGJUcjAweE9MbDZVT2RyREJtb3JjUVVKMXI4V2owMU56cHRRUFNyVDhNSHhuNEZjeUVFOUJrYk1WbDNLOXdyeTZkdWR2bkF4SERraFBMRWkyVjdOVXY1YlllNlpsdGxuc0dnWk9MUXBv0gHAAUFVX3lxTE9QSmprdElEODdJTVpmZEk4R08yWkdaVk1QTG9YbXMyTk1EUlNBWDBsUkJzQkJKVE03OFloVzR1VEwyNWVZbFdvQ19FY08ySlpfc2ZZbkx3NWFzUWZza0c1aXZXZHVUQXdOQVFpZEtEVm5ZemtpalF0VExiRzEyWWtuTG5FbFJDeXd0XzZQX0I3ZWdJaF9fVlcyR2VUOUUyMkpuUVFrbWZaVkdJbnhvZGw4N194ZERJZlQ1TDNsa21HOA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:29:15 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:29:15 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "TV9 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "audi मर्सिडीजसह 1000 कार पुणेकर माणसाच्या घरात कलेक्शन पाहून व्हाल अवाक्",
+      "title": "Audi, मर्सिडीजसह 1000 कार पुणेकर माणसाच्या घरात, कलेक्शन पाहून व्हाल अवाक् Video",
+      "summary": "Audi, मर्सिडीजसह 1000 कार पुणेकर माणसाच्या घरात, कलेक्शन पाहून व्हाल अवाक् Video",
       "source": "News18 Marathi",
       "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZzBoTGZOVkx6ekRGX2Z3ZmRzOHBkREs2bXp1T1ZmWlBaRWNkNktTbWxmZ2dfQXoyNzhSVHBUT1YtWkZoMGI3VGpyckV3NUxtNnp6cUNWNFpCaWFJVkRsM245dDY1NFJIcm5tdTdLSlZ5Ql9tLXI1eTZ2V2VPQzVpOEkzRVJLbjlMMGFqRnpjYldfSFlsYktrX1djeFRNbHExUFU4X3h0aTRjMExhUEZCcE1JRlo4ZGtqeTZ3U0l6aWk1Ym9CN0x3cjRCcWo1c3lXbWZkWGtKZzQ?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 04:03:00 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 04:03:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzU1N19NdDN2eWpOVnVvbHB2UlYzOWtZaWVxbTJ2VXc0TjhpVXVKNGh0SVZYZUZHdWpENVpGMExzd3NzS1ZaVE1UUXc2Wm1jdWVSenUzOFByUXpfQWp5MEVRMGJnSE1ET2NSX2UyaWVWbDZLYTc3TG9mSG1paW8yOW9zTWhkOG5rODhoQ1lnYWlCMHRUQUdBRVgwZXpCZkJQa3VvOHFYSHJubTZybmsyanA3X3NpSTBpb3ZBMGtpZ1Y5MEdqdTRIQndtYXV6UWM?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:28:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:28:00 GMT",
       "areas": [],
       "region": "pune",
       "sources": [
         "News18 Marathi"
       ],
       "confidence": "Single source",
-      "w": [
-        "theft",
-        "crime",
-        "robbery",
-        "arrest"
-      ],
-      "severity": "watch",
-      "category": "safety",
-      "type": "Safety News",
-      "icon": "🚓",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
       "critical": false,
-      "action": "Stay alert and follow police advisories."
+      "action": "No immediate action required."
+    },
+    {
+      "id": "loni kalbhor हडपसर उरुळी उन्नत मार्ग स्थानिकांच्या विकासाला खीळ घालणार वाहतूक कोंडी सुटण्य",
+      "title": "Loni Kalbhor News : हडपसर–उरुळी उन्नत मार्ग स्थानिकांच्या विकासाला खीळ घालणार? वाहतूक कोंडी सुटण्याची अपेक्षा; मात्र गावांच्या बाजारपेठा, शेतकरी आणि भूमिपुत्रांच्या भवितव्याचा प्रश्",
+      "summary": "Loni Kalbhor News : हडपसर–उरुळी उन्नत मार्ग स्थानिकांच्या विकासाला खीळ घालणार? वाहतूक कोंडी सुटण्याची अपेक्षा; मात्र गावांच्या बाजारपेठा, शेतकरी आणि भूमिपुत्रांच्या भवितव्याचा प्रश्",
+      "source": "Esakal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ1owR3l6S3MtUGVhQXBWX0s0bVpLQVY4OFlzN09mMjJ3V0tHc1c4eVlIaDJCRDZLc2E3Q1g3aE1MdmdlLXQ5TllSamJSaUprdkxPTGtRaGQ0aWdiMVlGNWF0V1o3ZUsxMHdnVGtreGZZclVqLXp1V2dmM3lrWm45MDJ0SGZXUHFId0RrbGJvMkdYVC1yYmV0MUxCc2otMlNxbnk5S2lySExkZmZSSDQxTHdJR3FXYjJmbi1uTXQySzNwNzJBcmZHYVdqdUhEQjVORE1YSS1yOU5BQTJfb256MFdySkZhSENQWkhGWDhueTU0ci1aT3JTZ0swcTlHZjg1YkxZYWc3WFZKWVJUZWp3Z2t5MjVKQQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:20:27 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:20:27 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Esakal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "भाच्यानेच मावशीचा गळा दाबला धक्कादायक कारण समोर दौंडची हादरवणारी घटना",
+      "title": "भाच्यानेच मावशीचा गळा दाबला, धक्कादायक कारण समोर, दौंडची हादरवणारी घटना",
+      "summary": "भाच्यानेच मावशीचा गळा दाबला, धक्कादायक कारण समोर, दौंडची हादरवणारी घटना",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbTlXREtLOVJQMDFUQUEzNHZxNnQ1QzZxNF9sdV9ra3h3Z3RaX2dLbUtDdDZKU1RERWE5VXZYenkwMDFCcjMwNWU2dnRhX0RZMWplRDlLV0lOMl9BcGhWbUI3TUZBWnVubUQ3RVNrbk9sWnd6UTNBVzRMUUhhZk5MY1JDQm1lOXE3Zmc1UWl3cHFsYm1JcXYxRTlxSkZGOUxyRkI4MWFfTjZfUQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 11:14:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 11:14:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे गॅस सिलिंडर वाहतूक करणारा टेम्पो पलटी coep चौकात अपघात पुण्यातील छत्रपती शिवाजी महारा",
+      "title": "पुणे : गॅस सिलिंडर वाहतूक करणारा टेम्पो पलटी; COEP चौकात अपघात पुण्यातील छत्रपती शिवाजी महाराज नगर येथील COEP चौकात नाबार्ड बँकेसमोर गॅस सिलिंडरची वाहतूक करणारा टेम्पो पलटी झाला आह",
+      "summary": "पुणे : गॅस सिलिंडर वाहतूक करणारा टेम्पो पलटी; COEP चौकात अपघात पुण्यातील छत्रपती शिवाजी महाराज नगर येथील COEP चौकात नाबार्ड बँकेसमोर गॅस सिलिंडरची वाहतूक करणारा टेम्पो पलटी झाला आह",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUXg3RFVYbnJKVlZkeWtFYW5RWkFsS0lFeU5mOVptSmN6eFhhSjYtcGZVMWxQZXlzUGVOTUNhMUFvTmFZYTM2cTVrTVJPbVJBVU5Sak5B?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:35:43 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 10:35:43 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे नाना पेठेत वीज ट्रान्सफॉर्मरला भीषण आग बघ्यांची गर्दी पुण्यातील नाना पेठ परिसरात महाव",
+      "title": "पुणे : नाना पेठेत वीज ट्रान्सफॉर्मरला भीषण आग; बघ्यांची गर्दी पुण्यातील नाना पेठ परिसरात महावितरणच्या वीज ट्रान्सफॉर्मरला भीषण आग लागल्याने परिसरात भीतीचे वातावरण निर्माण झाले हो",
+      "summary": "पुणे : नाना पेठेत वीज ट्रान्सफॉर्मरला भीषण आग; बघ्यांची गर्दी पुण्यातील नाना पेठ परिसरात महावितरणच्या वीज ट्रान्सफॉर्मरला भीषण आग लागल्याने परिसरात भीतीचे वातावरण निर्माण झाले हो",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vMTlBT1d6T0dDY0JYRWZfYTROTWxUR29ESXp6R090UkJkVGRKZnU3WmQ3RUxUSVNiTTIzTnV3bkxDdmJSWmxMeEFDY2Y4OGp6d2N4NHl3?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:23:58 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 10:23:58 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुण्यात भरधाव कारचा धुमाकूळ कॅम्प परिसरात 10 ते 15 वाहनांना धडक थरारक व्हिडिओ व्हायरल पुण्",
+      "title": "पुण्यात भरधाव कारचा धुमाकूळ! कॅम्प परिसरात 10 ते 15 वाहनांना धडक; थरारक व्हिडिओ व्हायरल पुण्यातील कॅम्प परिसरात काल रात्री एका भरधाव कारने अक्षरशः धुमाकूळ घातला. अनियंत्रित कारने तब्बल",
+      "summary": "पुण्यात भरधाव कारचा धुमाकूळ! कॅम्प परिसरात 10 ते 15 वाहनांना धडक; थरारक व्हिडिओ व्हायरल पुण्यातील कॅम्प परिसरात काल रात्री एका भरधाव कारने अक्षरशः धुमाकूळ घातला. अनियंत्रित कारने तब्बल",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vTWk0RVF6Yjg4RkNzUklYZ0Y2Y3NRbG9UUWE5ak5yQlNTbEJ6SllOY2pTQU83bEZSTTJjUHFYaUkwdTcwWXJrUjJ1cllOUHBldTlsakNn?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 10:06:34 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 10:06:34 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुणे माजी सरन्यायाधीश गवई यांच्या पायलट वाहनाचा येरवड्यात भीषण अपघात दोन पोलिसांसह चौघे जख",
+      "title": "पुणे : माजी सरन्यायाधीश गवई यांच्या पायलट वाहनाचा येरवड्यात भीषण अपघात; दोन पोलिसांसह चौघे जखमी! पुण्यातील येरवडा येथील एअरपोर्ट रोडवर १३ डिसेंबर रोजी दुपारी दीडच्या सुमारास माजी सरन्",
+      "summary": "पुणे : माजी सरन्यायाधीश गवई यांच्या पायलट वाहनाचा येरवड्यात भीषण अपघात; दोन पोलिसांसह चौघे जखमी! पुण्यातील येरवडा येथील एअरपोर्ट रोडवर १३ डिसेंबर रोजी दुपारी दीडच्या सुमारास माजी सरन्",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ySnlyU0Y0dlZRY0Vjc2UyWWt4dUFMbVd1em1BNC1TOXRoQzA1bTYzZnIyWThTOVpEQlFJanYwMDFmOXpVdWlvSG5HMFM5cUQ5QWk2S2pB?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 09:18:22 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 09:18:22 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "aali 200 वर्षांचा वारसा हार्डवेअर साहित्यासाठी प्रसिद्ध पुण्यातील आळी जपली पिढ्यानपिढ्या अ",
+      "title": "Pune Aali : 200 वर्षांचा वारसा, हार्डवेअर साहित्यासाठी प्रसिद्ध पुण्यातील आळी, जपली पिढ्यानपिढ्या अनोखी परंपरा, Video",
+      "summary": "Pune Aali : 200 वर्षांचा वारसा, हार्डवेअर साहित्यासाठी प्रसिद्ध पुण्यातील आळी, जपली पिढ्यानपिढ्या अनोखी परंपरा, Video",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1huOV9oN0M0bnFkVDBKOGFZbENpR3IxdjBIUnVRbDNiUTdtY19xblo2MjR3cjFnT0d1UERubDRQZjgzekhBY1FPN3FOc3k5UHM1ZVp4S3JTcE04ck9WV3dqejgzTUZQeXVyc0p1cGt2aEVtTjd3Q1VGc3JJNjV5T1hOVDc0ZDdFQS1iRktxalg4V0pHOWo1Y2hZNGdvLW1YX001UWpxNA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 07:35:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 07:35:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "nashik नाशिककरांसाठी गुड न्यूज डोंगरबाबा मंदिर अंडरपास वाहतुकीसाठी होणार खुला नवीन तारीख आ",
+      "title": "Nashik : नाशिककरांसाठी गुड न्यूज, डोंगरबाबा मंदिर अंडरपास वाहतुकीसाठी होणार खुला, नवीन तारीख आली समोर",
+      "summary": "Nashik : नाशिककरांसाठी गुड न्यूज, डोंगरबाबा मंदिर अंडरपास वाहतुकीसाठी होणार खुला, नवीन तारीख आली समोर",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcVd3TFZmNllIeXBRdmg1MUNoUklZRXkxT3RZNFFjTFZRbGRqR21PTnN5N0VkN2NfR0ZOUkxuMWp0Tm1HSkJSQ0JNZURFV3ZoRHR2WjFzSy02UlhWUlduSkZHMkZWSDdQUEZlSUNBcDVId2VnQmxBY1FlMXJrYU5NUDgwZktRNUZDX3J3elNFY3ZOT1BlSHVZYUhMblRheEVDLXFxa1RQcVhjamhIUjBnYktEUTk1Tl9y?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 05:09:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 05:09:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "जागेच टेन्शन नाही भाडे भरायची गरज संपणार ई वाहनावर मिळणार फिरतं दुकान कसा कराल अर्ज",
+      "title": "Pune : जागेच टेन्शन नाही, भाडे भरायची गरज संपणार, ई-वाहनावर मिळणार फिरतं दुकान, कसा कराल अर्ज?",
+      "summary": "Pune : जागेच टेन्शन नाही, भाडे भरायची गरज संपणार, ई-वाहनावर मिळणार फिरतं दुकान, कसा कराल अर्ज?",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQzNEaEtpNDEwT1k0RV8yaThKbjlxeXdPaW1kbEtlS2ZleUQ0c095YmFNUkRiZS0zNnpaeWNPTDBqLUZRWjYtd21tNGtINGM3bmhfNkVZc0VNaGRISGV1U0NSMExXWGtSWDJxTy1RSDQ5bXlTcEVTNzhTR3BZanlJWGtjM2xUemZ5ZXROZl83WEJPWkVMS3BoWS1IbGU0SG5NMTY5b0FjaldZeVNXSjhpaUZjWnRfMzJFc0I2aHpkc2xZQQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:22:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 03:22:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "२६ ११ च्या जखमेवर मीठ चोळत पुण्यातील महिलेची ७५ लाखांची लूट मग स्वतःच पाठवले पोलीस तो भामट",
+      "title": "२६/११ च्या जखमेवर मीठ चोळत पुण्यातील महिलेची ७५ लाखांची लूट; मग स्वतःच पाठवले पोलीस, तो भामटा निघाला दहावी पास, गोव्यात बसून कसा केला गेम?",
+      "summary": "२६/११ च्या जखमेवर मीठ चोळत पुण्यातील महिलेची ७५ लाखांची लूट; मग स्वतःच पाठवले पोलीस, तो भामटा निघाला दहावी पास, गोव्यात बसून कसा केला गेम?",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWm1EcS1uSmpEN09feUFDY1pManVoM3F0UGRCZ1I1NTNCTGkwNjNNTEFRVmZXT0RBS3BUX0l1X0VoajczQkNwMzVSa291bE91ZVpLaG13dmNidGdRRlhMQU9SZ1dEb3lRbFRVS2diXzRJSnd3QjFHcjh0OW4yLUZkdDZhQ3hjbHhpRDE5R04zX0JPaVZyUGFicVhGMnExc3M4V0dITWdzUVI5MGRKdzhaUUlRM2t6MWpiRm9vR29TTjRaSGdGd0RNMzgzX2M2cXVhZGd6QlEzcl82SGNUem11ZVFDTzFaTzRxeWNTTjUzazVQbWhpN0E?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:57:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:57:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "ujani dam water release शेतकऱ्यांसाठी खुशखबर उजनीतून शेतीसाठी एक महिना पाणी १ जानेवारीला उ",
+      "title": "Ujani Dam Water Release: शेतकऱ्यांसाठी खुशखबर! उजनीतून शेतीसाठी एक महिना पाणी; १ जानेवारीला उघडणार दरवाजे; मराठवाड्यासाठी पाणी सोडले",
+      "summary": "Ujani Dam Water Release: शेतकऱ्यांसाठी खुशखबर! उजनीतून शेतीसाठी एक महिना पाणी; १ जानेवारीला उघडणार दरवाजे; मराठवाड्यासाठी पाणी सोडले",
+      "source": "Esakal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWXFHVUNjNkFqS0Y3ckRobjZzSkJubk4wUGtCMGpmTkhUYnJDd3V4VzAtOXJfMUl2ZnFxWHRsbUlnS2pXM1QxcUNnakFET2NWS3AxZHFHOXdsY0xKRlRGVG9PX2g0MVYya3NpRDkwQ05KTnFiLVg3N0dMeHEyWm80TzBQV0d3UlhyMkdRX3ZTUDRGSXJKdEU1dHhhR1hYTTFfejh6QnMtVXhDNVl6VHp5OVREdUJjcXJCbUtCb0JfaElrOUVna2FVZjN2T0ZpVE8xb2NvN1FYNkM1MUpvcWFWcWVxa25GN0RYWHhVMDhqSllIVGFlbV9ueXZzU3ByLS1pc05iR0t1S3d4MGNVTXc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:50:05 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:50:05 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Esakal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "maharashtra weather आजचे हवामान 14 डिसेंबर राज्यात थंडीचे जोरदार पुनरागमन हवामानात मोठे उल",
+      "title": "Maharashtra Weather Today (आजचे हवामान, 14 डिसेंबर): राज्यात थंडीचे जोरदार पुनरागमन; हवामानात मोठे उलटफेर, IMD कडून सतर्कतेचा अलर्ट जारी",
+      "summary": "Maharashtra Weather Today (आजचे हवामान, 14 डिसेंबर): राज्यात थंडीचे जोरदार पुनरागमन; हवामानात मोठे उलटफेर, IMD कडून सतर्कतेचा अलर्ट जारी",
+      "source": "Times Now Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQekFabWFibVNoWTlKWDVEdFpiR3VzUUFKdnFqM1E5dXQ2MjliN3BSYVpNM3RYUzlibklhUDFJMFFaX3k5U0ZDM3pnTVdyOTI0bjM5eHY1LXNDSVNNUGlqOUVkV3BPYUNzcnNkUU13bnJWTF9ReFNvcFFELWFPdllDQzFiWnhQMFMwOVZFWWM3dmREdkE2VHlYUEROZldWc2NnTVhSUXRlSVA5QUl2Y0kyM0ZUWW1PUkQ5MDlwREVDSWk3VEdZUDJvdUpnZGN4RWd3NEZ0YU51RWloX1VTc21abS1qNnN2RXRnYUtF?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:39:01 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:39:01 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Times Now Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "chakan midc road चाकणमधील वाहतूककोंडी कायमची फुटणार 100 कोटीचा मास्टरप्लॅन या 7 रस्त्यांचा",
+      "title": "Chakan MIDC Road: चाकणमधील वाहतूककोंडी कायमची फुटणार? 100 कोटीचा मास्टरप्लॅन, या 7 रस्त्यांचा होणार कायापालट",
+      "summary": "Chakan MIDC Road: चाकणमधील वाहतूककोंडी कायमची फुटणार? 100 कोटीचा मास्टरप्लॅन, या 7 रस्त्यांचा होणार कायापालट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXgtZm9ScHAyenVkaF9ITWxRMmNkMmdFQmhpOGxoc3I3RWVNTWxqLXRLYkhNUkNjTlE4WkNWVFBPOWs3QUNwZVZWbFNXVkNpV1E3WUw4SUxNQ0xoQ3YtemlWdkFJeVVKRlp2UFlBcjhUZDZkMllaUGpJYk84bXEzUkl0RFdwWmFwQjlRT0NmekR5SWxlUUNpMUNVaDZfNHFEbkRLVE5Fd0VrYlNNSEprcmdoWTktaFk2anlVTEEzWXowXzRsRzV3MUh3WG9HWFpaanJHSmZB?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:25:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 02:25:00 GMT",
+      "areas": [
+        "Chakan"
+      ],
+      "region": "chakan",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "17 डिसेंबरला उत्तरेत मोठी हालचाल गारठा आणखी वाढणार राज्यातल्या या जिल्ह्यांमध्ये अलर्ट",
+      "title": "17 डिसेंबरला उत्तरेत मोठी हालचाल, गारठा आणखी वाढणार, राज्यातल्या या जिल्ह्यांमध्ये अलर्ट",
+      "summary": "17 डिसेंबरला उत्तरेत मोठी हालचाल, गारठा आणखी वाढणार, राज्यातल्या या जिल्ह्यांमध्ये अलर्ट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnZsV2JZV283V1RXT0lLeFBQT3Q1dlEzcXQ4bmxjQzNQZk5DYTNnSmJnTW1KRml2b1Bwc2tQZXJOUWM0UE4weUZiUnBKN3BkTGtQelZqMndsSkhCQ1VFRlhEWmJJQmpUOGEydmthRVhrdWppTUZld3NqbnBKZ0k1SUdZV08xS0R0STFsLW96Qk94SDdnOHc5TjVCSjMtMHRfVFRaR09yWGFKeUFiTnI5ek1WY0RMYWwtSTdpRnhKZ0gwVHVYaGZZ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:15:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 01:15:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "weather alart महाराष्ट्राच्या वातावरणात मोठे उलटफेर थंडीचा पारा पुन्हा घसरणार हवामान खात्य",
+      "title": "Weather Alart : महाराष्ट्राच्या वातावरणात मोठे उलटफेर, थंडीचा पारा पुन्हा घसरणार, हवामान खात्याचा अलर्ट",
+      "summary": "Weather Alart : महाराष्ट्राच्या वातावरणात मोठे उलटफेर, थंडीचा पारा पुन्हा घसरणार, हवामान खात्याचा अलर्ट",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaldKQmNpLXp6NGxDN3RZOHVwb1RJT2pfZm9rOFBQYkVRN0l2Q2pkQXpMdWZ0TGpZbGF2YzFmUThsNEZlTy1ZQllSczdIY3BEWGd4dkY0d3pya2hWMUVlOE15dmVvYTB1YmxfNWZOekJocVFkSmM4dElpSDFSQVpBN3F3YkQxeWFmWmVTanFqdVRNZUY4am8xZXdlbWVjTHZVMDNVQmRuYWNxREpTYTFnR21CdllkSnd4Uko5empIaVJPQWJVTDNPb2VNb0c0MzJ1Ty04dU9Ib21YR1RaeW9JX3ZjYUtaT1VmNXBxT25Zc0ZKdw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:08:00 GMT",
+      "lastUpdated": "Mon, 14 Dec 2026 01:08:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
     },
     {
       "id": "इंदापूर 54 फाटा ते निमसाखर रस्त्यावरील झाडांना मोठी आग अधिकाऱ्यांचं दुर्लक्ष",
@@ -554,144 +1188,12 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग पुणे कात्रजमधील अंजनीनगर येथे पत्र",
-      "title": "पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग; अग्निशमन दल घटनास्थळी! पुण्यातील कात्रज परिसरातील अंजनीनगर येथे प",
-      "summary": "पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग पुणे : कात्रजमधील अंजनीनगर येथे पत्र्याच्या शेडला भीषण आग; अग्निशमन दल घटनास्थळी! पुण्यातील कात्रज परिसरातील अंजनीनगर येथे प",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwNll3OXFCVGxpMU0yTkZIYlZ5SUhtYmhKWDVwNER6MEtOdHFzQzRZcE1tRFFBWHB0RUxzcDlIRVkteUdyRnJqQ3VsUWhWaHdXNGwwbjlB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 08:49:42 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 08:49:42 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुण्यात तरुणीचा रस्त्यावर हायव्होल्टेज ड्रामा सिंहगड कॉलेज रोडवर काही तास वाहतूक ठप्प पोलि",
-      "title": "पुण्यात तरुणीचा रस्त्यावर हायव्होल्टेज ड्रामा..! सिंहगड कॉलेज रोडवर काही तास वाहतूक ठप्प; पोलिसांवर गंभीर आरोप",
-      "summary": "पुण्यात तरुणीचा रस्त्यावर हायव्होल्टेज ड्रामा..! सिंहगड कॉलेज रोडवर काही तास वाहतूक ठप्प; पोलिसांवर गंभीर आरोप",
-      "source": "Lokmat.com",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNcDBZSlBMZmNQZjRFbUx1d3NFTGljN3cwc2VTMEl5cUlJcjFJQzlLQ3N6azlvYkx2bmVydVR0WHVrV3Y0MlRPNDQ2Z1ZJMGU4eXJHNHd6Q2xFaV9HRWhPcGlnay0tcEp3Tjl4YXFBY3A0SDd6RTY4ODZrTVF4Ym1EYzZOX05Qc19POHBfV2YxYjdCVlFyQUs0NFdzaUtYc0tBLTZUVUJOT0FFc1pta200MVMxT0tMdHN2anp5NTdNMERKR0dvQ3UwdXhBb1A2ZjU3WGRKbkF4OFJwVVBfMFpCVmFzQ2hpYlI5OUk1cndIZXQxbFVybzNfcnVwYzhOYWlqemQ2YmJqaUttVXl2UGFxZnktcFo5UnlNazZISmYwQkQtOG1rR3JwakZlckMzSnVa0gG2AkFVX3lxTE5jQkpvUVR4ZkJnOHBrMjlRLXF5NHpTTmVCUjJpSUdaM2F3ekVUY19TM2VRY01PY1dxZ1Fhbm9nRFBUMHp1aWdQcnFZRTZfZ2FZYjNfclNUanFoLXRFaG1ueC1PLWRWRnNMS0tBb2lhM1h2YUlCcWdINWlCclhYREMwejFOcE10SlpKM0RkdDhqbVdTb0UxcG5GQ2VrLUFEcFF3cXBMejlZQXhXZmNWbHpTRk94WVY1dnVYSVItc2pUajEyTEJUOWt3Ym1UWGd1eml4RGJZUmViTXE5eW52a3cxY2duQVVFWTBIbVAxYnJFdE1fQW1ka1VaWldPSlZ4emRIUVdvNEh5aTcxbm1FT0QtYUVUMlVGaDkzZzhGeWZJVTR0bjR6SlVKN1JyRGxGdEhCRlJ5Y1E?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 07:55:00 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 07:55:00 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Lokmat.com"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "अजिंठा घाटात अपघात सत्र सुरूच ट्रकखाली चिरडून 50 मेंढ्यांचा मृत्यू घाटात काही काळ वाहतूक क",
-      "title": "अजिंठा घाटात अपघात सत्र सुरूच: ट्रकखाली चिरडून 50 मेंढ्यांचा मृत्यू, घाटात काही काळ वाहतूक कोंडी",
-      "summary": "अजिंठा घाटात अपघात सत्र सुरूच: ट्रकखाली चिरडून 50 मेंढ्यांचा मृत्यू, घाटात काही काळ वाहतूक कोंडी",
-      "source": "Divya Marathi",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXVKVjFzVU1zaTRubW10X2JMODRub3NqNG40YmxSaFRGdTFUTUY3T040SEVnTE1SSFJuNUhsY2EwTlk3eV9OZDJEUFdaMHNkZHNlVTJEUUZhTXloQWUzcVRlWGJVNzV2cXBOVzZXa0pOa2lGajI2Z2JfdEtZWmFJaGZvTks0YThiYlFXMEZ2aFFmamZTeG5WT0lzWU8zQXJ5WklXeHEwNlhXXzdvQlhVeTB4LXBGYXlvUWpDZl84emZnLVhpUUEzaWVKRVdod9IB0wFBVV95cUxPZ2ROa3M3NFNObUJqQ1dtVnFKNHZOTGdpdng5Si1CRmdxVTBhQnFLakhicG5VQ196VTZkRDJQdWZYcE9Sc09aaFJjeU83b2ptSnJZcmFUODlxdHcyLTVzclJfNEVhdUVrUVRIUnhoLTJOeTNTeDloRWRWNnFENU9LVEJ6aU1jejkteVlNalhoQ093WDM3NkdGSGZ0SW5DN1IxaDhFVDljc0o4eWl3SWljSGpGai1hbU9wSlY1OENtVVJOUS1hSFhmbWtmTW54N2cyTXVN?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 07:40:22 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 07:40:22 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Divya Marathi"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "समृद्धी महामार्गावर भीषण अपघात कारला आग लागून दोघांचा होरपळून मृत्यू",
-      "title": "समृद्धी महामार्गावर भीषण अपघात कारला आग लागून दोघांचा होरपळून मृत्यू",
-      "summary": "समृद्धी महामार्गावर भीषण अपघात कारला आग लागून दोघांचा होरपळून मृत्यू",
-      "source": "tarunbharat.net",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV0ZHVV9PWEIwMUVzT1A3LWU0RTNkamI0amo2SG9HcF9MLWVLWi1YdmNzN1p4OEpoTjk2dXl3THpnRzM4czMyeENReHlVbEwteV8zMHFQNmFubFJiVllDOEpFUUc5V05NRXMzYzhYd21MOXh5SW9lUVd3czRRVEY2Q0lHVjhYQnJRUVd6YWI4bUlHME5YUnBINXZDRDRjVU9SVG1QeXRnank4UXZac01nX2RJMG9tYW9TZXA2SEtTNEdQY3E2dHdCeFk2ckY5VS1wV25wUjgyU0dHZHhlaHMxV1BxVmxtUUk4V0hz?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 07:06:41 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 07:06:41 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "tarunbharat.net"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "पुणे सोलापूर महामार्गावर सहजपूर येथे अपघातानंतर कंटेनरला आग विरुद्ध दिशेने वाहने घुसल्याने",
-      "title": "पुणे-सोलापूर महामार्गावर सहजपूर येथे अपघातानंतर कंटेनरला आग! विरुद्ध दिशेने वाहने घुसल्याने बोरीभडक ते उरुळी कांचनपर्यंत वाहनांच्या 8 ते 9 तास लांब रांगा",
-      "summary": "पुणे-सोलापूर महामार्गावर सहजपूर येथे अपघातानंतर कंटेनरला आग! विरुद्ध दिशेने वाहने घुसल्याने बोरीभडक ते उरुळी कांचनपर्यंत वाहनांच्या 8 ते 9 तास लांब रांगा",
-      "source": "Pune Prime News",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNVG1Db29WcF9TWTZVcHJkSWJxdWR5N0tnNV9EV1c0dDRTQmlSR19mb1dmcDctRXEwazRFbEp2ellZYlNzSkVIeUMxYVBhTHFyQUlBeWRTVFYyN0VFTkUyUjNQczF6YUpEWjE3cnFGOTZaZ0VKZFNWbUc4Q25xZnFxbkxOcFpxVU5fT0lwdnBXQVJRbUd3bmFiMk9UU3lQY0JRdWUyS2YyX200TW9OOEFCV080UUV2ZThFcWl4WV9QZnB1dVQ0OTN3MER6eE1fd2FHd1FjTlpyRlBoR2FtenV5SjI0LU9zT3RkVXBKazdxVVBrQmRCQ2JrOENsSlhYQ1cwdlVNTm1pTmZyR0NSYjF5dlJVTFlXLVJnVG9GMEh5NGlkWXowMW9mcmtBVEVIbFhjclV2bkxEc3piak1qd05KNmpudHZaX093TExpd2xSbUx4b204c1VkUDIwSVhrYU1MS0E?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 04:43:45 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 04:43:45 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Pune Prime News"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "airport cbrn drill tests emergency readiness",
-      "title": "Pune Airport CBRN Drill Tests Emergency Readiness",
-      "summary": "Pune Airport CBRN Drill Tests Emergency Readiness",
-      "source": "Urban Acres",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zQThWT0N1dDV3XzRubGxvdHN5YWhYTkxSNGc3c2xnX1lURDRCVHBxTllnc0prVV9GejZ3X2tnRll3aThlOExKMzZnaU82V3dnUDJWX1o2MFZzVXQzUGFIU2kwd3ZWeGpmTVNQUGZoWXk4akxGZkxMTllB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 03:52:18 GMT",
-      "lastUpdated": "Sun, 13 Dec 2026 03:52:18 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Urban Acres"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
     }
   ],
   "summary": {
-    "total": 18,
+    "total": 29,
     "alerts": 7,
-    "news": 11
+    "news": 22
   },
-  "cleanedAt": "2026-12-13T23:57:42.423Z"
+  "cleanedAt": "2026-12-14T12:44:01.322Z"
 }
