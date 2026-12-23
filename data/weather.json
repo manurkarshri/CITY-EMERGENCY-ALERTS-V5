@@ -1,132 +1,60 @@
 {
-  "generatedAt": "2026-12-23T11:43:07.593Z",
+  "generatedAt": "2026-12-23T18:30:38.784Z",
   "source": "Open-Meteo",
   "regions": {
+    "pcmc": {
+      "label": "Pimpri-Chinchwad (PCMC)",
+      "error": true,
+      "message": "Open-Meteo failed for pcmc: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.769Z"
+    },
     "khed": {
       "label": "Khed Shivapur / Ghats",
-      "temp": 26.5,
-      "humidity": 40,
-      "rain": 0,
-      "wind": 5.4,
-      "gust": 16.6,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 17,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.587Z"
-    },
-    "chakan": {
-      "label": "Chakan Industrial Cluster",
-      "temp": 28.9,
-      "humidity": 27,
-      "rain": 0,
-      "wind": 6.5,
-      "gust": 18,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 16,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.587Z"
+      "error": true,
+      "message": "Open-Meteo failed for khed: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.769Z"
     },
     "saswad": {
       "label": "Saswad Region",
-      "temp": 27,
-      "humidity": 31,
-      "rain": 0,
-      "wind": 7.8,
-      "gust": 23.4,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 18,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.588Z"
-    },
-    "fursungi": {
-      "label": "Fursungi / Uruli",
-      "temp": 29.6,
-      "humidity": 26,
-      "rain": 0,
-      "wind": 8.8,
-      "gust": 20.9,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 16,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.588Z"
-    },
-    "talegaon": {
-      "label": "Talegaon Dabhade",
-      "temp": 28.5,
-      "humidity": 30,
-      "rain": 0,
-      "wind": 2.9,
-      "gust": 13,
-      "code": 2,
-      "rainChance": 0,
-      "visibility": 17,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.588Z"
-    },
-    "alandi": {
-      "label": "Alandi Area",
-      "temp": 29.2,
-      "humidity": 25,
-      "rain": 0,
-      "wind": 8.7,
-      "gust": 19.8,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 16,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.588Z"
+      "error": true,
+      "message": "Open-Meteo failed for saswad: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.770Z"
     },
     "ranjangaon": {
       "label": "Ranjangaon Zone",
-      "temp": 28.1,
-      "humidity": 29,
-      "rain": 0,
-      "wind": 11.3,
-      "gust": 22.7,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 16,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.589Z"
+      "error": true,
+      "message": "Open-Meteo failed for ranjangaon: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.771Z"
+    },
+    "talegaon": {
+      "label": "Talegaon Dabhade",
+      "error": true,
+      "message": "Open-Meteo failed for talegaon: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.774Z"
+    },
+    "fursungi": {
+      "label": "Fursungi / Uruli",
+      "error": true,
+      "message": "Open-Meteo failed for fursungi: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.776Z"
+    },
+    "chakan": {
+      "label": "Chakan Industrial Cluster",
+      "error": true,
+      "message": "Open-Meteo failed for chakan: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.778Z"
+    },
+    "alandi": {
+      "label": "Alandi Area",
+      "error": true,
+      "message": "Open-Meteo failed for alandi: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.781Z"
     },
     "pune": {
       "label": "Pune City (PMC)",
-      "temp": 30,
-      "humidity": 28,
-      "rain": 0,
-      "wind": 4,
-      "gust": 17.3,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 16,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.590Z"
-    },
-    "pcmc": {
-      "label": "Pimpri-Chinchwad (PCMC)",
-      "temp": 29.8,
-      "humidity": 29,
-      "rain": 0,
-      "wind": 1.9,
-      "gust": 11.2,
-      "code": 3,
-      "rainChance": 0,
-      "visibility": 16,
-      "next6hRainMm": 0,
-      "source": "Open-Meteo",
-      "updatedAt": "2026-12-23T11:43:07.593Z"
+      "error": true,
+      "message": "Open-Meteo failed for pune: HTTP 429",
+      "updatedAt": "2026-12-23T18:30:38.784Z"
     }
   }
 }
