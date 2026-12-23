@@ -1,60 +1,132 @@
 {
-  "generatedAt": "2026-12-23T18:30:38.784Z",
+  "generatedAt": "2026-12-23T23:37:13.838Z",
   "source": "Open-Meteo",
   "regions": {
+    "pune": {
+      "label": "Pune City (PMC)",
+      "temp": 18.2,
+      "humidity": 68,
+      "rain": 0,
+      "wind": 0.9,
+      "gust": 5,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 11,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:12.302Z"
+    },
     "pcmc": {
       "label": "Pimpri-Chinchwad (PCMC)",
-      "error": true,
-      "message": "Open-Meteo failed for pcmc: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.769Z"
-    },
-    "khed": {
-      "label": "Khed Shivapur / Ghats",
-      "error": true,
-      "message": "Open-Meteo failed for khed: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.769Z"
-    },
-    "saswad": {
-      "label": "Saswad Region",
-      "error": true,
-      "message": "Open-Meteo failed for saswad: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.770Z"
-    },
-    "ranjangaon": {
-      "label": "Ranjangaon Zone",
-      "error": true,
-      "message": "Open-Meteo failed for ranjangaon: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.771Z"
-    },
-    "talegaon": {
-      "label": "Talegaon Dabhade",
-      "error": true,
-      "message": "Open-Meteo failed for talegaon: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.774Z"
-    },
-    "fursungi": {
-      "label": "Fursungi / Uruli",
-      "error": true,
-      "message": "Open-Meteo failed for fursungi: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.776Z"
-    },
-    "chakan": {
-      "label": "Chakan Industrial Cluster",
-      "error": true,
-      "message": "Open-Meteo failed for chakan: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.778Z"
+      "temp": 16.9,
+      "humidity": 69,
+      "rain": 0,
+      "wind": 1.5,
+      "gust": 4,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 11,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:12.306Z"
     },
     "alandi": {
       "label": "Alandi Area",
-      "error": true,
-      "message": "Open-Meteo failed for alandi: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.781Z"
+      "temp": 17.9,
+      "humidity": 66,
+      "rain": 0,
+      "wind": 2.8,
+      "gust": 4.3,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 11,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:12.309Z"
     },
-    "pune": {
-      "label": "Pune City (PMC)",
-      "error": true,
-      "message": "Open-Meteo failed for pune: HTTP 429",
-      "updatedAt": "2026-12-23T18:30:38.784Z"
+    "chakan": {
+      "label": "Chakan Industrial Cluster",
+      "temp": 17.6,
+      "humidity": 66,
+      "rain": 0,
+      "wind": 3.3,
+      "gust": 4.7,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 13,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:12.312Z"
+    },
+    "talegaon": {
+      "label": "Talegaon Dabhade",
+      "temp": 16.6,
+      "humidity": 74,
+      "rain": 0,
+      "wind": 2.5,
+      "gust": 5.4,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 12,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:12.358Z"
+    },
+    "ranjangaon": {
+      "label": "Ranjangaon Zone",
+      "temp": 16.8,
+      "humidity": 72,
+      "rain": 0,
+      "wind": 6,
+      "gust": 9.4,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 11,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:13.565Z"
+    },
+    "fursungi": {
+      "label": "Fursungi / Uruli",
+      "temp": 18.4,
+      "humidity": 67,
+      "rain": 0,
+      "wind": 0.2,
+      "gust": 3.2,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 11,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:13.566Z"
+    },
+    "khed": {
+      "label": "Khed Shivapur / Ghats",
+      "temp": 16.6,
+      "humidity": 69,
+      "rain": 0,
+      "wind": 7,
+      "gust": 12.6,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 13,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:13.814Z"
+    },
+    "saswad": {
+      "label": "Saswad Region",
+      "temp": 17.6,
+      "humidity": 65,
+      "rain": 0,
+      "wind": 6.2,
+      "gust": 14.4,
+      "code": 0,
+      "rainChance": 0,
+      "visibility": 14,
+      "next6hRainMm": 0,
+      "source": "Open-Meteo",
+      "updatedAt": "2026-12-23T23:37:13.838Z"
     }
   }
 }
