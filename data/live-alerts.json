@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:45:11.797Z",
+  "generatedAt": "2026-12-27T21:13:11.155Z",
   "status": "ok",
   "alerts": [
     {
@@ -17,6 +17,33 @@
       "region": "pune",
       "sources": [
         "theopenpress.in"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "fire",
+        "blaze",
+        "smoke"
+      ],
+      "severity": "emergency",
+      "category": "fire",
+      "type": "Fire",
+      "icon": "🔥",
+      "critical": true,
+      "action": "Avoid the area. Call 101 or 112 if nearby."
+    },
+    {
+      "id": "17 year old opens fire at police team after pub shooting injured in retaliatory firing",
+      "title": "17-year-old opens fire at Pune police team after pub shooting; injured in retaliatory firing",
+      "summary": "17-year-old opens fire at Pune police team after pub shooting; injured in retaliatory firing",
+      "source": "The Times of India",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT3VkUElKd2xNLTlsb1I0WVVScFlWWjRMZ2pxUVd2SHl4YlNVYldTQkVyN1RXMG5DcThaR3RKNjhmMjV6cC1iVzRuOVg0eTZ2STQ1S25JY2M3aU9hd3N4YzkxNms4OE84X2ltWGIzbjhlX3EyLU83QkdDa1NZc0FvQW05VEFVOElkeVZxSkxJRS1odzB2RURaSldfNEJjY0ZwTXpCS1NpLTFSRTNQRmlIa3R1TVRfZlRKczVQNTdrRjhLNGZpVWpXaFQ1MGRmWWtmMGpNcUhGanhQdXllV3fSAeMBQVVfeXFMT3M5Tkp3WjdaV3VLTGR6dGhEcXdNTFRQTVpONXEzZ2xXZ3ZsbXFsblFJZW1GSFlnNVdXd1ZlcUk5R2JGMEpmTU9FTDBWLUY2TDNzQXV3OFh5Rlp3Mm55cmdwNTFjcWg3c3EzbzFQV2prUXo2TkNVRExJc2dlMUJlUXNZdF8zNkxCbWstWFlDTEhzRTFYN0FNOHluRlJpckRPTEN3UVkzT3pPTm9tN1FnaXpfMUNGLVR6eWgtTWdEbnNVSTZfNkRrRGJ0UVVfNVJVZnd0eVhUOHBnTnlKbDN5MXhfUE0?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 03:30:00 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 03:30:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "The Times of India"
       ],
       "confidence": "Single source",
       "w": [
@@ -113,35 +140,6 @@
       "icon": "⛰️",
       "critical": true,
       "action": "Avoid ghat roads and check police updates."
-    },
-    {
-      "id": "bike borne assailants fire 4 rounds outside ballr pub in kalyani nagar one shot in leg in ",
-      "title": "Bike-Borne Assailants Fire 4 Rounds Outside Ballr Pub In Kalyani Nagar; One Shot In Leg In Second Nightlife Attack In 15 Days",
-      "summary": "Bike-Borne Assailants Fire 4 Rounds Outside Ballr Pub In Kalyani Nagar; One Shot In Leg In Second Nightlife Attack In 15 Days",
-      "source": "Pune Mirror",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTDB1Q09jUDk1b3FmMkxOdHp3ZkVweEZEZjJzUDloNlA4VG1BZ0p6cTV1Wm1IajZ4bTE3emExM3hnM0ZJb3RQeXJKYnlpLWwzN1VKd2Fock9tbjRzaTF2VDU1YWdldnRUVG00bm1IazNuM2MwYy1DZ0ZmVDVyRHRzMzJtYktVekJiVEtvTm5paUNpaVVSa0Y0d3NWeG1uX1FMLXJBSmZFMWlKN1VFUnZWRTdKMDEyYmJRNGxoVFFHT19tQzBBQ2dLMUxkWkxuSlhMLW9TYVNMTHU0WHpHVGNlOWtKN3N2M2NLUEhQcXpYSQ?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 18:19:20 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 18:19:20 GMT",
-      "areas": [
-        "Kalyani Nagar"
-      ],
-      "region": "pune",
-      "sources": [
-        "Pune Mirror"
-      ],
-      "confidence": "Single source",
-      "w": [
-        "fire",
-        "blaze",
-        "smoke"
-      ],
-      "severity": "emergency",
-      "category": "fire",
-      "type": "Fire",
-      "icon": "🔥",
-      "critical": true,
-      "action": "Avoid the area. Call 101 or 112 if nearby."
     },
     {
       "id": "dairy farm flyover accident शॉर्टकटचा नाद अंगलट डेअरी फार्म उड्डाण पुलावर विरुद्ध दिशेने आ",
@@ -348,6 +346,50 @@
       "action": "No immediate action required."
     },
     {
+      "id": "वाहतूक कर्मचाऱ्यांची संवेदनहीनता अँजिओप्लास्टी झालेल्या रुग्णालाही अडवल्याचा आरोप रस्त्यां",
+      "title": "वाहतूक कर्मचाऱ्यांची संवेदनहीनता? अँजिओप्लास्टी झालेल्या रुग्णालाही अडवल्याचा आरोप! रस्त्यांवर विनाहेल्मेट वाहनचालक मोकाट फिरत असताना नियमांचे पालन करणाऱ्या नागरिकांना कंत्र",
+      "summary": "वाहतूक कर्मचाऱ्यांची संवेदनहीनता? अँजिओप्लास्टी झालेल्या रुग्णालाही अडवल्याचा आरोप! रस्त्यांवर विनाहेल्मेट वाहनचालक मोकाट फिरत असताना नियमांचे पालन करणाऱ्या नागरिकांना कंत्र",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NS0pjSFBoWTdHaEJiblJYbEZIN001ZnpuQ0tOSnJGRXFUMDRrWDhIel96Tzl4Q2U3UE1CRDQyOHctNTYzMmtqYmZ1N0N1UG13SmlOcHhR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:37:11 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 17:37:11 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "syria दक्षिण सीरियात इस्रायली हवाई हल्ले पाणी उपसा केंद्राचे नुकसान तीन वस्त्यांचा वीजपुरव",
+      "title": "Syria News : दक्षिण सीरियात इस्रायली हवाई हल्ले; पाणी उपसा केंद्राचे नुकसान, तीन वस्त्यांचा वीजपुरवठा खंडित",
+      "summary": "Syria News : दक्षिण सीरियात इस्रायली हवाई हल्ले; पाणी उपसा केंद्राचे नुकसान, तीन वस्त्यांचा वीजपुरवठा खंडित",
+      "source": "Navarashtra",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlRnM0NlUUVtaGt4MjdTNXZlMjlHMUFUaFE3dnBHUjRIY1JJMXl2LWxKWlVYOFh5aDk1bW9qeHlyZEhXbTFHclozaTJIMzJQX1pVblBScnVQT3h6Z0tyNzMwdm8tM3paSFpKY0hCcHFZcVdrWno1cktKeWU4amJtclZ3d2FjVmFNQkFiUjN5S3BxZ9IBnwFBVV95cUxPWFZaSXg1cUhrai1xNGprQklXc1ZnV0hNRmluLWl3aEkydFJlb1pwRHZNelRCN2JPTEFQS1pNTzJhNEpvcERFZkthc2hHMTc3RmtFS0NibGNZV2QycmtFcjlTUnI5MG5HUmRQa2oyZDZvRGFHb2tIY24zQmtKbFA5N1ZScTYzNjZBR2EyUk9LOG00RC0tcGprRW5YejEwYms?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 16:00:48 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 16:00:48 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Navarashtra"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "weather alert वर्षाअखेर हवामानात मोठे उलटफेर महाराष्ट्रावर दुहेरी संकट थंडीचा कडाका त्यात ",
       "title": "Weather Alert: वर्षाअखेर हवामानात मोठे उलटफेर, महाराष्ट्रावर दुहेरी संकट, थंडीचा कडाका, त्यात पावसाचा अलर्ट",
       "summary": "Weather Alert: वर्षाअखेर हवामानात मोठे उलटफेर, महाराष्ट्रावर दुहेरी संकट, थंडीचा कडाका, त्यात पावसाचा अलर्ट",
@@ -373,7 +415,7 @@
       "id": "igi airport delays 269 flights as dense fog hits delhi",
       "title": "IGI Airport Delays 269 Flights as Dense Fog Hits Delhi",
       "summary": "IGI Airport Delays 269 Flights as Dense Fog Hits Delhi",
-      "source": "urbanacres.in",
+      "source": "Urban Acres",
       "sourceClass": "news",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9STmdUTFVmNnhDT0xmQ2VzUzBzN1REWERwWVROZzZjelB1NDRDR3NldWxaYjMtX3dYT0oxa0JWVmZmUm54WWlRVktLZVFLSE1rNFRMOVVQekxFa1FURk5pbjk2SU5nZTV5S01oMFN2RUg1emZvX1d3T3Nn?oc=5",
       "pubDate": "Sun, 27 Dec 2026 14:37:11 GMT",
@@ -381,7 +423,7 @@
       "areas": [],
       "region": "pune",
       "sources": [
-        "urbanacres.in"
+        "Urban Acres"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -470,6 +512,31 @@
       "region": "pune",
       "sources": [
         "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "ballr pub firing accused procured pistol from rajasthan bike from pimpri chinchwad police ",
+      "title": "Pune Ballr Pub Firing: Accused Procured Pistol From Rajasthan, Bike From Pimpri-Chinchwad; Police Probe",
+      "summary": "Pune Ballr Pub Firing: Accused Procured Pistol From Rajasthan, Bike From Pimpri-Chinchwad; Police Probe",
+      "source": "Free Press Journal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnVmQVpfa3VQZ3dGTTRuVlB5TjdLWXFzdDU0VWxoQy1ZcWlCS3BnOVoxYzRrTGl2cE5CLXNyWU8xVTVNSFFhUFdXMzNKN2dpeVptMDh6SjRJTFhpZnM1d2RjYWlrVGZEXzZ3Z00wVmt5U1VNa0lWOEFHZFZJSTJiUGowaDU2UExwOTBuVG5qOC00WkdBNEwweGo3V2U3bmZCTTRpWnJtSnFSb0NYcnFDWF9weDFGMkVoQ0xGYXFVcjdBdHNhVzdGaGU0MlY0ejk4TXJMUlI5N081VjZld3ZjMzV0aDEwLThfanpNU0Zhd2ZvUndGejh30gH8AUFVX3lxTFBRRVdfUXpUczV0YnlKZUFDU3NHUVRENllYc0JYd05kZE5zRktRNlBHdTN4WEhNbVVrV2ZENWU3Z3hpNnEtMXBsdFhVQ091eTJDZzB3UUZpajRCa0NBRXg4QWJ2a3d1ZGI2Z3dmai02VHk2UU1kdGtCMHA2dWZPOXotSHV6bVZqcXN4bVF2azNWX2dkZzd3ZXhpR2V1U1pXLU5xb0NJZlRacEtpc0ZQc3B1MEZ1Qk91RHlvb3JhRDhETTZwcWZ4UlhlWHF0Y3BEb1o5MG5kUUtlck00ZFU3SUpBVFJ3NjJpUHhXMmROdlUydGZZb2Q0OWJaTlMyZA?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 10:25:38 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 10:25:38 GMT",
+      "areas": [
+        "Pimpri",
+        "Chinchwad"
+      ],
+      "region": "pcmc",
+      "sources": [
+        "Free Press Journal"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -571,6 +638,50 @@
       "action": "No immediate action required."
     },
     {
+      "id": "ballr pub काळ्या रंगाचं जॅकेट लाल गाडी अन् फोनवर बोलत आत घुसला पण पुण्यातील गोळीबाराच्या आ",
+      "title": "Pune Ballr Pub : काळ्या रंगाचं जॅकेट, लाल गाडी अन् फोनवर बोलत आत घुसला, पण... पुण्यातील गोळीबाराच्या आधीचा CCTV समोर!",
+      "summary": "Pune Ballr Pub : काळ्या रंगाचं जॅकेट, लाल गाडी अन् फोनवर बोलत आत घुसला, पण... पुण्यातील गोळीबाराच्या आधीचा CCTV समोर!",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZjlWUmR5ckNPazdMOXdQOFRTbmptbDE3Z014WnNSUWNqMC04N1BENEZkMHJZOXA1eUxkT0dmazVFVUpjcWptNnZLYjQ5dDJNYzFPYk5HVTRYZEJpQjlHS0dFU1RXWDBUOUgxR05RTE4tNjFMY1Y5dEIyQjFoMmlHWXphQjFjOEt4bUlCb1VQLXA0MHpoOTVpY3JLeGtMbGRFUmxTX2w2c1VsSU9vcTBGVHUtc0xDTDRxOU1EVG9hcw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 06:08:00 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 06:08:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुण्यात कुठे भिंत फोडून तर कुठे दरवाजा तोडून चोरी गुजरात ते झारखंड मांजरी पोलिसांकडून 4 रा",
+      "title": "पुण्यात कुठे भिंत फोडून तर कुठे दरवाजा तोडून चोरी; गुजरात ते झारखंड, मांजरी पोलिसांकडून 4 राज्यांत थरारक तपास अन्...",
+      "summary": "पुण्यात कुठे भिंत फोडून तर कुठे दरवाजा तोडून चोरी; गुजरात ते झारखंड, मांजरी पोलिसांकडून 4 राज्यांत थरारक तपास अन्...",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEQxWDIxUEk2Rk1vRHpFQWRpb1NNOGcyS3VST3FlOXhPdXZfaWF4OE9BN011R1dlMnpvRjJfR1BrR0szREdKam5DY0FkSFRJQVVoVUQzeVBGaGFFWVh2RWNHUHZEazlhd1RQUFpqZGx0SXhEUmlBOHNNZGpQb1RjR1FqZm1faUFkajVRNGdwbGNtV1Qtd0VUcUtueVlyUnRFQVVreENmWF9QVlRyTnpaN3NNbXJ5NmR3WE53?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:58:00 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 05:58:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "dense fog disrupts flights train services in delhi visibility drops aqi remains very poor ",
       "title": "Dense fog disrupts flights, train services in Delhi; visibility drops, AQI remains 'very poor' as IMD forecasts rain",
       "summary": "Dense fog disrupts flights, train services in Delhi; visibility drops, AQI remains 'very poor' as IMD forecasts rain",
@@ -618,6 +729,31 @@
       "action": "No immediate action required."
     },
     {
+      "id": "srinagar records decade high daily snowfall kashmir road air links disrupted for second da",
+      "title": "Srinagar Records Decade-High Daily Snowfall; Kashmir Road, Air Links Disrupted For Second Day",
+      "summary": "Srinagar Records Decade-High Daily Snowfall; Kashmir Road, Air Links Disrupted For Second Day",
+      "source": "Outlook India",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlgyTVBfcEFabWZQUVZoQTY0YzRfNDhaQThyRzRJVkNtNDZwZk1tNWhVR0dwaFJtRG1DelVpRWswT0g2cndjb253Y0dzclZ1MG56T2wwaVZuX3hDNUo0R2RjT2lnNEZac1owbndqVW56bkxyb0ludHBKOGRPQk4zSjRoMEVoUlpTNW9mbWIzdnZyS3dMQnR0YXpMM2s4SW9PZnRRLUgwWGxqam9EZXdMTEs5MXM0eHJEbWIxeFhGQXJlREwzXzZmNNIB1gFBVV95cUxNX0lDUWI1MnpuNWxBX3AzT0pHTl9BdW1Xb19sQjIzN0ptRVdSMlRCakszenN4TGF0aGp4OEJpTndaUHZ2djl0X1pfeFA5Z19zUTZWWjlwLXNjZTRXRzhQYWFUMnQ4SDU5blNvVk1OWTEzSmctMlZYVG1lY1NOcVRWeHRXV0l1NkRrSnhnZWZJRW1DWFhUVXE1SEVjTmUzR0dvNy01dF9sMk1zd21WLXNXeVItbW14YnVUODl3LXAxalAzSzc3TXhnTUdWbWVnMFpPNENPMEtR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 04:17:03 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 04:17:03 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Outlook India"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required.",
+      "correlation": [
+        "Road delay or diversion possible."
+      ]
+    },
+    {
       "id": "weather नवीन वर्षाच्या स्वागताला कसं असेल हवामान पुण्यासह राज्यात थंडी गायब अन् एल निनो चा",
       "title": "Pune Weather: नवीन वर्षाच्या स्वागताला कसं असेल हवामान? पुण्यासह राज्यात थंडी गायब अन्... ‘एल निनो’चा मोठा ट्विस्ट!",
       "summary": "Pune Weather: नवीन वर्षाच्या स्वागताला कसं असेल हवामान? पुण्यासह राज्यात थंडी गायब अन्... ‘एल निनो’चा मोठा ट्विस्ट!",
@@ -630,30 +766,6 @@
       "region": "pune",
       "sources": [
         "News18 Marathi"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "extortion motive suspected in pub firing incident",
-      "title": "Extortion Motive Suspected In Pune Pub Firing Incident",
-      "summary": "Extortion Motive Suspected In Pune Pub Firing Incident",
-      "source": "Rediff.com",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamV5djZFZ2RIWjdNZXI5VVFjSk1DLU1KQU9TcnpaQWZnRm9ILW1CVXJ1R2NuakhINHhJUUwxY05kQnFQMEdYSWpGZ1cxSmpXU05hekgxNzlzT183YjdxSUprZmZJVmp3bmF6VjdYSEJoeFplVElaZm1VNjQtWHZDZk9zYXpwQXM3M2dOX0FHUURSMVJQTjJ0NzR1Ynp6N01f0gGjAUFVX3lxTFAtQXNLYnBCNzUweUZoRklXZUdLMkdMelA4R19fUlhoNmlEakdsclN2Qzg3YlY5TlZ1OGg0LTNrQlQyTE91Xy02YUROZl9KQkF4YmY1ajRtSDBWS3kzTmctZWJSWHhrVWJjZGpaQXFQb2RKUm0wTnZHTy13N0NGeHV4eHczZVRTc2xuWDZRYzBMOUJiRmpla2xSTUxZNEFlS2F1OWs?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 03:29:52 GMT",
-      "lastUpdated": "Sun, 27 Dec 2026 03:29:52 GMT",
-      "areas": [
-        "Sus"
-      ],
-      "region": "pune",
-      "sources": [
-        "Rediff.com"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -728,72 +840,6 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "black film fine वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान पोलिसांची कडक भूमिका नियम न पाळल्य",
-      "title": "Black Film Fine : वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान! पोलिसांची कडक भूमिका, नियम न पाळल्यास दंडात्मक कारवाईला सामोरे जावे लागणार.",
-      "summary": "Black Film Fine : वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान! पोलिसांची कडक भूमिका, नियम न पाळल्यास दंडात्मक कारवाईला सामोरे जावे लागणार.",
-      "source": "Esakal",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHVKdlJfTUNJZXBzV1pDR09wd2liQndSNlktTWlYaHZhaG40SEtpMm9TZGtaOXc4VFJ3WUFmQV9PVXRUZTJoel84bmtWenFtX1prTTBhX3ZJQVgwRTJuVWFnSmc0bV9KQUYxZm4zc2JqdzlfMnhTMXFiWU5DV2RmQncyNVg3Mk40SnVGRUt4UGUxTi12TTlOdEI1VEpEX2RVMEhwNDdmUVhKMjBGQm82OUlfdmNnTDNOQXpF?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 18:06:05 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 18:06:05 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Esakal"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "koregaon bhima विजयस्तंभ अभिवादन सोहळ्यानिमित्त गुरुवारपासून वाहतूक बदल पर्यायी मार्गांचा ",
-      "title": "Koregaon Bhima : विजयस्तंभ अभिवादन सोहळ्यानिमित्त गुरुवारपासून वाहतूक बदल; पर्यायी मार्गांचा वापर करण्याचे पोलिसांचे आवाहन",
-      "summary": "Koregaon Bhima : विजयस्तंभ अभिवादन सोहळ्यानिमित्त गुरुवारपासून वाहतूक बदल; पर्यायी मार्गांचा वापर करण्याचे पोलिसांचे आवाहन",
-      "source": "Esakal",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlQyWERjbVh4QlVkYURzMXJpcHh1VmdtQkE0WmxvTFRnNXIySjRiSWd0M0hnOHVFdUVHRFB5Rk9YcjRXZFNjQnN6SWd6Umg2LTBqVGtXSWV4MWREV05SOEJLU25tVVpBSldQS003Rm8tVEtsdW04MzljZGpjbHlCZVFPVkM2OWFucXBLOTg1OEdsNzQ2RHZsck1DUUxNRXZwVGhsQjMwV1d0QlluZVVIdExR?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 17:09:51 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 17:09:51 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Esakal"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "मुंबई पुणे एक्स्प्रेस वेवर डिझेलचोरांचा धुमाकूळ पोलिसांच्या अंगावर कार घालून हत्येचा प्रयत",
-      "title": "मुंबई-पुणे एक्स्प्रेस वेवर डिझेलचोरांचा धुमाकूळ; पोलिसांच्या अंगावर कार घालून हत्येचा प्रयत्न! नवी मुंबई : मुंबई-पुणे एक्स्प्रेस वेवर पार्किंगमध्ये उभ्या वाहनांमधून डिझेल चोरी करणाऱ्या",
-      "summary": "मुंबई-पुणे एक्स्प्रेस वेवर डिझेलचोरांचा धुमाकूळ; पोलिसांच्या अंगावर कार घालून हत्येचा प्रयत्न! नवी मुंबई : मुंबई-पुणे एक्स्प्रेस वेवर पार्किंगमध्ये उभ्या वाहनांमधून डिझेल चोरी करणाऱ्या",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdFB5VW9teTRDVHlMSTdOeTVNTEN1aEg3OXJFRlhud0FURmdJRzBmdlFvRnV5SDVKSFh5LUg3Z1licWtOSGtBVWF5eGJEQktHTHc?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 17:04:47 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 17:04:47 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
     }
   ],
   "incidents": [
@@ -812,6 +858,33 @@
       "region": "pune",
       "sources": [
         "theopenpress.in"
+      ],
+      "confidence": "Single source",
+      "w": [
+        "fire",
+        "blaze",
+        "smoke"
+      ],
+      "severity": "emergency",
+      "category": "fire",
+      "type": "Fire",
+      "icon": "🔥",
+      "critical": true,
+      "action": "Avoid the area. Call 101 or 112 if nearby."
+    },
+    {
+      "id": "17 year old opens fire at police team after pub shooting injured in retaliatory firing",
+      "title": "17-year-old opens fire at Pune police team after pub shooting; injured in retaliatory firing",
+      "summary": "17-year-old opens fire at Pune police team after pub shooting; injured in retaliatory firing",
+      "source": "The Times of India",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT3VkUElKd2xNLTlsb1I0WVVScFlWWjRMZ2pxUVd2SHl4YlNVYldTQkVyN1RXMG5DcThaR3RKNjhmMjV6cC1iVzRuOVg0eTZ2STQ1S25JY2M3aU9hd3N4YzkxNms4OE84X2ltWGIzbjhlX3EyLU83QkdDa1NZc0FvQW05VEFVOElkeVZxSkxJRS1odzB2RURaSldfNEJjY0ZwTXpCS1NpLTFSRTNQRmlIa3R1TVRfZlRKczVQNTdrRjhLNGZpVWpXaFQ1MGRmWWtmMGpNcUhGanhQdXllV3fSAeMBQVVfeXFMT3M5Tkp3WjdaV3VLTGR6dGhEcXdNTFRQTVpONXEzZ2xXZ3ZsbXFsblFJZW1GSFlnNVdXd1ZlcUk5R2JGMEpmTU9FTDBWLUY2TDNzQXV3OFh5Rlp3Mm55cmdwNTFjcWg3c3EzbzFQV2prUXo2TkNVRExJc2dlMUJlUXNZdF8zNkxCbWstWFlDTEhzRTFYN0FNOHluRlJpckRPTEN3UVkzT3pPTm9tN1FnaXpfMUNGLVR6eWgtTWdEbnNVSTZfNkRrRGJ0UVVfNVJVZnd0eVhUOHBnTnlKbDN5MXhfUE0?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 03:30:00 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 03:30:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "The Times of India"
       ],
       "confidence": "Single source",
       "w": [
@@ -908,35 +981,6 @@
       "icon": "⛰️",
       "critical": true,
       "action": "Avoid ghat roads and check police updates."
-    },
-    {
-      "id": "bike borne assailants fire 4 rounds outside ballr pub in kalyani nagar one shot in leg in ",
-      "title": "Bike-Borne Assailants Fire 4 Rounds Outside Ballr Pub In Kalyani Nagar; One Shot In Leg In Second Nightlife Attack In 15 Days",
-      "summary": "Bike-Borne Assailants Fire 4 Rounds Outside Ballr Pub In Kalyani Nagar; One Shot In Leg In Second Nightlife Attack In 15 Days",
-      "source": "Pune Mirror",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTDB1Q09jUDk1b3FmMkxOdHp3ZkVweEZEZjJzUDloNlA4VG1BZ0p6cTV1Wm1IajZ4bTE3emExM3hnM0ZJb3RQeXJKYnlpLWwzN1VKd2Fock9tbjRzaTF2VDU1YWdldnRUVG00bm1IazNuM2MwYy1DZ0ZmVDVyRHRzMzJtYktVekJiVEtvTm5paUNpaVVSa0Y0d3NWeG1uX1FMLXJBSmZFMWlKN1VFUnZWRTdKMDEyYmJRNGxoVFFHT19tQzBBQ2dLMUxkWkxuSlhMLW9TYVNMTHU0WHpHVGNlOWtKN3N2M2NLUEhQcXpYSQ?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 18:19:20 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 18:19:20 GMT",
-      "areas": [
-        "Kalyani Nagar"
-      ],
-      "region": "pune",
-      "sources": [
-        "Pune Mirror"
-      ],
-      "confidence": "Single source",
-      "w": [
-        "fire",
-        "blaze",
-        "smoke"
-      ],
-      "severity": "emergency",
-      "category": "fire",
-      "type": "Fire",
-      "icon": "🔥",
-      "critical": true,
-      "action": "Avoid the area. Call 101 or 112 if nearby."
     },
     {
       "id": "dairy farm flyover accident शॉर्टकटचा नाद अंगलट डेअरी फार्म उड्डाण पुलावर विरुद्ध दिशेने आ",
@@ -1138,6 +1182,50 @@
       "action": "No immediate action required."
     },
     {
+      "id": "वाहतूक कर्मचाऱ्यांची संवेदनहीनता अँजिओप्लास्टी झालेल्या रुग्णालाही अडवल्याचा आरोप रस्त्यां",
+      "title": "वाहतूक कर्मचाऱ्यांची संवेदनहीनता? अँजिओप्लास्टी झालेल्या रुग्णालाही अडवल्याचा आरोप! रस्त्यांवर विनाहेल्मेट वाहनचालक मोकाट फिरत असताना नियमांचे पालन करणाऱ्या नागरिकांना कंत्र",
+      "summary": "वाहतूक कर्मचाऱ्यांची संवेदनहीनता? अँजिओप्लास्टी झालेल्या रुग्णालाही अडवल्याचा आरोप! रस्त्यांवर विनाहेल्मेट वाहनचालक मोकाट फिरत असताना नियमांचे पालन करणाऱ्या नागरिकांना कंत्र",
+      "source": "Instagram",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NS0pjSFBoWTdHaEJiblJYbEZIN001ZnpuQ0tOSnJGRXFUMDRrWDhIel96Tzl4Q2U3UE1CRDQyOHctNTYzMmtqYmZ1N0N1UG13SmlOcHhR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:37:11 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 17:37:11 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Instagram"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "syria दक्षिण सीरियात इस्रायली हवाई हल्ले पाणी उपसा केंद्राचे नुकसान तीन वस्त्यांचा वीजपुरव",
+      "title": "Syria News : दक्षिण सीरियात इस्रायली हवाई हल्ले; पाणी उपसा केंद्राचे नुकसान, तीन वस्त्यांचा वीजपुरवठा खंडित",
+      "summary": "Syria News : दक्षिण सीरियात इस्रायली हवाई हल्ले; पाणी उपसा केंद्राचे नुकसान, तीन वस्त्यांचा वीजपुरवठा खंडित",
+      "source": "Navarashtra",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlRnM0NlUUVtaGt4MjdTNXZlMjlHMUFUaFE3dnBHUjRIY1JJMXl2LWxKWlVYOFh5aDk1bW9qeHlyZEhXbTFHclozaTJIMzJQX1pVblBScnVQT3h6Z0tyNzMwdm8tM3paSFpKY0hCcHFZcVdrWno1cktKeWU4amJtclZ3d2FjVmFNQkFiUjN5S3BxZ9IBnwFBVV95cUxPWFZaSXg1cUhrai1xNGprQklXc1ZnV0hNRmluLWl3aEkydFJlb1pwRHZNelRCN2JPTEFQS1pNTzJhNEpvcERFZkthc2hHMTc3RmtFS0NibGNZV2QycmtFcjlTUnI5MG5HUmRQa2oyZDZvRGFHb2tIY24zQmtKbFA5N1ZScTYzNjZBR2EyUk9LOG00RC0tcGprRW5YejEwYms?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 16:00:48 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 16:00:48 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Navarashtra"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "weather alert वर्षाअखेर हवामानात मोठे उलटफेर महाराष्ट्रावर दुहेरी संकट थंडीचा कडाका त्यात ",
       "title": "Weather Alert: वर्षाअखेर हवामानात मोठे उलटफेर, महाराष्ट्रावर दुहेरी संकट, थंडीचा कडाका, त्यात पावसाचा अलर्ट",
       "summary": "Weather Alert: वर्षाअखेर हवामानात मोठे उलटफेर, महाराष्ट्रावर दुहेरी संकट, थंडीचा कडाका, त्यात पावसाचा अलर्ट",
@@ -1163,7 +1251,7 @@
       "id": "igi airport delays 269 flights as dense fog hits delhi",
       "title": "IGI Airport Delays 269 Flights as Dense Fog Hits Delhi",
       "summary": "IGI Airport Delays 269 Flights as Dense Fog Hits Delhi",
-      "source": "urbanacres.in",
+      "source": "Urban Acres",
       "sourceClass": "news",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9STmdUTFVmNnhDT0xmQ2VzUzBzN1REWERwWVROZzZjelB1NDRDR3NldWxaYjMtX3dYT0oxa0JWVmZmUm54WWlRVktLZVFLSE1rNFRMOVVQekxFa1FURk5pbjk2SU5nZTV5S01oMFN2RUg1emZvX1d3T3Nn?oc=5",
       "pubDate": "Sun, 27 Dec 2026 14:37:11 GMT",
@@ -1171,7 +1259,7 @@
       "areas": [],
       "region": "pune",
       "sources": [
-        "urbanacres.in"
+        "Urban Acres"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -1270,6 +1358,31 @@
       "action": "No immediate action required."
     },
     {
+      "id": "ballr pub firing accused procured pistol from rajasthan bike from pimpri chinchwad police ",
+      "title": "Pune Ballr Pub Firing: Accused Procured Pistol From Rajasthan, Bike From Pimpri-Chinchwad; Police Probe",
+      "summary": "Pune Ballr Pub Firing: Accused Procured Pistol From Rajasthan, Bike From Pimpri-Chinchwad; Police Probe",
+      "source": "Free Press Journal",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnVmQVpfa3VQZ3dGTTRuVlB5TjdLWXFzdDU0VWxoQy1ZcWlCS3BnOVoxYzRrTGl2cE5CLXNyWU8xVTVNSFFhUFdXMzNKN2dpeVptMDh6SjRJTFhpZnM1d2RjYWlrVGZEXzZ3Z00wVmt5U1VNa0lWOEFHZFZJSTJiUGowaDU2UExwOTBuVG5qOC00WkdBNEwweGo3V2U3bmZCTTRpWnJtSnFSb0NYcnFDWF9weDFGMkVoQ0xGYXFVcjdBdHNhVzdGaGU0MlY0ejk4TXJMUlI5N081VjZld3ZjMzV0aDEwLThfanpNU0Zhd2ZvUndGejh30gH8AUFVX3lxTFBRRVdfUXpUczV0YnlKZUFDU3NHUVRENllYc0JYd05kZE5zRktRNlBHdTN4WEhNbVVrV2ZENWU3Z3hpNnEtMXBsdFhVQ091eTJDZzB3UUZpajRCa0NBRXg4QWJ2a3d1ZGI2Z3dmai02VHk2UU1kdGtCMHA2dWZPOXotSHV6bVZqcXN4bVF2azNWX2dkZzd3ZXhpR2V1U1pXLU5xb0NJZlRacEtpc0ZQc3B1MEZ1Qk91RHlvb3JhRDhETTZwcWZ4UlhlWHF0Y3BEb1o5MG5kUUtlck00ZFU3SUpBVFJ3NjJpUHhXMmROdlUydGZZb2Q0OWJaTlMyZA?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 10:25:38 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 10:25:38 GMT",
+      "areas": [
+        "Pimpri",
+        "Chinchwad"
+      ],
+      "region": "pcmc",
+      "sources": [
+        "Free Press Journal"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "लालबागमध्ये वाहतूक कोंडी",
       "title": "लालबागमध्ये वाहतूक कोंडी",
       "summary": "लालबागमध्ये वाहतूक कोंडी",
@@ -1358,6 +1471,50 @@
       "action": "No immediate action required."
     },
     {
+      "id": "ballr pub काळ्या रंगाचं जॅकेट लाल गाडी अन् फोनवर बोलत आत घुसला पण पुण्यातील गोळीबाराच्या आ",
+      "title": "Pune Ballr Pub : काळ्या रंगाचं जॅकेट, लाल गाडी अन् फोनवर बोलत आत घुसला, पण... पुण्यातील गोळीबाराच्या आधीचा CCTV समोर!",
+      "summary": "Pune Ballr Pub : काळ्या रंगाचं जॅकेट, लाल गाडी अन् फोनवर बोलत आत घुसला, पण... पुण्यातील गोळीबाराच्या आधीचा CCTV समोर!",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZjlWUmR5ckNPazdMOXdQOFRTbmptbDE3Z014WnNSUWNqMC04N1BENEZkMHJZOXA1eUxkT0dmazVFVUpjcWptNnZLYjQ5dDJNYzFPYk5HVTRYZEJpQjlHS0dFU1RXWDBUOUgxR05RTE4tNjFMY1Y5dEIyQjFoMmlHWXphQjFjOEt4bUlCb1VQLXA0MHpoOTVpY3JLeGtMbGRFUmxTX2w2c1VsSU9vcTBGVHUtc0xDTDRxOU1EVG9hcw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 06:08:00 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 06:08:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
+      "id": "पुण्यात कुठे भिंत फोडून तर कुठे दरवाजा तोडून चोरी गुजरात ते झारखंड मांजरी पोलिसांकडून 4 रा",
+      "title": "पुण्यात कुठे भिंत फोडून तर कुठे दरवाजा तोडून चोरी; गुजरात ते झारखंड, मांजरी पोलिसांकडून 4 राज्यांत थरारक तपास अन्...",
+      "summary": "पुण्यात कुठे भिंत फोडून तर कुठे दरवाजा तोडून चोरी; गुजरात ते झारखंड, मांजरी पोलिसांकडून 4 राज्यांत थरारक तपास अन्...",
+      "source": "News18 Marathi",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNEQxWDIxUEk2Rk1vRHpFQWRpb1NNOGcyS3VST3FlOXhPdXZfaWF4OE9BN011R1dlMnpvRjJfR1BrR0szREdKam5DY0FkSFRJQVVoVUQzeVBGaGFFWVh2RWNHUHZEazlhd1RQUFpqZGx0SXhEUmlBOHNNZGpQb1RjR1FqZm1faUFkajVRNGdwbGNtV1Qtd0VUcUtueVlyUnRFQVVreENmWF9QVlRyTnpaN3NNbXJ5NmR3WE53?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:58:00 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 05:58:00 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "News18 Marathi"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "dense fog disrupts flights train services in delhi visibility drops aqi remains very poor ",
       "title": "Dense fog disrupts flights, train services in Delhi; visibility drops, AQI remains 'very poor' as IMD forecasts rain",
       "summary": "Dense fog disrupts flights, train services in Delhi; visibility drops, AQI remains 'very poor' as IMD forecasts rain",
@@ -1402,6 +1559,28 @@
       "action": "No immediate action required."
     },
     {
+      "id": "srinagar records decade high daily snowfall kashmir road air links disrupted for second da",
+      "title": "Srinagar Records Decade-High Daily Snowfall; Kashmir Road, Air Links Disrupted For Second Day",
+      "summary": "Srinagar Records Decade-High Daily Snowfall; Kashmir Road, Air Links Disrupted For Second Day",
+      "source": "Outlook India",
+      "sourceClass": "news",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlgyTVBfcEFabWZQUVZoQTY0YzRfNDhaQThyRzRJVkNtNDZwZk1tNWhVR0dwaFJtRG1DelVpRWswT0g2cndjb253Y0dzclZ1MG56T2wwaVZuX3hDNUo0R2RjT2lnNEZac1owbndqVW56bkxyb0ludHBKOGRPQk4zSjRoMEVoUlpTNW9mbWIzdnZyS3dMQnR0YXpMM2s4SW9PZnRRLUgwWGxqam9EZXdMTEs5MXM0eHJEbWIxeFhGQXJlREwzXzZmNNIB1gFBVV95cUxNX0lDUWI1MnpuNWxBX3AzT0pHTl9BdW1Xb19sQjIzN0ptRVdSMlRCakszenN4TGF0aGp4OEJpTndaUHZ2djl0X1pfeFA5Z19zUTZWWjlwLXNjZTRXRzhQYWFUMnQ4SDU5blNvVk1OWTEzSmctMlZYVG1lY1NOcVRWeHRXV0l1NkRrSnhnZWZJRW1DWFhUVXE1SEVjTmUzR0dvNy01dF9sMk1zd21WLXNXeVItbW14YnVUODl3LXAxalAzSzc3TXhnTUdWbWVnMFpPNENPMEtR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 04:17:03 GMT",
+      "lastUpdated": "Sun, 27 Dec 2026 04:17:03 GMT",
+      "areas": [],
+      "region": "pune",
+      "sources": [
+        "Outlook India"
+      ],
+      "confidence": "Single source",
+      "severity": "advisory",
+      "category": "general",
+      "type": "Information",
+      "icon": "ℹ️",
+      "critical": false,
+      "action": "No immediate action required."
+    },
+    {
       "id": "weather नवीन वर्षाच्या स्वागताला कसं असेल हवामान पुण्यासह राज्यात थंडी गायब अन् एल निनो चा",
       "title": "Pune Weather: नवीन वर्षाच्या स्वागताला कसं असेल हवामान? पुण्यासह राज्यात थंडी गायब अन्... ‘एल निनो’चा मोठा ट्विस्ट!",
       "summary": "Pune Weather: नवीन वर्षाच्या स्वागताला कसं असेल हवामान? पुण्यासह राज्यात थंडी गायब अन्... ‘एल निनो’चा मोठा ट्विस्ट!",
@@ -1414,30 +1593,6 @@
       "region": "pune",
       "sources": [
         "News18 Marathi"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "extortion motive suspected in pub firing incident",
-      "title": "Extortion Motive Suspected In Pune Pub Firing Incident",
-      "summary": "Extortion Motive Suspected In Pune Pub Firing Incident",
-      "source": "Rediff.com",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamV5djZFZ2RIWjdNZXI5VVFjSk1DLU1KQU9TcnpaQWZnRm9ILW1CVXJ1R2NuakhINHhJUUwxY05kQnFQMEdYSWpGZ1cxSmpXU05hekgxNzlzT183YjdxSUprZmZJVmp3bmF6VjdYSEJoeFplVElaZm1VNjQtWHZDZk9zYXpwQXM3M2dOX0FHUURSMVJQTjJ0NzR1Ynp6N01f0gGjAUFVX3lxTFAtQXNLYnBCNzUweUZoRklXZUdLMkdMelA4R19fUlhoNmlEakdsclN2Qzg3YlY5TlZ1OGg0LTNrQlQyTE91Xy02YUROZl9KQkF4YmY1ajRtSDBWS3kzTmctZWJSWHhrVWJjZGpaQXFQb2RKUm0wTnZHTy13N0NGeHV4eHczZVRTc2xuWDZRYzBMOUJiRmpla2xSTUxZNEFlS2F1OWs?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 03:29:52 GMT",
-      "lastUpdated": "Sun, 27 Dec 2026 03:29:52 GMT",
-      "areas": [
-        "Sus"
-      ],
-      "region": "pune",
-      "sources": [
-        "Rediff.com"
       ],
       "confidence": "Single source",
       "severity": "advisory",
@@ -1512,78 +1667,12 @@
       "icon": "ℹ️",
       "critical": false,
       "action": "No immediate action required."
-    },
-    {
-      "id": "black film fine वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान पोलिसांची कडक भूमिका नियम न पाळल्य",
-      "title": "Black Film Fine : वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान! पोलिसांची कडक भूमिका, नियम न पाळल्यास दंडात्मक कारवाईला सामोरे जावे लागणार.",
-      "summary": "Black Film Fine : वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान! पोलिसांची कडक भूमिका, नियम न पाळल्यास दंडात्मक कारवाईला सामोरे जावे लागणार.",
-      "source": "Esakal",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHVKdlJfTUNJZXBzV1pDR09wd2liQndSNlktTWlYaHZhaG40SEtpMm9TZGtaOXc4VFJ3WUFmQV9PVXRUZTJoel84bmtWenFtX1prTTBhX3ZJQVgwRTJuVWFnSmc0bV9KQUYxZm4zc2JqdzlfMnhTMXFiWU5DV2RmQncyNVg3Mk40SnVGRUt4UGUxTi12TTlOdEI1VEpEX2RVMEhwNDdmUVhKMjBGQm82OUlfdmNnTDNOQXpF?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 18:06:05 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 18:06:05 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Esakal"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "koregaon bhima विजयस्तंभ अभिवादन सोहळ्यानिमित्त गुरुवारपासून वाहतूक बदल पर्यायी मार्गांचा ",
-      "title": "Koregaon Bhima : विजयस्तंभ अभिवादन सोहळ्यानिमित्त गुरुवारपासून वाहतूक बदल; पर्यायी मार्गांचा वापर करण्याचे पोलिसांचे आवाहन",
-      "summary": "Koregaon Bhima : विजयस्तंभ अभिवादन सोहळ्यानिमित्त गुरुवारपासून वाहतूक बदल; पर्यायी मार्गांचा वापर करण्याचे पोलिसांचे आवाहन",
-      "source": "Esakal",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlQyWERjbVh4QlVkYURzMXJpcHh1VmdtQkE0WmxvTFRnNXIySjRiSWd0M0hnOHVFdUVHRFB5Rk9YcjRXZFNjQnN6SWd6Umg2LTBqVGtXSWV4MWREV05SOEJLU25tVVpBSldQS003Rm8tVEtsdW04MzljZGpjbHlCZVFPVkM2OWFucXBLOTg1OEdsNzQ2RHZsck1DUUxNRXZwVGhsQjMwV1d0QlluZVVIdExR?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 17:09:51 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 17:09:51 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Esakal"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
-    },
-    {
-      "id": "मुंबई पुणे एक्स्प्रेस वेवर डिझेलचोरांचा धुमाकूळ पोलिसांच्या अंगावर कार घालून हत्येचा प्रयत",
-      "title": "मुंबई-पुणे एक्स्प्रेस वेवर डिझेलचोरांचा धुमाकूळ; पोलिसांच्या अंगावर कार घालून हत्येचा प्रयत्न! नवी मुंबई : मुंबई-पुणे एक्स्प्रेस वेवर पार्किंगमध्ये उभ्या वाहनांमधून डिझेल चोरी करणाऱ्या",
-      "summary": "मुंबई-पुणे एक्स्प्रेस वेवर डिझेलचोरांचा धुमाकूळ; पोलिसांच्या अंगावर कार घालून हत्येचा प्रयत्न! नवी मुंबई : मुंबई-पुणे एक्स्प्रेस वेवर पार्किंगमध्ये उभ्या वाहनांमधून डिझेल चोरी करणाऱ्या",
-      "source": "Instagram",
-      "sourceClass": "news",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdFB5VW9teTRDVHlMSTdOeTVNTEN1aEg3OXJFRlhud0FURmdJRzBmdlFvRnV5SDVKSFh5LUg3Z1licWtOSGtBVWF5eGJEQktHTHc?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 17:04:47 GMT",
-      "lastUpdated": "Sat, 26 Dec 2026 17:04:47 GMT",
-      "areas": [],
-      "region": "pune",
-      "sources": [
-        "Instagram"
-      ],
-      "confidence": "Single source",
-      "severity": "advisory",
-      "category": "general",
-      "type": "Information",
-      "icon": "ℹ️",
-      "critical": false,
-      "action": "No immediate action required."
     }
   ],
   "summary": {
-    "total": 32,
+    "total": 34,
     "alerts": 7,
-    "news": 25
+    "news": 27
   },
-  "cleanedAt": "2026-12-27T16:45:11.806Z"
+  "cleanedAt": "2026-12-27T21:13:11.169Z"
 }
